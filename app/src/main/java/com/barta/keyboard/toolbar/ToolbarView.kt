@@ -20,10 +20,11 @@ import com.barta.keyboard.keyboard.BanglaFont
 import com.barta.keyboard.keyboard.KeyboardTheme
 
 /** The toolbar buttons, left to right. */
-enum class ToolbarButton { TOGGLE, EMOJI, CLIPBOARD, TEXT_EDIT, NUMPAD, AI, SETTINGS, MIC }
+enum class ToolbarButton { TOGGLE, UNDO, REDO, EMOJI, CLIPBOARD, TEXT_EDIT, NUMPAD, AI, SETTINGS, MIC }
 
 /**
- * The strip above the keys: toggle | emoji | clipboard | text-edit | 123 | AI ✨ | ⋯ | mic.
+ * The strip above the keys: toggle | undo | redo | emoji | clipboard | text-edit | 123 | AI ✨ | ⋮ | mic.
+ * All are equally wide but ⋮, whose upright dots need less.
  *
  * The toggle hides the middle buttons (only the toggle and mic stay). Phase 5 shows the 3-slot
  * suggestion strip in [buttonArea] while typing, with the toggle and mic still visible. The strip
@@ -80,10 +81,10 @@ class ToolbarView(
             isClickable = true
             contentDescription = context.getString(R.string.toolbar_toggle)
             setOnClickListener { onButton(ToolbarButton.TOGGLE, it) }
-            addView(toggleRing, LayoutParams(dp(26), dp(26), Gravity.CENTER))
+            addView(toggleRing, LayoutParams(dp(TOGGLE_DP), dp(TOGGLE_DP), Gravity.CENTER))
             addView(ImageView(context).apply {
                 setImageDrawable(ContextCompat.getDrawable(context, R.drawable.ic_toolbar_toggle_t)?.mutate()?.apply { setTint(theme.label) })
-            }, LayoutParams(dp(26), dp(26), Gravity.CENTER))
+            }, LayoutParams(dp(TOGGLE_DP), dp(TOGGLE_DP), Gravity.CENTER))
         }
         row.addView(toggle, LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 1f))
         val middle = FrameLayout(context)
@@ -136,16 +137,18 @@ class ToolbarView(
         }
         ((slots[1].parent) as FrameLayout).addView(more, LayoutParams(dp(36), dp(14), Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL))
         middle.addView(strip, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT))
-        row.addView(middle, LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 6f))
+        row.addView(middle, LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 7f + MORE_WEIGHT))
         row.addView(icon(ToolbarButton.MIC, R.drawable.ic_tb_mic, R.string.toolbar_mic), LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 1f))
 
+        addToArea(icon(ToolbarButton.UNDO, R.drawable.ic_tb_undo, R.string.edit_undo))
+        addToArea(icon(ToolbarButton.REDO, R.drawable.ic_tb_redo, R.string.edit_redo))
         addToArea(icon(ToolbarButton.EMOJI, R.drawable.ic_tb_emoji, R.string.toolbar_emoji))
         addToArea(icon(ToolbarButton.CLIPBOARD, R.drawable.ic_tb_clipboard, R.string.toolbar_clipboard))
         addToArea(icon(ToolbarButton.TEXT_EDIT, R.drawable.ic_tb_text_edit, R.string.toolbar_text_edit))
 
         numpadLabel = TextView(context).apply {
             text = "123"
-            textSize = 8.5f
+            textSize = 8f
             typeface = Typeface.DEFAULT_BOLD
             gravity = Gravity.CENTER
             includeFontPadding = false
@@ -156,12 +159,12 @@ class ToolbarView(
             setBackgroundResource(ripple())
             isClickable = true
             setOnClickListener { onButton(ToolbarButton.NUMPAD, it) }
-            addView(numpadLabel, LayoutParams(dp(17), dp(17), Gravity.CENTER))
+            addView(numpadLabel, LayoutParams(dp(16), dp(16), Gravity.CENTER))
         }
         buttons[ToolbarButton.NUMPAD] = numpad
         addToArea(numpad)
         addToArea(icon(ToolbarButton.AI, R.drawable.ic_tb_ai, R.string.toolbar_ai))
-        addToArea(icon(ToolbarButton.SETTINGS, R.drawable.ic_tb_more, R.string.toolbar_settings))
+        addToArea(icon(ToolbarButton.SETTINGS, R.drawable.ic_tb_more, R.string.toolbar_settings), MORE_WEIGHT)
         setActive(null)
     }
 
@@ -203,7 +206,7 @@ class ToolbarView(
             LayerDrawable(arrayOf(dot)).apply {
                 setLayerSize(0, dp(7), dp(7))
                 setLayerGravity(0, Gravity.CENTER)
-                setLayerInset(0, dp(20), 0, 0, dp(16))
+                setLayerInset(0, dp(14), 0, 0, dp(16))
             }
         }
         button.contentDescription = context.getString(if (show) R.string.toolbar_settings_update else R.string.toolbar_settings)
@@ -308,14 +311,16 @@ class ToolbarView(
         buttonArea.visibility = if (stripOn) INVISIBLE else VISIBLE
     }
 
-    private fun addToArea(v: View) {
-        buttonArea.addView(v, LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 1f))
+    private fun addToArea(v: View, weight: Float = 1f) {
+        buttonArea.addView(v, LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, weight))
     }
 
     private fun icon(button: ToolbarButton, res: Int, description: Int): ImageButton =
         ImageButton(context).apply {
-            setImageDrawable(ContextCompat.getDrawable(context, res)?.mutate())
+            val image = ContextCompat.getDrawable(context, res)?.mutate()
+            setImageDrawable(image?.let { LayerDrawable(arrayOf(it)).apply { setLayerSize(0, dp(ICON_DP), dp(ICON_DP)) } })
             setBackgroundResource(ripple())
+            setPadding(0, 0, 0, 0)
             contentDescription = context.getString(description)
             setOnClickListener { onButton(button, it) }
             buttons[button] = this
@@ -331,6 +336,10 @@ class ToolbarView(
 
     companion object {
         const val HEIGHT_DP = 44
+        /** Ten buttons in a row: a little smaller than the 24 dp they are drawn at. */
+        private const val ICON_DP = 22
+        private const val TOGGLE_DP = 24
+        private const val MORE_WEIGHT = 0.75f
         private const val REMOVE_ASK_MS = 4_000L
     }
 }

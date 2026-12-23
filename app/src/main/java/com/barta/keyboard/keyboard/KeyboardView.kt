@@ -32,7 +32,7 @@ enum class ShiftState { OFF, ON, LOCKED }
  *   on ?123 is not lost; sliding from a page key onto a character types it and goes back;
  * - sliding a finger onto another character key moves the press to that key;
  * - holding a key with long-press choices opens the popup; sliding picks a choice;
- * - delete fires on press and repeats while held;
+ * - delete fires on press and repeats while held, after a while word by word;
  * - holding space still opens the cursor mode; sliding on space moves a carousel of language
  *   names (drawn by [PopupOverlayView]) and switches language on release.
  */
@@ -48,6 +48,8 @@ class KeyboardView(context: Context) : View(context) {
         fun onShiftLongPress()
         /** A key with [Key.longAction] was held (English x / c / v). */
         fun onKeyLongAction(key: Key)
+        /** ⌫ held for a while: delete the word before the cursor. */
+        fun onDeleteWord(key: Key)
         /** A swipe to the left that started on ⌫: delete the whole field. */
         fun onDeleteSwipe()
         fun onSpaceSwipe(direction: Int)
@@ -423,6 +425,8 @@ class KeyboardView(context: Context) : View(context) {
         var lastY = downY
         var spaceSwiped = false
         var deleteSwiped = false
+        /** ⌫ held long enough: whole words go. */
+        var deletingWords = false
         var cursorAnchorX = 0f
         var choices: List<String> = emptyList()
         var cells: List<RectF> = emptyList()
@@ -773,8 +777,19 @@ class KeyboardView(context: Context) : View(context) {
 
     private fun onRepeat(p: Pointer) {
         if (p.mode != Mode.NORMAL || p.pk.key.code != KeyCode.DELETE) return
-        listener?.onKeyTap(p.pk.key, "")
-        postDelayed(p.repeat, REPEAT_INTERVAL_MS)
+        val key = p.pk.key
+        if (SystemClock.uptimeMillis() - p.downAt < settings.deleteWordsAfterS * 1000L) {
+            listener?.onKeyTap(key, "")
+            postDelayed(p.repeat, REPEAT_INTERVAL_MS)
+            return
+        }
+        // One more vibration tells the finger that words go from here on.
+        if (!p.deletingWords) {
+            p.deletingWords = true
+            listener?.onKeyPressFeedback(key)
+        }
+        listener?.onDeleteWord(key)
+        postDelayed(p.repeat, REPEAT_WORD_MS)
     }
 
     private fun openPopup(p: Pointer) {
@@ -881,6 +896,8 @@ class KeyboardView(context: Context) : View(context) {
     companion object {
         private const val REPEAT_START_MS = 400L
         private const val REPEAT_INTERVAL_MS = 50L
+        /** Slow enough to lift the finger at the right word. */
+        private const val REPEAT_WORD_MS = 150L
         private const val HYSTERESIS_DP = 8f
         /** The page keys: they switch on press. A slide on to a character starts this far past the key. */
         private val PAGE_KEYS = setOf(KeyCode.TO_SYMBOLS, KeyCode.TO_SYMBOLS_2, KeyCode.TO_ALPHA)

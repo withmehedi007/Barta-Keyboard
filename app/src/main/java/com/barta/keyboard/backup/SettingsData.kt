@@ -34,6 +34,7 @@ object SettingsData {
         K.LETTER_SIZE to Number(80..130),
         K.ALWAYS_SHOW_ENTER to Bool,
         K.LONG_PRESS_MS to Number(100..700),
+        K.DELETE_WORDS_AFTER_S to Number(1..5),
         K.KEY_POPUP to Bool,
         K.POPUP_DISMISS_MS to Number(0..500),
         K.POPUP_ANIM_MS to Number(0..300),

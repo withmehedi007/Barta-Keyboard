@@ -31,6 +31,8 @@ data class KeyboardSettings(
     val letterSize: Int = 100,
     val alwaysShowEnter: Boolean = true,
     val longPressMs: Int = 230,
+    /** ⌫ held this many seconds deletes whole words instead of letters. */
+    val deleteWordsAfterS: Int = 1,
     /** The letter shown above the finger on each tap. The long-press popup comes either way. */
     val keyPopup: Boolean = true,
     val popupDismissMs: Int = 0,
@@ -62,6 +64,7 @@ data class KeyboardSettings(
         const val LETTER_SIZE = "letter_size"
         const val ALWAYS_SHOW_ENTER = "always_show_enter"
         const val LONG_PRESS_MS = "long_press_ms"
+        const val DELETE_WORDS_AFTER_S = "delete_words_after_s"
         const val KEY_POPUP = "key_popup"
         const val POPUP_DISMISS_MS = "popup_dismiss_ms"
         const val POPUP_ANIM_MS = "popup_anim_ms"
@@ -99,6 +102,7 @@ data class KeyboardSettings(
                 letterSize = p.getInt(LETTER_SIZE, d.letterSize),
                 alwaysShowEnter = p.getBoolean(ALWAYS_SHOW_ENTER, d.alwaysShowEnter),
                 longPressMs = p.getInt(LONG_PRESS_MS, d.longPressMs),
+                deleteWordsAfterS = p.getInt(DELETE_WORDS_AFTER_S, d.deleteWordsAfterS),
                 keyPopup = p.getBoolean(KEY_POPUP, d.keyPopup),
                 popupDismissMs = p.getInt(POPUP_DISMISS_MS, d.popupDismissMs),
                 popupAnimMs = p.getInt(POPUP_ANIM_MS, d.popupAnimMs),

@@ -106,6 +106,8 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
     private var suggestGeneration = 0
     /** The toggle hid the strip; it comes back when the typed word changes. */
     private var hiddenForPrefix: String? = null
+    /** Undo or Redo was tapped on the toolbar: its buttons stay until the next key. */
+    private var keepButtons = false
     private var hasSelection = false
     /** Changes with every new text box, so a late AI result never lands in the wrong one. */
     private var fieldToken = 0
@@ -249,6 +251,7 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
             numpadBangla = !editor.isNumeric
             shift = ShiftState.OFF
             undoHistory.clear()
+            keepButtons = false
             emojiSearch = null
             showPanel(Panel.NONE)
         }
@@ -360,6 +363,7 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
         if (emojiSearch != null && onSearchKey(key, text)) return
         val fixed = lastFix
         lastFix = null
+        keepButtons = false
         when (key.code) {
             KeyCode.CHAR -> {
                 undoHistory.beforeEdit(currentInputConnection, UndoHistory.Kind.TYPING)
@@ -408,6 +412,17 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
         if (key.longAction == 0) return
         Log.d(KEYS_TAG, "long-press ${key.label}: action ${key.longAction}")
         contextAction(key.longAction)
+        scheduleRefresh()
+    }
+
+    /** ⌫ held for a while: whole words go. One Undo brings back everything the hold deleted. */
+    override fun onDeleteWord(key: Key) {
+        // The emoji search has only a word or two: letters are quick enough there.
+        if (emojiSearch != null) return onKeyTap(key, "")
+        lastFix = null
+        keepButtons = false
+        undoHistory.beforeEdit(currentInputConnection, UndoHistory.Kind.DELETE)
+        deleteBackward(TextEditing::wordToDelete)
         scheduleRefresh()
     }
 
@@ -563,7 +578,8 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
         afterEdit()
     }
 
-    private fun deleteBackward() {
+    /** Deletes the selection, or as much of the text before the cursor as [length] says. */
+    private fun deleteBackward(length: (CharSequence) -> Int = TextEditing::charsToDelete) {
         val ic = currentInputConnection ?: return
         endPhonetic()
         // Only ask the app for the selection when there is one (spec B8).
@@ -583,7 +599,7 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
             afterEdit()
             return
         }
-        val count = TextEditing.charsToDelete(before)
+        val count = length(before)
         ic.deleteSurroundingText(count, 0)
         textCache.deleted(count)
         afterEdit()
@@ -686,6 +702,8 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
             } else {
                 toolbar?.toggleCollapsed()
             }
+            ToolbarButton.UNDO -> stepBack(::undo)
+            ToolbarButton.REDO -> stepBack(::redo)
             ToolbarButton.EMOJI -> if (panel == Panel.EMOJI) closePanel() else showEmojiPanel()
             ToolbarButton.CLIPBOARD -> togglePanel(Panel.CLIPBOARD)
             ToolbarButton.TEXT_EDIT -> togglePanel(Panel.EDIT)
@@ -700,6 +718,13 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
                 aiPanel?.open()
             }
         }
+    }
+
+    /** Undo or Redo from the toolbar, often tapped several times: no suggestions over it until the next key. */
+    private fun stepBack(step: () -> Unit) {
+        keepButtons = true
+        step()
+        scheduleRefresh()
     }
 
     private fun togglePanel(p: Panel) = showPanel(if (panel == p) Panel.NONE else p)
@@ -986,7 +1011,7 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
         val ctx = if (suggestionsWanted()) currentWordContext() else null
         if (hiddenForPrefix != null && ctx?.prefix != hiddenForPrefix) hiddenForPrefix = null
         val generation = ++suggestGeneration
-        if (ctx == null || hiddenForPrefix != null) {
+        if (ctx == null || hiddenForPrefix != null || keepButtons) {
             suggestions = emptyList()
             bar.showSuggestions(suggestions)
             return

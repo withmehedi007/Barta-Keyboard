@@ -24,6 +24,21 @@ object TextEditing {
         return Character.charCount(Character.codePointBefore(text, end))
     }
 
+    /**
+     * How many chars go when ⌫ deletes a word: the spaces at the end of [before] and the word in
+     * front of them, with its punctuation. The space before the word stays. A new line is a step
+     * of its own, so a held ⌫ does not run from one paragraph into the next unseen.
+     */
+    fun wordToDelete(before: CharSequence): Int {
+        var i = before.length
+        while (i > 0 && before[i - 1].isWhitespace() && before[i - 1] != '\n') i--
+        if (i > 0 && before[i - 1] == '\n') return before.length - i + 1
+        while (i > 0 && !before[i - 1].isWhitespace()) i--
+        // [before] can start inside an emoji: leave that half alone.
+        if (i == 0 && before.length > 1 && Character.isLowSurrogate(before[0])) i = 1
+        return before.length - i
+    }
+
     private const val NUKTA = '\u09BC'
 
     private fun isEmojiCluster(text: String, start: Int, end: Int): Boolean {
