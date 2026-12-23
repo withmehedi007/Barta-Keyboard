@@ -121,7 +121,7 @@ class ClipboardPanelView(
         }
         val pin = ImageView(context).apply {
             setImageDrawable(PanelUi.icon(context, R.drawable.ic_pin, if (clip.pinned) theme.background else theme.label))
-            background = PanelUi.rounded(if (clip.pinned) theme.accent else theme.chip, dp(14).toFloat())
+            background = PanelUi.rounded(if (clip.pinned) theme.accent else theme.popupSelected, dp(14).toFloat())
             setPadding(dp(5), dp(5), dp(5), dp(5))
             contentDescription = context.getString(R.string.clip_pin)
             setOnClickListener {
@@ -134,7 +134,7 @@ class ClipboardPanelView(
         if (managing) {
             val delete = ImageView(context).apply {
                 setImageDrawable(PanelUi.icon(context, R.drawable.ic_close, theme.label))
-                background = PanelUi.rounded(theme.chip, dp(14).toFloat())
+                background = PanelUi.rounded(theme.popupSelected, dp(14).toFloat())
                 setPadding(dp(5), dp(5), dp(5), dp(5))
                 contentDescription = context.getString(R.string.clip_delete)
                 setOnClickListener {

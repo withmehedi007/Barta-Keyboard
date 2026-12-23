@@ -36,7 +36,7 @@ internal class AiUi(private val context: Context, private val theme: KeyboardThe
                 if (primary) {
                     PanelUi.rounded(theme.accent, dp(18).toFloat())
                 } else {
-                    PanelUi.rounded(theme.key, dp(18).toFloat(), dp(1), theme.line)
+                    PanelUi.rounded(theme.key, dp(18).toFloat(), dp(1), theme.popup)
                 },
                 theme,
             )
@@ -64,7 +64,7 @@ internal class AiUi(private val context: Context, private val theme: KeyboardThe
         chip.background = if (selected) {
             PanelUi.rounded(theme.accent, dp(14).toFloat())
         } else {
-            PanelUi.rounded(theme.key, dp(14).toFloat(), dp(1), theme.line)
+            PanelUi.rounded(theme.key, dp(14).toFloat(), dp(1), theme.popup)
         }
     }
 
@@ -86,7 +86,7 @@ internal class AiUi(private val context: Context, private val theme: KeyboardThe
             background = PanelUi.rounded(theme.key, dp(10).toFloat())
         }
         box.addView(text(main, 16f).apply { setTextIsSelectable(false) })
-        box.addView(View(context).apply { setBackgroundColor(theme.line) }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(1)).apply {
+        box.addView(View(context).apply { setBackgroundColor(theme.popup) }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(1)).apply {
             topMargin = dp(10)
             bottomMargin = dp(8)
         })

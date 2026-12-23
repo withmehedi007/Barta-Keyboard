@@ -17,7 +17,6 @@ import com.barta.keyboard.keyboard.LabelSize
 object BanglaProbhatLanguage : InputLanguage {
     override val id = "bn_probhat"
     override val spaceBarName = "প্রভাত"
-    override val nativeName = "বাংলা"
     override val symbolsKeyLabel = "?১২৩"
     override val alphabetKeyLabel = "অকখ"
     override val hasLetterCase = false

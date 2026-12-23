@@ -10,7 +10,6 @@ import com.barta.keyboard.keyboard.LabelSize
 object EnglishLanguage : InputLanguage {
     override val id = "en"
     override val spaceBarName = "English"
-    override val nativeName = "English"
     override val symbolsKeyLabel = "?123"
     override val alphabetKeyLabel = "ABC"
     override val hasLetterCase = true

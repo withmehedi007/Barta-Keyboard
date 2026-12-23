@@ -8,8 +8,6 @@
     <string name="toolbar_settings">Settings</string>
     <string name="toolbar_settings_update">Settings, update available</string>
     <string name="toolbar_numpad">Number pad</string>
-    <string name="toolbar_menu">Menu</string>
-    <string name="menu_language">Language</string>
     <string name="toolbar_toggle">Show or hide the toolbar</string>
     <string name="toolbar_emoji">Emoji</string>
     <string name="toolbar_clipboard">Clipboard</string>
@@ -102,20 +100,13 @@
 
     <!-- Settings: appearance and layout -->
     <string name="section_layout">Appearance &amp; layout</string>
-    <string name="pref_theme">Theme</string>
-    <string name="theme_default">Default</string>
-    <string name="theme_material">Material</string>
     <string name="pref_bangla_typing">Bangla typing</string>
-    <string name="pref_bangla_typing_note">To change language, swipe the space bar (Default theme) or hold it (Material)</string>
+    <string name="pref_bangla_typing_note">To change language, swipe the space bar</string>
     <string name="bangla_probhat">Probhat</string>
     <string name="bangla_phonetic">Phonetic, like Avro: ami → আমি</string>
     <string name="bangla_both">Both</string>
     <string name="pref_phonetic_fix">Put spelling right</string>
     <string name="pref_phonetic_fix_summary">After a space, a word that sounds the same: jabo → যাবো, not জাব. ⌫ brings back what you typed</string>
-    <string name="pref_theme_note">Material: rounded keys, light or dark with the phone</string>
-    <string name="pref_number_row_summary_material">Off: hold a key of the top row for its number</string>
-    <string name="pref_material_symbols">Symbols on letter keys</string>
-    <string name="pref_material_symbols_summary">Shows \@ # &amp; … on the English keys. Holding a key types them either way.</string>
     <string name="pref_number_row">Number row</string>
     <string name="pref_number_row_summary">Adds an extra row of numbers</string>
     <string name="pref_large_number_row">Large number row</string>
@@ -242,7 +233,7 @@
     <string name="pref_voice_engine_summary">Fast: the phone\'s speech recognition writes the words, then the AI fixes them. Audio to AI: your voice streams to Gemini while you speak, so the text is ready soon after Stop. Listen always sends the recording.</string>
     <string name="pref_voice_engine_unavailable">This phone has no speech recognition service, so voice typing sends the recording to the AI.</string>
     <!-- Settings in groups (v0.7.2, spec Part E) -->
-    <string name="group_layout_summary">Theme, Bangla typing, height, letter size</string>
+    <string name="group_layout_summary">Number row, Bangla typing, height, letter size</string>
     <string name="group_keys_summary">Long press, key popup, vibration, sound, space bar</string>
     <string name="group_text_summary">Suggestions and learning</string>
     <string name="group_ai_summary">Microphone, voice typing, Gemini key, models</string>

@@ -12,7 +12,6 @@ import com.barta.keyboard.language.EnglishLanguage
 import com.barta.keyboard.language.LanguageRegistry
 import com.barta.keyboard.settings.BanglaTyping
 import com.barta.keyboard.settings.KeyboardSettings
-import com.barta.keyboard.settings.KeyboardStyle
 import com.barta.keyboard.suggest.BanglaText
 import com.barta.keyboard.suggest.SoundFix
 import com.barta.keyboard.suggest.SoundIndex
@@ -188,17 +187,15 @@ class BanglaPhoneticTest {
         assertEquals(3, LanguageRegistry.chosen(s.copy(banglaTyping = BanglaTyping.BOTH)).size)
     }
 
-    /** The English letter keys, in both themes, with Bangla digits. */
+    /** The English letter keys, with Bangla digits. */
     @Test
     fun keysAreEnglishLetters() {
-        for (style in KeyboardStyle.entries) {
-            val s = KeyboardSettings(style = style, numberRow = false, materialNumberRow = false)
-            fun letters(lang: com.barta.keyboard.language.InputLanguage) =
-                LayoutFactory.build(lang, KeyboardPage.ALPHA, s, false, false).rows.flatMap { it.keys }
-                    .filter { it.code == KeyCode.CHAR && it.label.singleOrNull()?.let(BanglaPhonetic::isLetter) == true }.map { it.label }
-            assertEquals(26, letters(BanglaPhoneticLanguage).size)
-            assertEquals(letters(EnglishLanguage), letters(BanglaPhoneticLanguage))
-        }
+        val s = KeyboardSettings(numberRow = false)
+        fun letters(lang: com.barta.keyboard.language.InputLanguage) =
+            LayoutFactory.build(lang, KeyboardPage.ALPHA, s, false, false).rows.flatMap { it.keys }
+                .filter { it.code == KeyCode.CHAR && it.label.singleOrNull()?.let(BanglaPhonetic::isLetter) == true }.map { it.label }
+        assertEquals(26, letters(BanglaPhoneticLanguage).size)
+        assertEquals(letters(EnglishLanguage), letters(BanglaPhoneticLanguage))
     }
 
     @Test

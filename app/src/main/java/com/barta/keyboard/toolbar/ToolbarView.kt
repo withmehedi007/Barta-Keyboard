@@ -18,7 +18,6 @@ import androidx.core.content.ContextCompat
 import com.barta.keyboard.R
 import com.barta.keyboard.keyboard.BanglaFont
 import com.barta.keyboard.keyboard.KeyboardTheme
-import com.barta.keyboard.panel.PanelUi
 
 /** The toolbar buttons, left to right. */
 enum class ToolbarButton { TOGGLE, EMOJI, CLIPBOARD, TEXT_EDIT, NUMPAD, AI, SETTINGS, MIC }
@@ -29,10 +28,6 @@ enum class ToolbarButton { TOGGLE, EMOJI, CLIPBOARD, TEXT_EDIT, NUMPAD, AI, SETT
  * The toggle hides the middle buttons (only the toggle and mic stay). Phase 5 shows the 3-slot
  * suggestion strip in [buttonArea] while typing, with the toggle and mic still visible. The strip
  * also gives the key preview and the long-press popup room above the number row.
- *
- * Material theme: menu | settings | AI ✨ | clipboard | mic in a circle. The first button opens the
- * menu with the other tools (see `panel.MenuPanelView`), or brings the buttons back while the
- * suggestions show.
  */
 @SuppressLint("ViewConstructor")
 class ToolbarView(
@@ -63,7 +58,6 @@ class ToolbarView(
     private val endRemoveRunnable = Runnable { endRemove() }
     /** The T button: a fixed T inside two arrows that turn on every tap (like Ridmik's). */
     private val toggleRing: ImageView
-    private val material = theme.material
 
     init {
         setBackgroundColor(theme.background)
@@ -72,7 +66,6 @@ class ToolbarView(
             gravity = Gravity.CENTER_VERTICAL
         }
         addView(row, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT))
-        if (material) row.setPadding(0, 0, 0, dp(3)) // the icons a little up, away from the keys
 
         buttonArea = LinearLayout(context).apply {
             orientation = LinearLayout.HORIZONTAL
@@ -85,15 +78,14 @@ class ToolbarView(
         val toggle = FrameLayout(context).apply {
             setBackgroundResource(ripple())
             isClickable = true
-            contentDescription = context.getString(if (material) R.string.toolbar_menu else R.string.toolbar_toggle)
+            contentDescription = context.getString(R.string.toolbar_toggle)
             setOnClickListener { onButton(ToolbarButton.TOGGLE, it) }
-            if (!material) addView(toggleRing, LayoutParams(dp(26), dp(26), Gravity.CENTER))
+            addView(toggleRing, LayoutParams(dp(26), dp(26), Gravity.CENTER))
             addView(ImageView(context).apply {
-                val res = if (material) R.drawable.ic_m_menu else R.drawable.ic_toolbar_toggle_t
-                setImageDrawable(ContextCompat.getDrawable(context, res)?.mutate()?.apply { setTint(theme.label) })
-            }, if (material) LayoutParams(dp(24), dp(24), Gravity.CENTER) else LayoutParams(dp(26), dp(26), Gravity.CENTER))
+                setImageDrawable(ContextCompat.getDrawable(context, R.drawable.ic_toolbar_toggle_t)?.mutate()?.apply { setTint(theme.label) })
+            }, LayoutParams(dp(26), dp(26), Gravity.CENTER))
         }
-        row.addView(toggle, end())
+        row.addView(toggle, LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 1f))
         val middle = FrameLayout(context)
         middle.addView(buttonArea, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT))
         strip = LinearLayout(context).apply {
@@ -103,10 +95,10 @@ class ToolbarView(
         }
         // Slot order: second best | best | third best (the best one sits in the middle).
         for (i in 0 until 3) {
-            if (i > 0) strip.addView(View(context).apply { setBackgroundColor(theme.line) }, LinearLayout.LayoutParams(dp(1), dp(if (material) 24 else 20)))
+            if (i > 0) strip.addView(View(context).apply { setBackgroundColor(theme.popup) }, LinearLayout.LayoutParams(dp(1), dp(20)))
             val slot = TextView(context).apply {
                 gravity = Gravity.CENTER
-                textSize = if (material) 17f else 16f
+                textSize = 16f
                 maxLines = 1
                 ellipsize = android.text.TextUtils.TruncateAt.END
                 setTextColor(theme.label)
@@ -145,38 +137,13 @@ class ToolbarView(
         ((slots[1].parent) as FrameLayout).addView(more, LayoutParams(dp(36), dp(14), Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL))
         middle.addView(strip, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT))
         row.addView(middle, LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 6f))
-        val mic = icon(ToolbarButton.MIC, R.drawable.ic_tb_mic, R.string.toolbar_mic)
-        if (material) {
-            val circle = FrameLayout(context)
-            mic.background = PanelUi.pressable(PanelUi.rounded(theme.key, dp(17).toFloat()), theme)
-            mic.setPadding(0, 0, 0, 0)
-            circle.addView(mic, LayoutParams(dp(34), dp(34), Gravity.CENTER))
-            row.addView(circle, end())
-        } else {
-            row.addView(mic, end())
-        }
+        row.addView(icon(ToolbarButton.MIC, R.drawable.ic_tb_mic, R.string.toolbar_mic), LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 1f))
 
-        numpadLabel = TextView(context)
-        if (material) addMaterialButtons() else addButtons()
-        setActive(null)
-    }
-
-    /** Width of the first and the last button: an eighth of the bar, or as wide as in Google's keyboard. */
-    private fun end() = if (material) LinearLayout.LayoutParams(dp(46), LayoutParams.MATCH_PARENT) else LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 1f)
-
-    private fun addMaterialButtons() {
-        buttonArea.setPadding(dp(10), 0, dp(10), 0)
-        addToArea(icon(ToolbarButton.SETTINGS, R.drawable.ic_m_settings, R.string.toolbar_settings))
-        addToArea(icon(ToolbarButton.AI, R.drawable.ic_m_ai, R.string.toolbar_ai))
-        addToArea(icon(ToolbarButton.CLIPBOARD, R.drawable.ic_m_clipboard, R.string.toolbar_clipboard))
-    }
-
-    private fun addButtons() {
         addToArea(icon(ToolbarButton.EMOJI, R.drawable.ic_tb_emoji, R.string.toolbar_emoji))
         addToArea(icon(ToolbarButton.CLIPBOARD, R.drawable.ic_tb_clipboard, R.string.toolbar_clipboard))
         addToArea(icon(ToolbarButton.TEXT_EDIT, R.drawable.ic_tb_text_edit, R.string.toolbar_text_edit))
 
-        numpadLabel.apply {
+        numpadLabel = TextView(context).apply {
             text = "123"
             textSize = 8.5f
             typeface = Typeface.DEFAULT_BOLD
@@ -195,6 +162,7 @@ class ToolbarView(
         addToArea(numpad)
         addToArea(icon(ToolbarButton.AI, R.drawable.ic_tb_ai, R.string.toolbar_ai))
         addToArea(icon(ToolbarButton.SETTINGS, R.drawable.ic_tb_more, R.string.toolbar_settings))
+        setActive(null)
     }
 
     /**
@@ -205,11 +173,11 @@ class ToolbarView(
         buttons.forEach { (b, v) ->
             val color = when {
                 b == active -> theme.accent
-                b == ToolbarButton.MIC -> theme.toolbarMic
+                b == ToolbarButton.MIC -> ContextCompat.getColor(context, R.color.kb_toolbar_mic)
                 else -> theme.label
             }
             when {
-                b == ToolbarButton.AI && !material -> Unit
+                b == ToolbarButton.AI -> Unit
                 b == ToolbarButton.NUMPAD -> {
                     // A filled square with the digits cut out in the background colour.
                     numpadLabel.setTextColor(theme.background)
@@ -322,7 +290,7 @@ class ToolbarView(
             slot.setTextColor(theme.label)
             // Bangla words in Kalpurush, like the keys; the best one (middle) is bold.
             val face = if (word != null && BanglaFont.isBangla(word)) BanglaFont.typeface(context) else null
-            slot.setTypeface(face, if (i == 1 && !material) Typeface.BOLD else Typeface.NORMAL)
+            slot.setTypeface(face, if (i == 1) Typeface.BOLD else Typeface.NORMAL)
         }
         more.visibility = if (list.size > 3) VISIBLE else GONE
         updateMiddle()
@@ -361,7 +329,8 @@ class ToolbarView(
 
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
 
-    private companion object {
-        const val REMOVE_ASK_MS = 4_000L
+    companion object {
+        const val HEIGHT_DP = 44
+        private const val REMOVE_ASK_MS = 4_000L
     }
 }

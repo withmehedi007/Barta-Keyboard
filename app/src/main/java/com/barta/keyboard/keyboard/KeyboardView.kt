@@ -5,7 +5,6 @@ import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Paint
 import android.graphics.Path
-import android.graphics.Rect
 import android.graphics.RectF
 import android.graphics.Typeface
 import android.graphics.drawable.Drawable
@@ -19,7 +18,6 @@ import kotlin.math.abs
 import kotlin.math.floor
 import kotlin.math.max
 import kotlin.math.min
-import kotlin.math.roundToInt
 
 enum class ShiftState { OFF, ON, LOCKED }
 
@@ -35,9 +33,8 @@ enum class ShiftState { OFF, ON, LOCKED }
  * - sliding a finger onto another character key moves the press to that key;
  * - holding a key with long-press choices opens the popup; sliding picks a choice;
  * - delete fires on press and repeats while held;
- * - Default theme: holding space still opens the cursor mode; sliding on space moves a carousel of
- *   language names (drawn by [PopupOverlayView]) and switches language on release;
- * - Material theme: sliding on space moves the cursor at once; holding it shows the languages.
+ * - holding space still opens the cursor mode; sliding on space moves a carousel of language
+ *   names (drawn by [PopupOverlayView]) and switches language on release.
  */
 class KeyboardView(context: Context) : View(context) {
 
@@ -54,8 +51,6 @@ class KeyboardView(context: Context) : View(context) {
         /** A swipe to the left that started on ⌫: delete the whole field. */
         fun onDeleteSwipe()
         fun onSpaceSwipe(direction: Int)
-        /** A language chosen from the popup of a held space bar: its place in [languageNames]. */
-        fun onLanguagePicked(index: Int)
         fun onSpaceCursorStart()
         fun onSpaceCursorMove(steps: Int)
         fun onSpaceCursorEnd()
@@ -82,9 +77,7 @@ class KeyboardView(context: Context) : View(context) {
     var theme: KeyboardTheme = KeyboardTheme.navy(context)
         set(value) {
             field = value
-            applyShape()
-            icons.clear()
-            placeKeys()
+            drawVersion++
             invalidate()
         }
 
@@ -141,14 +134,9 @@ class KeyboardView(context: Context) : View(context) {
     private val density = resources.displayMetrics.density
     private fun dp(v: Float) = v * density
 
-    private var hGap = 0f
-    private var corner = 0f
-
-    private fun applyShape() {
-        hGap = dp(theme.shape.hGap)
-        corner = dp(theme.shape.corner)
-    }
-
+    private val hGap = dp(6f)
+    private val vGap = dp(6f)
+    private val corner = dp(4f)
     private val touchSlop = android.view.ViewConfiguration.get(context).scaledTouchSlop.toFloat()
     private val deleteSwipeThreshold = dp(48f)
 
@@ -157,10 +145,6 @@ class KeyboardView(context: Context) : View(context) {
      * Set by the service; shown in the slide box above the space bar.
      */
     var languageNameFor: ((direction: Int) -> String)? = null
-
-    /** The languages offered when space is held (Material), and the one in use. */
-    var languageNames: List<String> = emptyList()
-    var languageIndex = 0
 
     private var layout: KeyboardLayout? = null
     private var layoutGeneration = 0
@@ -179,28 +163,15 @@ class KeyboardView(context: Context) : View(context) {
 
     private var cursorModeActive = false
 
-    init {
-        applyShape()
-    }
-
     // ---------------------------------------------------------------- layout
 
     fun setKeyboardLayout(newLayout: KeyboardLayout) {
         cancelAllPointers()
         layout = newLayout
         layoutGeneration++
-        applySpace()
         requestLayout()
         placeKeys()
         invalidate()
-    }
-
-    /** Material: the first and the last key keep their distance from the edges, whatever the gap between the rows. */
-    private fun applySpace() {
-        val shape = theme.shape
-        val gap = layout?.vGap ?: shape.vGap
-        if (shape.topSpace == null || shape.bottomSpace == null) return
-        setPadding(paddingLeft, dp(shape.topSpace - gap / 2).roundToInt(), paddingRight, dp(shape.bottomSpace - gap / 2).roundToInt())
     }
 
     override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
@@ -221,7 +192,6 @@ class KeyboardView(context: Context) : View(context) {
         val current = layout ?: return
         val available = (width - paddingLeft - paddingRight).toFloat()
         if (available <= 0f) return
-        val vGap = dp(current.vGap ?: theme.shape.vGap)
         var y = paddingTop.toFloat()
         current.rows.forEachIndexed { rowIndex, row ->
             val rh = row.heightFactor * rowHeightPx
@@ -286,17 +256,14 @@ class KeyboardView(context: Context) : View(context) {
             keyPaint.color = when {
                 deleteArmed && key.code == KeyCode.DELETE -> theme.accent
                 pressedNow.contains(key) -> theme.keyPressed
-                isFunction(key) -> theme.functionKey
                 else -> theme.key // a released key goes back at once, like AOSP LatinIME
             }
-            val radius = if (key.round) r.height() / 2f else corner
-            canvas.drawRoundRect(r, radius, radius, keyPaint)
+            canvas.drawRoundRect(r, corner, corner, keyPaint)
             when {
                 key.code == KeyCode.SPACE && key.label.isEmpty() -> drawSpace(canvas, r)
-                key.icon == KeyIcon.NUMPAD -> drawNumpadIcon(canvas, r)
                 key.icon != null -> drawIcon(canvas, key, r, deleteArmed)
                 pk.text.isNotEmpty() -> {
-                    labelPaint.color = if (isFunction(key)) theme.functionLabel else theme.label
+                    labelPaint.color = theme.label
                     labelPaint.typeface = pk.face
                     labelPaint.textSize = pk.size
                     BanglaFont.drawText(canvas, pk.text, pk.x, pk.y, labelPaint)
@@ -312,25 +279,20 @@ class KeyboardView(context: Context) : View(context) {
         }
     }
 
-    private fun isFunction(key: Key) = key.function || key.code in FUNCTION_KEYS
-
     /** Works out the label and hint text, font, size and place of [pk] once (spec B5). */
     private fun prepareDraw(pk: PlacedKey) {
         if (pk.drawnFor == drawVersion) return
         pk.drawnFor = drawVersion
         val key = pk.key
         val r = pk.rect
-        val material = theme.material
-        val hintShown = key.hintFor(shifted) != null && (key.keepHint || !settings.symbolHintsHidden)
         pk.text = ""
         if (!(key.code == KeyCode.SPACE && key.label.isEmpty()) && key.icon == null) {
             val text = drawableText(key.displayLabel(shifted))
             if (text.isNotEmpty()) {
-                val small = key.labelSize == LabelSize.SMALL
-                val fontScale = BanglaFont.apply(context, labelPaint, text, if (material && small) MEDIUM_FONT else Typeface.DEFAULT)
+                val fontScale = BanglaFont.apply(context, labelPaint, text)
                 val letters = settings.letterSize / 100f
                 var size = fontScale * when (key.labelSize) {
-                    LabelSize.LARGE -> rowHeightPx * (if (!material) 0.40f else if (hintShown && BanglaFont.isBangla(text)) 0.42f else 0.45f) * letters
+                    LabelSize.LARGE -> rowHeightPx * 0.40f * letters
                     LabelSize.MEDIUM -> min(rowHeightPx * 0.40f, r.height() * 0.80f) * letters
                     LabelSize.SMALL -> rowHeightPx * 0.28f
                 }
@@ -341,87 +303,52 @@ class KeyboardView(context: Context) : View(context) {
                 labelPaint.textSize = size
                 val fm = labelPaint.fontMetrics
                 // Digits with a corner hint sit a little left, so the hint never touches them on narrow phones.
+                val hintShown = key.hintFor(shifted) != null && !settings.hideHints
                 val cx = if (key.labelSize == LabelSize.MEDIUM && hintShown) {
                     r.centerX() - r.width() * 0.12f
                 } else {
                     r.centerX()
                 }
                 // Like Ridmik, letters sit a little below the middle, under the corner hint.
-                // Material: a Bangla letter goes a little further down, away from its shift character.
-                val drop = when {
-                    key.code != KeyCode.CHAR || small -> 0f
-                    // Larger letters go a little further down, so they stay clear of the hint.
-                    !material -> r.height() * (0.04f + if (hintShown) max(0f, letters - 1f) * 0.15f else 0f)
-                    hintShown && BanglaFont.isBangla(text) -> r.height() * 0.11f
-                    else -> 0f
+                // Larger letters go a little further down, so they stay clear of the hint.
+                val drop = if (key.code == KeyCode.CHAR && key.labelSize != LabelSize.SMALL) {
+                    r.height() * (0.04f + if (hintShown) max(0f, letters - 1f) * 0.15f else 0f)
+                } else {
+                    0f
                 }
                 pk.text = text
                 pk.face = labelPaint.typeface
                 pk.size = size
                 pk.x = cx
-                pk.y = if (material) r.centerY() + drop + materialBaseline(key, text, fm) else r.centerY() + drop - (fm.ascent + fm.descent) / 2f
+                pk.y = r.centerY() + drop - (fm.ascent + fm.descent) / 2f
             }
         }
         val hint = key.hintFor(shifted)
-        if (hintShown && hint != null) {
+        if (!settings.hideHints && hint != null) {
             // Ridmik: bold hints on the English letter keys, regular ones elsewhere.
             val latinLetter = key.displayLabel(shifted).firstOrNull()?.let { it in 'a'..'z' || it in 'A'..'Z' } == true
-            val hintFont = if (material) MEDIUM_FONT else if (latinLetter) Typeface.DEFAULT_BOLD else Typeface.DEFAULT
-            val hintScale = BanglaFont.apply(context, hintPaint, hint, hintFont)
-            hintPaint.textSize = rowHeightPx * (if (material && latinLetter) 0.19f else if (latinLetter) 0.24f else 0.22f) * hintScale
+            val hintScale = BanglaFont.apply(context, hintPaint, hint, if (latinLetter) Typeface.DEFAULT_BOLD else Typeface.DEFAULT)
+            hintPaint.textSize = rowHeightPx * (if (latinLetter) 0.24f else 0.22f) * hintScale
             val fm = hintPaint.fontMetrics
             pk.hint = drawableText(hint)
             pk.hintFace = hintPaint.typeface
             pk.hintSize = hintPaint.textSize
-            pk.hintX = r.right - dp(if (material) 3f else 5f)
+            pk.hintX = r.right - dp(5f)
             pk.hintY = r.top + dp(2f) - fm.ascent
         } else {
             pk.hint = null
         }
     }
 
-    /**
-     * How far below the key's middle the text line is, as in Google's keyboard: small letters are
-     * centred by the height of an x, capitals and digits by their own height, so a small letter
-     * sits higher than it would on the capitals' line. Comma, full stop and ?123 are a little up.
-     */
-    private fun materialBaseline(key: Key, text: String, fm: Paint.FontMetrics): Float {
-        val c = text.singleOrNull() ?: ' '
-        val like = if (c in 'a'..'z') "x" else if (c in 'A'..'Z' || c in '0'..'9') "H" else null
-        if (like != null) {
-            labelPaint.getTextBounds(like, 0, 1, textBounds)
-            return textBounds.height() / 2f
-        }
-        val up = if (key.labelSize == LabelSize.SMALL) 0.015f else if (c == ',' || c == '.') 0.025f else 0f
-        return -(fm.ascent + fm.descent) / 2f - rowHeightPx * up
-    }
-
-    private val textBounds = Rect()
-
-    /** The 12 / 34 of the key that opens the number pad. */
-    private fun drawNumpadIcon(canvas: Canvas, r: RectF) {
-        labelPaint.color = theme.label
-        labelPaint.typeface = MEDIUM_FONT
-        labelPaint.textSize = rowHeightPx * 0.24f
-        labelPaint.letterSpacing = 0.12f
-        val line = rowHeightPx * 0.225f
-        val middle = r.centerY() - (labelPaint.ascent() + labelPaint.descent()) / 2f
-        canvas.drawText("12", r.centerX(), middle - line / 2f, labelPaint)
-        canvas.drawText("34", r.centerX(), middle + line / 2f, labelPaint)
-        labelPaint.letterSpacing = 0f
-    }
-
     private fun drawSpace(canvas: Canvas, r: RectF) {
         val color = if (cursorModeActive) theme.accent else theme.hint
         labelPaint.color = color
-        labelPaint.textSize = rowHeightPx * (if (theme.material) 0.28f else 0.32f) * BanglaFont.apply(context, labelPaint, spaceBarName)
+        labelPaint.textSize = rowHeightPx * 0.32f * BanglaFont.apply(context, labelPaint, spaceBarName)
         val fm = labelPaint.fontMetrics
         val cy = r.centerY()
         if (!cursorModeActive) {
             canvas.drawText(drawableText(spaceBarName), r.centerX(), cy - (fm.ascent + fm.descent) / 2f, labelPaint)
         }
-        // Material shows the arrows only while the cursor moves.
-        if (theme.material && !cursorModeActive) return
         // ◀ ▶ arrows: the space bar switches language by swiping, and moves the cursor when held.
         val half = labelPaint.measureText(spaceBarName) / 2f
         val offset = min(r.width() * 0.42f, max(r.width() * 0.31f, half + dp(18f)))
@@ -448,24 +375,18 @@ class KeyboardView(context: Context) : View(context) {
 
     private fun drawIcon(canvas: Canvas, key: Key, r: RectF, deleteArmed: Boolean) {
         val icon = when (key.code) {
-            KeyCode.SHIFT -> when (shiftState) {
-                ShiftState.LOCKED -> KeyIcon.CAPS
-                ShiftState.ON -> KeyIcon.SHIFT_ON
-                ShiftState.OFF -> KeyIcon.SHIFT
-            }
+            KeyCode.SHIFT -> if (shiftState == ShiftState.LOCKED) KeyIcon.CAPS else KeyIcon.SHIFT
             KeyCode.ENTER -> enterIcon
             KeyCode.DELETE -> KeyIcon.DELETE
             else -> key.icon ?: return
         }
-        val tint = if (theme.material) {
-            if (deleteArmed && key.code == KeyCode.DELETE) theme.background else if (isFunction(key)) theme.functionLabel else theme.label
-        } else when (key.code) {
+        val tint = when (key.code) {
             KeyCode.SHIFT -> if (shiftState == ShiftState.OFF) theme.icon else theme.accent
             KeyCode.DELETE -> if (deleteArmed) theme.background else theme.icon
             else -> theme.label
         }
         val d = iconDrawable(icon) ?: return
-        val size = min(rowHeightPx * (if (theme.material) materialIconSize(icon) else 0.46f), r.height() * 0.8f)
+        val size = min(rowHeightPx * 0.46f, r.height() * 0.8f)
         val left = (r.centerX() - size / 2).toInt()
         val top = (r.centerY() - size / 2).toInt()
         d.setBounds(left, top, left + size.toInt(), top + size.toInt())
@@ -473,28 +394,17 @@ class KeyboardView(context: Context) : View(context) {
         d.draw(canvas)
     }
 
-    /** Icon sizes compared with the row height, so each looks as large as in Google's keyboard. */
-    private fun materialIconSize(icon: KeyIcon): Float = when (icon) {
-        KeyIcon.DELETE -> 0.59f
-        KeyIcon.ENTER, KeyIcon.SHIFT -> 0.53f
-        KeyIcon.EMOJI -> 0.455f
-        else -> 0.49f
-    }
-
     private fun iconDrawable(icon: KeyIcon): Drawable? =
         icons.getOrPut(icon) {
-            val material = theme.material
             val res = when (icon) {
-                KeyIcon.SHIFT -> if (material) R.drawable.ic_m_shift else R.drawable.ic_key_shift
-                KeyIcon.SHIFT_ON -> if (material) R.drawable.ic_m_shift_on else R.drawable.ic_key_shift
-                KeyIcon.CAPS -> if (material) R.drawable.ic_m_caps else R.drawable.ic_key_caps
-                KeyIcon.DELETE -> if (material) R.drawable.ic_m_delete else R.drawable.ic_key_delete
-                KeyIcon.ENTER -> if (material) R.drawable.ic_m_enter else R.drawable.ic_key_enter
+                KeyIcon.SHIFT -> R.drawable.ic_key_shift
+                KeyIcon.CAPS -> R.drawable.ic_key_caps
+                KeyIcon.DELETE -> R.drawable.ic_key_delete
+                KeyIcon.ENTER -> R.drawable.ic_key_enter
                 KeyIcon.SEARCH -> R.drawable.ic_key_search
                 KeyIcon.SEND -> R.drawable.ic_key_send
-                KeyIcon.EMOJI -> if (material) R.drawable.ic_m_emoji else R.drawable.ic_key_emoji
+                KeyIcon.EMOJI -> R.drawable.ic_key_emoji
                 KeyIcon.TAB -> R.drawable.ic_key_tab
-                KeyIcon.NUMPAD -> return null // drawn as text, see drawNumpadIcon
             }
             ContextCompat.getDrawable(context, res)?.mutate() ?: return null
         }
@@ -514,12 +424,9 @@ class KeyboardView(context: Context) : View(context) {
         var spaceSwiped = false
         var deleteSwiped = false
         var cursorAnchorX = 0f
-        var cursorMoved = false
         var choices: List<String> = emptyList()
         var cells: List<RectF> = emptyList()
         var selected = 0
-        /** Where the finger was when the languages opened: the choice changes only once it moves. */
-        var popupAnchorX = Float.NaN
         /** Slid from a page key onto a character: the page key's page to go back to after typing it. */
         var returnTo: Key? = null
         var pageReturns = true
@@ -616,10 +523,7 @@ class KeyboardView(context: Context) : View(context) {
                 listener?.onKeyTap(key, "")
                 postDelayed(p.repeat, REPEAT_START_MS)
             }
-            KeyCode.SPACE -> postDelayed(
-                p.longPress,
-                if (theme.material) max(settings.longPressMs.toLong(), LANGUAGE_HOLD_MS) else settings.spaceCursorDelayMs.toLong(),
-            )
+            KeyCode.SPACE -> postDelayed(p.longPress, settings.spaceCursorDelayMs.toLong())
             KeyCode.TO_SYMBOLS, KeyCode.TO_SYMBOLS_2, KeyCode.TO_ALPHA -> {
                 pressPageKey(id, p)
                 return
@@ -670,10 +574,7 @@ class KeyboardView(context: Context) : View(context) {
                     if (abs(dx) > touchSlop || abs(dy) > touchSlop) removeCallbacks(p.longPress)
                     // The slide box shows only for a real sideways slide (spec C3), so a thumb
                     // drifting a few dp on a fast tap shows nothing.
-                    val slides = abs(dx) >= dp(SPACE_SLIDE_START_DP) && abs(dx) >= abs(dy)
-                    if (slides && theme.material) {
-                        startCursor(p, x)
-                    } else if (slides && !p.spaceSwiped) {
+                    if (!p.spaceSwiped && abs(dx) >= dp(SPACE_SLIDE_START_DP) && abs(dx) >= abs(dy)) {
                         p.spaceSwiped = true
                         startSlide(p.pk)
                     }
@@ -717,8 +618,6 @@ class KeyboardView(context: Context) : View(context) {
             }
             Mode.POPUP -> {
                 val first = p.cells.firstOrNull() ?: return
-                if (abs(x - p.popupAnchorX) < touchSlop) return
-                p.popupAnchorX = Float.NaN
                 val ox = overlayOffsetX()
                 val index = floor((x + ox - first.left) / first.width()).toInt()
                 p.selected = index.coerceIn(0, p.cells.lastIndex)
@@ -729,7 +628,6 @@ class KeyboardView(context: Context) : View(context) {
                 val steps = ((x - p.cursorAnchorX) / step).toInt()
                 if (steps != 0) {
                     p.cursorAnchorX += steps * step
-                    p.cursorMoved = true
                     listener?.onSpaceCursorMove(steps)
                 }
             }
@@ -782,17 +680,11 @@ class KeyboardView(context: Context) : View(context) {
                 overlay?.hidePopup()
                 val choice = p.choices.getOrNull(p.selected)
                 logTap(p, "popup:" + (choice ?: "none"), x, y)
-                if (key.code == KeyCode.SPACE) {
-                    listener?.onLanguagePicked(p.selected)
-                } else {
-                    choice?.let { listener?.onKeyTap(key, it) }
-                }
+                choice?.let { listener?.onKeyTap(key, it) }
             }
             Mode.CURSOR -> {
                 cursorModeActive = false
                 listener?.onSpaceCursorEnd()
-                // A thumb that only drifted on a fast space moved nothing: it still types the space.
-                if (theme.material && !p.cursorMoved) listener?.onKeyTap(key, " ")
             }
             Mode.PAGE, Mode.DONE -> Unit
         }
@@ -850,41 +742,14 @@ class KeyboardView(context: Context) : View(context) {
             }
             KeyCode.SPACE -> {
                 if (p.spaceSwiped) return
-                if (theme.material) openLanguages(p) else startCursor(p, p.lastX)
+                p.mode = Mode.CURSOR
+                p.cursorAnchorX = p.lastX
+                cursorModeActive = true
+                listener?.onSpaceCursorStart()
+                invalidate()
             }
             else -> Unit
         }
-    }
-
-    /** From here on the finger on the space bar moves the text cursor. */
-    private fun startCursor(p: Pointer, x: Float) {
-        removeCallbacks(p.longPress)
-        p.mode = Mode.CURSOR
-        p.cursorAnchorX = x
-        cursorModeActive = true
-        listener?.onSpaceCursorStart()
-        invalidate()
-    }
-
-    /** Space held (Material): the languages show above it with the next one chosen; letting go switches. */
-    private fun openLanguages(p: Pointer) {
-        val ov = overlay ?: return
-        val names = languageNames
-        if (names.size < 2 || p.pk.key.label.isNotEmpty()) return
-        p.mode = Mode.POPUP
-        p.choices = names
-        p.selected = (languageIndex + 1) % names.size
-        val r = p.pk.rect
-        val cellW = min(max(r.width() / names.size, dp(84f)), (ov.width - dp(8f)) / names.size)
-        val cellH = rowHeightPx * 0.95f
-        // The chosen name sits under the finger, so it stays chosen without a slide.
-        val left = (p.lastX + overlayOffsetX() - cellW * (p.selected + 0.5f)).coerceIn(dp(4f), max(dp(4f), ov.width - dp(4f) - cellW * names.size))
-        val top = max(0f, r.top + overlayOffsetY() - cellH - dp(4f))
-        p.cells = names.indices.map { RectF(left + it * cellW, top, left + (it + 1) * cellW, top + cellH) }
-        p.popupAnchorX = p.lastX
-        ov.showPopup(p.cells, names, p.selected)
-        listener?.onKeyPressFeedback(p.pk.key)
-        invalidate()
     }
 
     /**
@@ -1021,13 +886,6 @@ class KeyboardView(context: Context) : View(context) {
         private val PAGE_KEYS = setOf(KeyCode.TO_SYMBOLS, KeyCode.TO_SYMBOLS_2, KeyCode.TO_ALPHA)
         private const val PAGE_SLIDE_DP = 16f
         private const val PAGE_SETTLE_MS = 600L
-        /** Drawn in the theme's function-key colour. */
-        private val FUNCTION_KEYS = setOf(
-            KeyCode.SHIFT, KeyCode.DELETE, KeyCode.ENTER, KeyCode.TO_SYMBOLS, KeyCode.TO_SYMBOLS_2, KeyCode.TO_ALPHA,
-        )
-        private val MEDIUM_FONT: Typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
-        /** Space held this long (at least) shows the languages, so a slow space never switches. */
-        private const val LANGUAGE_HOLD_MS = 400L
         /** Key preview, as on the reference keyboard (spec A2). */
         private const val PREVIEW_HEIGHT_DP = 122f
         private const val PREVIEW_BELOW_KEY_TOP_DP = 50f

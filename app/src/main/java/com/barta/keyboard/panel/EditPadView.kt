@@ -90,7 +90,7 @@ class EditPadView(
             if (active) {
                 PanelUi.rounded(theme.accent, radius)
             } else {
-                PanelUi.rounded(theme.key, radius, PanelUi.dp(context, 1f), theme.line)
+                PanelUi.rounded(theme.key, radius, PanelUi.dp(context, 1f), theme.popup)
             },
             theme,
         )

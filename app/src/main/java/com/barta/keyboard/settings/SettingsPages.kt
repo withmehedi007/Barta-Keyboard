@@ -267,28 +267,6 @@ object SettingsPages {
 
     private fun layout(host: SettingsHost, into: LinearLayout) {
         val r = host.rows
-        // Each theme has its own switches for the number row and the small characters.
-        val materialRows = r.together(
-            r.switchRow(R.string.pref_number_row, R.string.pref_number_row_summary_material, KeyboardSettings.MATERIAL_NUMBER_ROW, d.materialNumberRow),
-            r.switchRow(R.string.pref_material_symbols, R.string.pref_material_symbols_summary, KeyboardSettings.MATERIAL_SYMBOLS, d.materialSymbols),
-        )
-        val defaultRows = r.together(
-            r.switchRow(R.string.pref_number_row, R.string.pref_number_row_summary, KeyboardSettings.NUMBER_ROW, d.numberRow),
-            r.switchRow(R.string.pref_large_number_row, null, KeyboardSettings.LARGE_NUMBER_ROW, d.largeNumberRow),
-            r.switchRow(R.string.pref_hide_hints, R.string.pref_hide_hints_summary, KeyboardSettings.HIDE_HINTS, d.hideHints),
-        )
-        val themeRows = LinearLayout(into.context).apply {
-            orientation = LinearLayout.VERTICAL
-            addView(materialRows)
-            addView(defaultRows)
-        }
-        val showRows: () -> Unit = {
-            val material = KeyboardSettings.load(into.context).material
-            materialRows.visibility = if (material) View.VISIBLE else View.GONE
-            defaultRows.visibility = if (material) View.GONE else View.VISIBLE
-        }
-        showRows()
-        r.refreshers += showRows
         val fixRow = r.switchRow(R.string.pref_phonetic_fix, R.string.pref_phonetic_fix_summary, KeyboardSettings.PHONETIC_FIX, d.phoneticFix)
         val showFix: () -> Unit = {
             fixRow.visibility = if (KeyboardSettings.load(into.context).banglaTyping == BanglaTyping.PROBHAT) View.GONE else View.VISIBLE
@@ -313,17 +291,9 @@ object SettingsPages {
         }
         section(
             host, into, null,
-            r.choiceRow(
-                R.string.pref_theme,
-                listOf(KeyboardStyle.DEFAULT to R.string.theme_default, KeyboardStyle.MATERIAL to R.string.theme_material),
-                get = { KeyboardSettings.load(into.context).style },
-                set = {
-                    host.prefs.edit().putString(KeyboardSettings.STYLE, it.name).apply()
-                    showRows()
-                },
-                note = into.context.getString(R.string.pref_theme_note),
-            ),
-            themeRows,
+            r.switchRow(R.string.pref_number_row, R.string.pref_number_row_summary, KeyboardSettings.NUMBER_ROW, d.numberRow),
+            r.switchRow(R.string.pref_large_number_row, null, KeyboardSettings.LARGE_NUMBER_ROW, d.largeNumberRow),
+            r.switchRow(R.string.pref_hide_hints, R.string.pref_hide_hints_summary, KeyboardSettings.HIDE_HINTS, d.hideHints),
             bangla,
             r.valueRow(R.string.pref_height_portrait, null, KeyboardSettings.HEIGHT_PORTRAIT, d.heightPortrait, 50, 130, 1, R.string.value_percent),
             r.valueRow(R.string.pref_height_landscape, null, KeyboardSettings.HEIGHT_LANDSCAPE, d.heightLandscape, 50, 130, 1, R.string.value_percent),
@@ -624,7 +594,7 @@ object SettingsPages {
         into.addView(status)
         val s = KeyboardSettings.load(ctx)
         val head = listOf(
-            "Barta ${AppUpdate.installed(ctx)}, height ${s.heightPortrait} %, theme ${s.style.name.lowercase()}, number row ${if (s.showNumberRow) "on" else "off"}, long press ${s.longPressMs} ms",
+            "Barta ${AppUpdate.installed(ctx)}, height ${s.heightPortrait} %, number row ${if (s.numberRow) "on" else "off"}, long press ${s.longPressMs} ms",
         )
         val app = ctx.applicationContext
         Thread {

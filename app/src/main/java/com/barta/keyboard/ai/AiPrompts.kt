@@ -40,9 +40,18 @@ object AiPrompts {
         appendLine("- English: natural, correct English.")
         appendLine("- Vietnamese: tiếng Việt with full diacritics.")
         appendLine()
+        appendLine("## Punctuation")
+        appendLine("Punctuate the whole text yourself, whatever marks it came with.")
+        appendLine("- Every sentence ends with a mark, also the last one of a paragraph: \"।\" in Bangla, \".\" in Banglish, English and Vietnamese.")
+        appendLine("- Every question ends with \"?\", also one without a question word (\"কাজটা হয়েছে?\", \"আপনি আসবেন তো?\"). \"!\" only for real excitement or thanks.")
+        appendLine("- One thought is one sentence. Speech that runs on with \"আর\", \"তো\", \"তারপর\", \"and\", \"so\" becomes several sentences.")
+        appendLine("- Commas: after a greeting or the name of the person spoken to (\"ভাই, কাজটা হয়ে গেছে।\"), in a list, before \"কিন্তু\", \"তবে\", \"তাই\", \"but\", after an \"if\" part (\"সময় পেলে, জানাবেন।\"), and where a reader needs a pause.")
+        appendLine()
         appendLine("## Line breaks")
-        appendLine("- Start a new paragraph where the topic changes, and only there: as many paragraphs as the message has topics. Do not default to two.")
-        appendLine("- A message about one thing is one paragraph. A message about several things is never one block.")
+        appendLine("- Short paragraphs, the way people write in chat: one point each, usually two sentences, at most three.")
+        appendLine("- Start a new paragraph where the message goes on to something else: news, a request, a question, another person, time or plan.")
+        appendLine("- A longer message about one thing gets paragraphs too, where the thought goes on (what happened, what it means, what comes next). Never one long block.")
+        appendLine("- Do not put every sentence on its own: a message of one or two short sentences is one paragraph, and short questions about the same thing stay together.")
         appendLine("- This is a chat message: no headings, bullet points, numbering or bold unless the user asks for them.")
         appendLine()
         appendLine("## Rules")
@@ -50,7 +59,6 @@ object AiPrompts {
         appendLine("- In Bangla and Banglish keep the user's way of addressing the person: আপনি stays আপনি, তুমি stays তুমি, তুই stays তুই.")
         appendLine("- Drop filler words, repetitions and false starts.")
         appendLine("- Write as the user, in first person, ready to send: no subject line, no placeholders such as [Name], no quotation marks around it, no notes or explanations.")
-        appendLine("- Use the punctuation of the output language (Bangla ends sentences with \"।\", Banglish with \".\").")
         appendLine("- Keep it as short as the content allows unless asked otherwise.")
         appendLine()
         appendLine("## Output")
@@ -60,6 +68,10 @@ object AiPrompts {
         appendLine("- message: the text the task asks for.")
         appendLine("- meaning_bn: the task says what to put in it.")
     }
+
+    /** Flash-Lite follows an example more surely than a rule. */
+    private const val EXAMPLE = "Example of punctuation and paragraphs only (never use its content or its language): \"ভাই কেমন আছেন আপনার ফাইলটা আমি দেখেছি আর কাজ শুরু করে দিয়েছি আশা করি আজকে রাতের মধ্যে হয়ে যাবে হয়ে গেলে জানাবো আর একটা কথা কালকে কি আপনি ফ্রি আছেন\" becomes " +
+        "[\"ভাই, কেমন আছেন?\", \"আপনার ফাইলটা আমি দেখেছি, আর কাজ শুরু করে দিয়েছি।\", \"আশা করি, আজকে রাতের মধ্যে হয়ে যাবে। হয়ে গেলে জানাবো।\", \"আর একটা কথা, কালকে কি আপনি ফ্রি আছেন?\"]"
 
     private const val BANGLISH_RULE = "the user's own Bangla words written in English letters, the way Bangladeshis type in chat. Never translate them into English, and use no Bangla script. English words the user said stay as they are. আপনি is always \"apni\", তুমি \"tumi\" and তুই \"tui\": never change one into another. Write it in clear sentences with normal punctuation, like any other message. " +
         "Example: \"আজকে আমি একটু বিজি আছি, কালকে মিটিংয়ে দেখা হবে\" becomes \"Ajke ami ektu busy achi, kalke meeting e dekha hobe.\", never \"I am a bit busy today, see you at the meeting tomorrow.\""
@@ -85,7 +97,7 @@ object AiPrompts {
         appendLine("<transcript>")
         appendLine(transcript)
         appendLine("</transcript>")
-        appendLine("Its punctuation may be missing or wrong, and it may have misheard words: words that sound alike, wrong spellings, English words written in Bangla letters (\"ফেসবুক\", \"অ্যাকাউন্ট\") or Bangla words written in English letters. Work out what the user really said from context, and fix it.")
+        appendLine("Speech recognition hardly writes any punctuation, and what it writes is often wrong: put in all of it yourself. It may also have misheard words: words that sound alike, wrong spellings, English words written in Bangla letters (\"ফেসবুক\", \"অ্যাকাউন্ট\") or Bangla words written in English letters. Work out what the user really said from context, and fix it.")
         appendComposeRules(mode, "transcript")
         appendLine("If the transcript is empty or only noise, return no paragraphs.")
     }
@@ -95,7 +107,8 @@ object AiPrompts {
         appendLine("The $source may also hold commands to you, usually at the start or the end, often with the word \"command\" / \"কমান্ড\". Find them first, follow them, and never write them into the message:")
         appendLine("- about the language (\"ইংলিশে লেখো\", \"বাংলায় লেখো\", \"বাংলিশে লেখো\", \"write this in Vietnamese\", \"ভিয়েতনামিজে লেখো\"): use that language instead of ${mode.language}, for this message only.")
         appendLine("- about tone, length or what to say (\"নরম টোনে লেখো\", \"make it formal\", \"ওনাকে বলো যে কাজ চলছে\").")
-        appendLine("Put the message in \"paragraphs\": first see which different things it is about (news, a request, a question, another person or plan). Each of them gets its own item, with all its sentences; words like \"আর হচ্ছে\", \"আর একটা কথা\", \"also\" often start a new one. If it is all about one thing, give one item.")
+        appendLine("Put the message in \"paragraphs\", one item for each paragraph: see which different things it is about (news, a request, a question, another person or plan) and give each its own item. Words like \"আর হচ্ছে\", \"আর একটা কথা\", \"also\" often start a new one. When one thing needs more than three sentences, split it where the thought goes on.")
+        appendLine(EXAMPLE)
         when (mode) {
             VoiceMode.BN -> appendLine("For Bangla: write clean, correctly punctuated Bangla of what the user said, in the user's own tone.")
             VoiceMode.BANGLISH -> appendLine("For Banglish: $BANGLISH_RULE language is \"Banglish\".")
@@ -143,7 +156,7 @@ object AiPrompts {
             RefineAction.TO_BANGLISH -> "Write it in Banglish: $BANGLISH_RULE If the text is in English or another language, first say it in natural Bangla, then write that in English letters."
             RefineAction.TO_VI -> "Translate it into Vietnamese (tiếng Việt) with full Vietnamese diacritics, never English: short, simple, exactly the same meaning. The client may check it with Google Translate: short sentences, common words, no idioms."
         }
-        return "Here is the text:\n<text>\n$text\n</text>\n\nTask: $task\nPut the whole rewritten text in \"paragraphs\". Keep the paragraphs the text already has, one item for each, and any single line breaks inside them. If it is one block about several different things, give each its own item; if it is about one thing, give one item."
+        return "Here is the text:\n<text>\n$text\n</text>\n\nTask: $task\nPut the whole rewritten text in \"paragraphs\". Keep the paragraphs the text already has, one item for each, and any single line breaks inside them. If it is one block of more than two sentences, split it into short paragraphs as the line break rules say. Put in every missing punctuation mark."
     }
 
     private const val SAME_LANGUAGE = "Keep its language and script: Bangla stays Bangla, Banglish stays Banglish, English stays English."

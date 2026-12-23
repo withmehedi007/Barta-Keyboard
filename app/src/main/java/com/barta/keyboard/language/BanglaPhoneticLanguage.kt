@@ -12,7 +12,6 @@ import com.barta.keyboard.keyboard.KeyRow
 object BanglaPhoneticLanguage : InputLanguage {
     override val id = "bn_phonetic"
     override val spaceBarName = "ফোনেটিক"
-    override val nativeName = "বাংলা (abc)"
     override val symbolsKeyLabel = "?১২৩"
     override val alphabetKeyLabel = "abc"
     override val hasLetterCase = false
@@ -28,7 +27,7 @@ object BanglaPhoneticLanguage : InputLanguage {
     override fun letterRows(): List<KeyRow> =
         EnglishLanguage.letterRows().map { row ->
             KeyRow(
-                row.keys.map { if (it.code == KeyCode.CHAR) it.with(popup = marks[it.label].orEmpty()) else it },
+                row.keys.map { if (it.code == KeyCode.CHAR) it.withPopup(marks[it.label].orEmpty()) else it },
                 row.heightFactor,
             )
         }

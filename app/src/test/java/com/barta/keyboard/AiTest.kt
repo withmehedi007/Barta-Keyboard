@@ -143,6 +143,7 @@ class AiTest {
         val system = AiPrompts.system("MY OWN RULE", "")
         assertTrue("MY OWN RULE" in system)
         assertFalse("only)" in system)
+        for (part in listOf("## Punctuation", "## Line breaks")) assertTrue(part in system)
         assertTrue("paragraphs" in AiPrompts.refine("x", RefineAction.FIX))
         assertTrue("Banglish" in AiPrompts.composeFromText("x", VoiceMode.BANGLISH))
     }

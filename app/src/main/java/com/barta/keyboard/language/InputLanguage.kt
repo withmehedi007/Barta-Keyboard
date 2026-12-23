@@ -19,9 +19,6 @@ interface InputLanguage {
     /** Name on the space bar, e.g. "English" or "প্রভাত". */
     val spaceBarName: String
 
-    /** The language's own name, e.g. "English" or "বাংলা": the space bar of the Material theme. */
-    val nativeName: String
-
     /** Label of the key that opens the symbols page, e.g. "?123" or "?১২৩". */
     val symbolsKeyLabel: String
 

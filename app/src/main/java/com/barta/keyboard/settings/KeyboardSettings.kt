@@ -5,9 +5,6 @@ import android.content.SharedPreferences
 
 enum class FeedbackMode { SYSTEM, ON, OFF }
 
-/** The look and arrangement of the keyboard (setting "Theme"). */
-enum class KeyboardStyle { DEFAULT, MATERIAL }
-
 /** How Bangla is typed: on Probhat keys, with English letters ("ami" → আমি), or both, as two languages. */
 enum class BanglaTyping { PROBHAT, PHONETIC, BOTH }
 
@@ -25,15 +22,9 @@ enum class ClipKeep(val millis: Long) {
  * secret keys get their own encrypted store in phase 4 and never live in these preferences.
  */
 data class KeyboardSettings(
-    val style: KeyboardStyle = KeyboardStyle.DEFAULT,
-    /** Number row of the Default theme; Material has its own switch, see [showNumberRow]. */
     val numberRow: Boolean = true,
     val largeNumberRow: Boolean = false,
     val hideHints: Boolean = false,
-    /** Material theme: the digits sit on the top letter row instead, as long as this is off. */
-    val materialNumberRow: Boolean = false,
-    /** Material theme: show @ # & … on the English letter keys. A long press types them either way. */
-    val materialSymbols: Boolean = false,
     val heightPortrait: Int = 80,
     val heightLandscape: Int = 80,
     /** Letters and digits on the keys, in percent of the size that goes with the keyboard height. */
@@ -60,16 +51,9 @@ data class KeyboardSettings(
     /** Debug aid: each key tap goes to logcat (tag BartaTaps). Never in password fields. */
     val logTaps: Boolean = false,
 ) {
-    val material: Boolean get() = style == KeyboardStyle.MATERIAL
-    val showNumberRow: Boolean get() = if (material) materialNumberRow else numberRow
-    val symbolHintsHidden: Boolean get() = if (material) !materialSymbols else hideHints
-
     companion object {
         const val FILE = "barta_settings"
 
-        const val STYLE = "keyboard_style"
-        const val MATERIAL_NUMBER_ROW = "material_number_row"
-        const val MATERIAL_SYMBOLS = "material_symbols"
         const val NUMBER_ROW = "number_row"
         const val LARGE_NUMBER_ROW = "large_number_row"
         const val HIDE_HINTS = "hide_hints"
@@ -100,15 +84,13 @@ data class KeyboardSettings(
         fun prefs(context: Context): SharedPreferences =
             context.applicationContext.getSharedPreferences(FILE, Context.MODE_PRIVATE)
 
-        // Up to v0.5.9 a "popup_anim_style" string was saved too. Nothing reads it any more, so an
-        // old value on a phone changes nothing.
+        // Older versions saved more: "popup_anim_style" (up to v0.5.9), "keyboard_style",
+        // "material_number_row" and "material_symbols" (v0.7.8 to v0.7.10, the Material theme).
+        // Nothing reads them any more, so an old value on a phone or in a backup changes nothing.
         fun load(context: Context): KeyboardSettings {
             val p = prefs(context)
             val d = DEFAULT
             return KeyboardSettings(
-                style = KeyboardStyle.entries.firstOrNull { it.name == p.getString(STYLE, null) } ?: d.style,
-                materialNumberRow = p.getBoolean(MATERIAL_NUMBER_ROW, d.materialNumberRow),
-                materialSymbols = p.getBoolean(MATERIAL_SYMBOLS, d.materialSymbols),
                 numberRow = p.getBoolean(NUMBER_ROW, d.numberRow),
                 largeNumberRow = p.getBoolean(LARGE_NUMBER_ROW, d.largeNumberRow),
                 hideHints = p.getBoolean(HIDE_HINTS, d.hideHints),

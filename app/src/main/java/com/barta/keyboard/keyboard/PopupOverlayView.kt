@@ -39,17 +39,11 @@ import kotlin.math.max
  */
 class PopupOverlayView(context: Context) : View(context) {
 
-    private val density = resources.displayMetrics.density
-
     var theme: KeyboardTheme = KeyboardTheme.navy(context)
-        set(value) {
-            field = value
-            corner = value.shape.popupCorner * density
-            previewCorner = value.shape.previewCorner * density
-        }
 
-    private var corner = theme.shape.popupCorner * density
-    private var previewCorner = theme.shape.previewCorner * density
+    private val density = resources.displayMetrics.density
+    private val corner = 6f * density
+    private val previewCorner = 4f * density
     private val textRect = RectF()
 
     private val bgPaint = Paint(Paint.ANTI_ALIAS_FLAG)
@@ -339,10 +333,6 @@ class PopupOverlayView(context: Context) : View(context) {
             val p = popupProgress
             val first = popupCells.first()
             val last = popupCells.last()
-            if (theme.popupDim > 0f) {
-                setColor(bgPaint, theme.background, p * theme.popupDim)
-                canvas.drawRect(0f, 0f, width.toFloat(), height.toFloat(), bgPaint)
-            }
             setColor(bgPaint, theme.popup, p)
             canvas.drawRoundRect(first.left, first.top, last.right, last.bottom, corner, corner, bgPaint)
             popupCells.forEachIndexed { i, cell ->
@@ -350,7 +340,7 @@ class PopupOverlayView(context: Context) : View(context) {
                     setColor(bgPaint, theme.popupSelected, p)
                     canvas.drawRoundRect(cell, corner, corner, bgPaint)
                 }
-                drawCentered(canvas, popupLabels[i], cell, cell.height() * 0.45f, p, color = if (i == popupSelected) theme.popupSelectedLabel else theme.label)
+                drawCentered(canvas, popupLabels[i], cell, cell.height() * 0.45f, p)
             }
         }
     }
@@ -415,8 +405,8 @@ class PopupOverlayView(context: Context) : View(context) {
      * A label centred in [r]. Too wide: a key preview's label is squeezed sideways ([squeeze],
      * spec A3); a long-press cell's is made smaller.
      */
-    private fun drawCentered(canvas: Canvas, text: String, r: RectF, size: Float, fraction: Float, squeeze: Boolean = false, color: Int = theme.label) {
-        setColor(textPaint, color, fraction)
+    private fun drawCentered(canvas: Canvas, text: String, r: RectF, size: Float, fraction: Float, squeeze: Boolean = false) {
+        setColor(textPaint, theme.label, fraction)
         textPaint.textScaleX = 1f
         textPaint.textSize = size * BanglaFont.apply(context, textPaint, text)
         val maxW = if (squeeze) r.width() - 8f * density else r.width() * 0.85f

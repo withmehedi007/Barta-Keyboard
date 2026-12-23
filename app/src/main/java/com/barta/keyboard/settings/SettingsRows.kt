@@ -106,13 +106,6 @@ class SettingsRows(private val activity: AppCompatActivity, private val prefs: S
         card.addView(row)
     }
 
-    /** Rows that show and hide together, with the same dividers as in a [card]. */
-    fun together(vararg rows: View): LinearLayout =
-        LinearLayout(activity).apply {
-            orientation = LinearLayout.VERTICAL
-            rows.forEach { add(this, it) }
-        }
-
     /** Small accent heading inside a group. */
     fun subheader(@StringRes res: Int): TextView =
         text(str(res), 13f, accent, bold = true).apply { setPadding(dp(16), dp(12), dp(16), dp(2)) }
