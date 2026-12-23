@@ -31,8 +31,8 @@ data class KeyboardSettings(
     val letterSize: Int = 100,
     val alwaysShowEnter: Boolean = true,
     val longPressMs: Int = 230,
-    /** ⌫ held this many seconds deletes whole words instead of letters. */
-    val deleteWordsAfterS: Int = 1,
+    /** ⌫ held this long deletes whole words instead of letters. */
+    val deleteWordsAfterMs: Int = 1000,
     /** The letter shown above the finger on each tap. The long-press popup comes either way. */
     val keyPopup: Boolean = true,
     val popupDismissMs: Int = 0,
@@ -64,7 +64,9 @@ data class KeyboardSettings(
         const val LETTER_SIZE = "letter_size"
         const val ALWAYS_SHOW_ENTER = "always_show_enter"
         const val LONG_PRESS_MS = "long_press_ms"
-        const val DELETE_WORDS_AFTER_S = "delete_words_after_s"
+        const val DELETE_WORDS_AFTER_MS = "delete_words_after_ms"
+        /** v0.7.13 saved whole seconds. */
+        private const val DELETE_WORDS_AFTER_S = "delete_words_after_s"
         const val KEY_POPUP = "key_popup"
         const val POPUP_DISMISS_MS = "popup_dismiss_ms"
         const val POPUP_ANIM_MS = "popup_anim_ms"
@@ -85,7 +87,15 @@ data class KeyboardSettings(
         val DEFAULT = KeyboardSettings()
 
         fun prefs(context: Context): SharedPreferences =
-            context.applicationContext.getSharedPreferences(FILE, Context.MODE_PRIVATE)
+            context.applicationContext.getSharedPreferences(FILE, Context.MODE_PRIVATE).also(::secondsToMs)
+
+        /** The time chosen in v0.7.13 stays, in milliseconds. */
+        private fun secondsToMs(p: SharedPreferences) {
+            if (!p.contains(DELETE_WORDS_AFTER_S)) return
+            val edit = p.edit().remove(DELETE_WORDS_AFTER_S)
+            if (!p.contains(DELETE_WORDS_AFTER_MS)) edit.putInt(DELETE_WORDS_AFTER_MS, p.getInt(DELETE_WORDS_AFTER_S, 1) * 1000)
+            edit.apply()
+        }
 
         // Older versions saved more: "popup_anim_style" (up to v0.5.9), "keyboard_style",
         // "material_number_row" and "material_symbols" (v0.7.8 to v0.7.10, the Material theme).
@@ -102,7 +112,7 @@ data class KeyboardSettings(
                 letterSize = p.getInt(LETTER_SIZE, d.letterSize),
                 alwaysShowEnter = p.getBoolean(ALWAYS_SHOW_ENTER, d.alwaysShowEnter),
                 longPressMs = p.getInt(LONG_PRESS_MS, d.longPressMs),
-                deleteWordsAfterS = p.getInt(DELETE_WORDS_AFTER_S, d.deleteWordsAfterS),
+                deleteWordsAfterMs = p.getInt(DELETE_WORDS_AFTER_MS, d.deleteWordsAfterMs),
                 keyPopup = p.getBoolean(KEY_POPUP, d.keyPopup),
                 popupDismissMs = p.getInt(POPUP_DISMISS_MS, d.popupDismissMs),
                 popupAnimMs = p.getInt(POPUP_ANIM_MS, d.popupAnimMs),

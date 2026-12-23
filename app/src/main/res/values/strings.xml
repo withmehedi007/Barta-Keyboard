@@ -143,7 +143,6 @@
 
     <string name="value_percent">%1$d%%</string>
     <string name="value_ms">%1$d ms</string>
-    <string name="value_s">%1$d s</string>
     <string name="value_plain">%1$d</string>
     <string name="version_footer">Version %1$s</string>
 

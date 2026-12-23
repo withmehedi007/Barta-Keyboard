@@ -778,7 +778,7 @@ class KeyboardView(context: Context) : View(context) {
     private fun onRepeat(p: Pointer) {
         if (p.mode != Mode.NORMAL || p.pk.key.code != KeyCode.DELETE) return
         val key = p.pk.key
-        if (SystemClock.uptimeMillis() - p.downAt < settings.deleteWordsAfterS * 1000L) {
+        if (SystemClock.uptimeMillis() - p.downAt < settings.deleteWordsAfterMs) {
             listener?.onKeyTap(key, "")
             postDelayed(p.repeat, REPEAT_INTERVAL_MS)
             return
