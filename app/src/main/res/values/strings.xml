@@ -218,7 +218,9 @@
     <string name="clipboard_nothing_to_paste">Clipboard is empty</string>
     <string name="voice_no_audio">The microphone sent no sound. Another app may be using it (a call, a voice note or the Google Assistant). Close it and try again.</string>
     <string name="voice_send_again">Send again</string>
+    <string name="voice_insert_heard">Insert my words</string>
     <string name="voice_pending">Your last recording was not turned into text yet.</string>
+    <string name="voice_pending_words">Your last voice message was not inserted yet.</string>
     <string name="voice_pending_delete">Record new</string>
     <string name="voice_pending_send">Send it</string>
     <!-- Voice typing: phone speech recognition path (v0.6.0) -->

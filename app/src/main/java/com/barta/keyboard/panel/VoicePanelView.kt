@@ -4,6 +4,7 @@ import android.Manifest
 import android.annotation.SuppressLint
 import android.content.Context
 import android.content.pm.PackageManager
+import android.content.res.Configuration
 import android.graphics.drawable.GradientDrawable
 import android.os.Handler
 import android.os.Looper
@@ -53,7 +54,8 @@ import com.barta.keyboard.keyboard.KeyboardTheme
  *   language); shows the transcript and its Bangla meaning.
  *
  * Fail-safe: a finished recording or transcript is kept until its text is in. If the AI call
- * fails it can be sent again, and if the keyboard closed mid-way, the next open offers it.
+ * fails it can be sent again or its words can go in as they were heard ([insertHeard]), and if
+ * the keyboard closed mid-way, the next open offers both.
  */
 @SuppressLint("ViewConstructor")
 class VoicePanelView(
@@ -375,6 +377,7 @@ class VoicePanelView(
                     AiRunner.message(it),
                     context.getString(R.string.voice_send_again),
                     secondary = context.getString(R.string.voice_speak_again) to { start() },
+                    heard = text,
                 ) { if (text != null) sendText(text, AiPrompts.Transcriber.LIVE) else send(file, false) }
             }
         }
@@ -435,6 +438,7 @@ class VoicePanelView(
                     AiRunner.message(it),
                     context.getString(R.string.voice_send_again),
                     secondary = context.getString(R.string.voice_speak_again) to { start() },
+                    heard = transcript,
                 ) { sendText(transcript, by) }
             }
         }
@@ -520,11 +524,17 @@ class VoicePanelView(
     /** The keyboard closed before the last recording became text: offer to send it now. */
     private fun showPending() {
         val col = column()
-        col.addView(ui.text(context.getString(R.string.voice_pending), 15f).apply { gravity = Gravity.CENTER }, wrap())
+        val text = waitingText()
+        val message = if (text != null) R.string.voice_pending_words else R.string.voice_pending
+        col.addView(ui.text(context.getString(message), 15f).apply { gravity = Gravity.CENTER }, wrap())
+        if (text != null) addHeard(col, text)
         val buttons = ui.row()
         buttons.addView(ui.button(context.getString(R.string.voice_pending_delete)) { start() })
         buttons.addView(ui.gapH(10))
-        val text = waitingText()
+        if (text != null) {
+            buttons.addView(ui.button(context.getString(R.string.voice_insert_heard)) { insertHeard(text) })
+            buttons.addView(ui.gapH(10))
+        }
         buttons.addView(ui.button(context.getString(R.string.voice_pending_send), primary = true) {
             if (text != null) sendText(text) else send(recorder.pending, false)
         })
@@ -608,19 +618,54 @@ class VoicePanelView(
         setBody(col)
     }
 
-    private fun showError(message: String, retryLabel: String, secondary: Pair<String, () -> Unit>? = null, retry: () -> Unit) {
+    /** [heard]: the words of a message the AI did not answer; they can go in without it. */
+    private fun showError(
+        message: String, retryLabel: String, secondary: Pair<String, () -> Unit>? = null, heard: String? = null, retry: () -> Unit,
+    ) {
         val col = column()
         col.addView(ui.text(message, 15f).apply { gravity = Gravity.CENTER }, wrap())
-        val buttons = ui.row()
-        buttons.addView(ui.button(ui.closeLabel()) { actions.closePanel() })
-        buttons.addView(ui.gapH(10))
-        if (secondary != null) {
-            buttons.addView(ui.button(secondary.first, onClick = secondary.second))
-            buttons.addView(ui.gapH(10))
+        if (heard != null) addHeard(col, heard)
+        val first = listOfNotNull(
+            ui.button(ui.closeLabel()) { actions.closePanel() },
+            secondary?.let { ui.button(it.first, onClick = it.second) },
+        )
+        val last = listOfNotNull(
+            heard?.let { ui.button(context.getString(R.string.voice_insert_heard)) { insertHeard(it) } },
+            ui.button(retryLabel, primary = true, onClick = retry),
+        )
+        // Four buttons need two rows, the important ones on top; sideways the keyboard is wide and low.
+        val rows = if (heard != null && !landscape) listOf(last, first) else listOf(first + last)
+        rows.forEachIndexed { i, buttons ->
+            val row = ui.row()
+            buttons.forEachIndexed { k, button ->
+                if (k > 0) row.addView(ui.gapH(10))
+                row.addView(button)
+            }
+            col.addView(row, wrap().apply { topMargin = ui.dp(if (i > 0) 8 else if (heard != null) 12 else 14) })
         }
-        buttons.addView(ui.button(retryLabel, primary = true, onClick = retry))
-        col.addView(buttons, wrap().apply { topMargin = ui.dp(14) })
         setBody(col)
+    }
+
+    private val landscape get() = resources.configuration.orientation == Configuration.ORIENTATION_LANDSCAPE
+
+    /** What was heard, the start of it, so the user sees what "Insert my words" puts in. */
+    private fun addHeard(col: LinearLayout, heard: String) {
+        col.addView(
+            ui.text(heard, 14f, theme.hint).apply {
+                gravity = Gravity.CENTER
+                maxLines = if (landscape) 1 else 2
+                ellipsize = android.text.TextUtils.TruncateAt.END
+            },
+            LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = ui.dp(6) },
+        )
+    }
+
+    /** The words as they were heard, without the AI: no punctuation, no other language. */
+    private fun insertHeard(heard: String) {
+        recorder.pending.delete()
+        pendingText.delete()
+        actions.insertDictation(heard)
+        actions.closePanel()
     }
 
     private fun cancel() {

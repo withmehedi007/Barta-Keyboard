@@ -77,6 +77,10 @@ Plan and decisions: `Reference/handoff.md`. This file only says where the code l
 
 The user found too few punctuation marks and line breaks. `AiPrompts.system` had one line about punctuation and the rule "one thing is one paragraph", so a long story came back as one block. Now it has a "Punctuation" part (an end mark for every sentence, "?" also without a question word, commas, run-on speech split) and a "Line breaks" part (one point each, usually two sentences, at most three; a short message stays whole). `composeFromText` also gives one example, which Flash-Lite follows more surely than a rule. Compared on the TECNO with a dozen dictated or typed messages in Bangla, Banglish, English and Vietnamese: long messages came back as short paragraphs with full punctuation. Time, one message five times each: 4.06 s before, 4.04 s after, on a slow evening for Gemini.
 
+## Voice typing when the AI does not answer (v0.7.12)
+
+Speech is text before the AI polishes it (`PhoneSpeech` or `LiveTranscript`). When only the second step fails, the error shows those words with "Insert my words": they go in as heard, without punctuation or another language, and Undo takes them back. The next open after a closed keyboard offers the same. Without words (no internet, or the whole recording went to the AI) the button is not there.
+
 ## Space for Android's own buttons
 
 The voice and AI panels need 250 dp; over a lower keyboard they make it grow (`KeyAreaLayout.minPanelHeight`).
