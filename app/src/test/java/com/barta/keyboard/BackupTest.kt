@@ -3,6 +3,7 @@ package com.barta.keyboard
 import com.barta.keyboard.backup.BackupFile
 import com.barta.keyboard.backup.SettingsMerge
 import com.barta.keyboard.suggest.DictionaryData
+import com.barta.keyboard.suggest.WordText
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -132,6 +133,17 @@ class BackupTest {
         val data = DictionaryData.fromJson(json, 1000)
         assertEquals(setOf("ok", "big"), data.counts().keys)
         assertTrue(data.words.values.all { it.last <= 1000 && it.count in 1..1_000_000 })
+    }
+
+    /** Another phone, or an older file, may still have single letters: they are no words to keep. */
+    @Test fun singleLettersAreNotKept() {
+        for (letter in listOf("ই", "ও", "b", "I", "\u09DF", "\u09AF\u09BC", "\u0995\u200D")) assertFalse(letter, WordText.worthKeeping(letter))
+        for (word in listOf("না", "কি", "এই", "ওর", "is", "I'm", "\u09A8\u09DF")) assertTrue(word, WordText.worthKeeping(word))
+        val json = JSONObject("""{"words":[["bn","ই",9,10],["bn","এই",3,10]],"pairs":[["bn","তুমি","ই",9,10],["bn","এ","কাজ",4,10]],"blocks":[["bn","ই",1,10]]}""")
+        val data = DictionaryData.fromJson(json, 1000)
+        assertEquals(setOf("এই"), data.counts().keys)
+        assertEquals(listOf("এ" to "কাজ"), data.pairs.values.map { it.first to it.second })
+        assertEquals(1, data.blocks.size) // a letter the user removed from the suggestions stays out
     }
 
     // ---- settings

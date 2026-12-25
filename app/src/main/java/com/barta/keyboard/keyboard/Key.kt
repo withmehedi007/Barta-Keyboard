@@ -98,10 +98,12 @@ class Key(
 /**
  * Text for drawing only. A lone combining mark (ঃ, and in phase 2 the Bangla vowel signs া ি ু …)
  * is drawn on a no-break space, so the font does not add a dotted circle around it.
+ * Reph (র্ before a letter) gets the no-break space too, so it is drawn as the stroke above a letter.
  * The committed text is never changed.
  */
 fun drawableText(text: String): String {
     if (text.isEmpty()) return text
+    if (text == REPH) return "\u00A0" + text
     return when (Character.getType(text.codePointAt(0))) {
         Character.NON_SPACING_MARK.toInt(),
         Character.COMBINING_SPACING_MARK.toInt(),
@@ -110,6 +112,9 @@ fun drawableText(text: String): String {
         else -> text
     }
 }
+
+/** র + hasanta: becomes reph on the letter typed next. */
+const val REPH = "র্"
 
 /** A row of keys. [heightFactor] scales the standard row height (the number row is shorter). */
 class KeyRow(val keys: List<Key>, val heightFactor: Float = 1f)

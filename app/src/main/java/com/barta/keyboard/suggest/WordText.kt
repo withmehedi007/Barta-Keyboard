@@ -51,10 +51,20 @@ object WordText {
     fun learnable(word: String): Boolean =
         word.length in 1..MAX_WORD && word.all { isWordChar(it) || it == '\'' } && isWordChar(word[0])
 
+    /**
+     * A word worth keeping: [learnable] and more than one letter. A single letter ("ই", "b") is
+     * no word to suggest: it would only take the place of a real one. It still counts as the word
+     * before the next one ("এ কাজ").
+     */
+    fun worthKeeping(word: String): Boolean =
+        learnable(word) && word.count { it != NUKTA && it != '\u200C' && it != '\u200D' } > 1
+
     private fun isInnerApostrophe(s: CharSequence, idx: Int) =
         s[idx] == '\'' && idx > 0 && idx + 1 < s.length && s[idx - 1].isLetter() && s[idx + 1].isLetter()
 
     private fun isTokenGlue(c: Char) = c.isDigit() || c == '@' || c == '/' || c == '_' || c == '.' || c == '#' || c == ':' || c == '\\'
 
     const val MAX_WORD = 30
+    /** The dot of ড় ঢ় য়, a character of its own in the stored spelling. */
+    private const val NUKTA = '\u09BC'
 }

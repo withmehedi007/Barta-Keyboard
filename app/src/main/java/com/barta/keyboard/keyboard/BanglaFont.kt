@@ -34,21 +34,24 @@ object BanglaFont {
      * so the phone would draw a dotted circle under the mark. Here the mark is shaped on
      * Kalpurush's own dotted circle (U+25CC) as its base, and every glyph except that circle is
      * drawn, so the mark sits where it would next to a letter. Android 12+ only; older phones
-     * draw the mark in the system font, which shows no circle.
+     * draw the mark in the system font, which shows no circle. Reph is the one mark typed before
+     * its letter, so its base comes after it.
      */
     fun drawText(canvas: Canvas, text: String, x: Float, y: Float, paint: Paint) {
         if (text.length < 2 || text[0] != '\u00A0' || cached == null || !isBangla(text)) {
             canvas.drawText(text, x, y, paint)
             return
         }
+        val mark = text.substring(1)
+        fun on(base: String) = if (mark == REPH) mark + base else base + mark
         if (Build.VERSION.SDK_INT < 31) {
             val face = paint.typeface
             paint.typeface = Typeface.DEFAULT
-            canvas.drawText(text, x, y, paint)
+            canvas.drawText(on("\u00A0"), x, y, paint)
             paint.typeface = face
             return
         }
-        val shaped = "\u25CC" + text.substring(1)
+        val shaped = on("\u25CC")
         val width = paint.measureText(shaped)
         val left = when (paint.textAlign) {
             Paint.Align.CENTER -> x - width / 2f

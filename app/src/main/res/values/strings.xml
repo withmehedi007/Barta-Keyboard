@@ -122,8 +122,6 @@
     <!-- Settings: keys -->
     <string name="section_keys">Keys</string>
     <string name="pref_long_press">Long-press duration</string>
-    <string name="pref_delete_words">Hold ⌫ to delete words</string>
-    <string name="pref_delete_words_summary">Holding ⌫ first deletes letter by letter. After this time it deletes word by word</string>
     <string name="pref_key_popup">Show key popup</string>
     <string name="pref_key_popup_summary">The large letter above your finger on each tap. Holding a key still shows its extra characters</string>
     <string name="pref_popup_anim">Key popup animation</string>

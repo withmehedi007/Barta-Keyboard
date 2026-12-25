@@ -311,8 +311,7 @@ object SettingsPages {
     private fun keys(host: SettingsHost, into: LinearLayout) {
         val r = host.rows
         section(host, into, R.string.sub_press,
-            r.valueRow(R.string.pref_long_press, null, KeyboardSettings.LONG_PRESS_MS, d.longPressMs, 100, 700, 10, R.string.value_ms),
-            r.valueRow(R.string.pref_delete_words, R.string.pref_delete_words_summary, KeyboardSettings.DELETE_WORDS_AFTER_MS, d.deleteWordsAfterMs, 500, 5000, 50, R.string.value_ms))
+            r.valueRow(R.string.pref_long_press, null, KeyboardSettings.LONG_PRESS_MS, d.longPressMs, 100, 700, 10, R.string.value_ms))
         val stayRow = r.valueRow(R.string.pref_popup_dismiss, R.string.pref_popup_dismiss_summary, KeyboardSettings.POPUP_DISMISS_MS, d.popupDismissMs, 0, 500, 10, R.string.value_ms)
         val showStay: () -> Unit = {
             stayRow.visibility = if (KeyboardSettings.load(into.context).keyPopup) View.VISIBLE else View.GONE

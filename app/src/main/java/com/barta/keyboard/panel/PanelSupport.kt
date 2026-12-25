@@ -20,6 +20,8 @@ interface PanelActions {
     fun insertText(text: String)
     /** Inserts dictated or AI text, with a space before it when it would touch the previous word. */
     fun insertDictation(text: String)
+    /** Puts [text] on the clipboard (and so in Barta's clipboard list). */
+    fun copyText(text: String)
     fun deleteOne()
     fun keyFeedback(view: View)
     fun closePanel()

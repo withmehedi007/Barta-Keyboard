@@ -4,6 +4,7 @@ import android.content.Context
 import android.os.SystemClock
 import android.util.Log
 import java.util.concurrent.ConcurrentHashMap
+import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.pow
 
@@ -11,7 +12,8 @@ import kotlin.math.pow
  * Picks the suggestions for the strip: completions of the word being typed, or next words after a
  * space. Built-in word and pair lists give the start; the user's own words and word pairs push
  * their choices up (spec D7). Words one letter off are found too (D3). No autocorrect: a
- * suggestion is only used when tapped.
+ * suggestion is only used when tapped. English letters also find Bangla words written with them
+ * ("kemon", the Banglish list, v0.7.15).
  *
  * [suggest] runs on a background thread (the service's suggestion thread); the lists it reads are
  * either read-only or synchronized.
@@ -30,6 +32,7 @@ class Suggester(context: Context) {
                 runCatching { lists[lang] = WordList.load(app, lang) }
                 pairLists[lang] = PairList.load(app, lang)
             }
+            runCatching { lists[BANGLISH] = WordList.load(app, BANGLISH) }
         }.start()
     }
 
@@ -110,6 +113,7 @@ class Suggester(context: Context) {
         val lang = WordText.lang(prefix)
         val prefixKey = BanglaText.key(prefix)
         val list = lists[lang]
+        val banglish = if (lang == "en") lists[BANGLISH] else null
         val prevKey = prev?.takeIf { WordText.lang(it) == lang }?.let(BanglaText::key)
 
         // Next words after the previous word, by key: they push matching completions up.
@@ -118,23 +122,19 @@ class Suggester(context: Context) {
         val userNext = HashMap<String, UserDictionary.Entry>()
         if (prevKey != null && personalized) user.next(lang, prevKey, 60).forEach { userNext[BanglaText.key(it.word)] = it }
 
-        val scores = HashMap<String, Double>()
+        // In the order found: with equal scores the more usual spelling stays first.
+        val scores = LinkedHashMap<String, Double>()
         val shown = HashMap<String, String>()
 
         fun score(key: String, rank: Int): Double {
-            var s = if (rank >= 0) builtInWord(rank) else 0.0
-            if (personalized) {
-                val e = user.entry(lang, key)
-                if (e != null) {
-                    // A learned word not in the built-in list needs two uses: hides one-off typos.
-                    if (rank < 0 && e.count < 2) return -1.0
-                    s += userWord(e)
-                } else if (rank < 0) {
-                    return -1.0
-                }
-            } else if (rank < 0) {
-                return -1.0
-            }
+            var s = max(
+                if (rank >= 0) builtInWord(rank) else 0.0,
+                banglish?.rank(key)?.takeIf { it >= 0 }?.let(::builtInWord) ?: 0.0,
+            )
+            val e = if (personalized) user.entry(lang, key) else null
+            // A learned word not in a built-in list needs two uses: hides one-off typos.
+            if (s == 0.0 && (e == null || e.count < 2)) return -1.0
+            if (e != null) s += userWord(e)
             builtInNext[key]?.let { s += builtInPair(it) }
             userNext[key]?.let { s += userPair(it) }
             return s
@@ -153,6 +153,7 @@ class Suggester(context: Context) {
 
         fun search(key: String, builtInLimit: Int, userLimit: Int, divide: Double) {
             list?.complete(key, builtInLimit)?.forEach { consider(it.key, it.word, it.rank, divide) }
+            banglish?.complete(key, builtInLimit)?.forEach { consider(it.key, it.word, list?.rank(it.key) ?: -1, divide) }
             if (personalized) {
                 for (e in user.wordsStartingWith(lang, key, userLimit)) {
                     val k = BanglaText.key(e.word)
@@ -178,12 +179,15 @@ class Suggester(context: Context) {
         // The closest word is a whole word one letter off ("আমী" → "আমি"): it counts more than a
         // longer word that only starts that way ("আমিও"), unless what is typed is a word itself.
         val exact = scores.keys.toHashSet()
-        val typedIsWord = (list?.rank(prefixKey) ?: -1) >= 0 || (personalized && (user.entry(lang, prefixKey)?.count ?: 0) >= 2)
+        val typedIsWord = (list?.rank(prefixKey) ?: -1) >= 0 || (banglish?.rank(prefixKey) ?: -1) >= 0 || (personalized && (user.entry(lang, prefixKey)?.count ?: 0) >= 2)
         for (variant in if (phonetic) emptySet() else TypoVariants.of(prefixKey, lang)) {
             // Not for a letter left out: "or" is no close match while "wor(ld)" is being typed.
             val wholeDivide = if (typedIsWord || variant.length < prefixKey.length) TYPO_DIVIDE else TYPO_WHOLE_DIVIDE
             list?.complete(variant, 8)?.forEach {
                 if (it.key !in exact) consider(it.key, it.word, it.rank, if (it.key == variant) wholeDivide else TYPO_DIVIDE)
+            }
+            banglish?.complete(variant, 8)?.forEach {
+                if (it.key !in exact) consider(it.key, it.word, list?.rank(it.key) ?: -1, if (it.key == variant) wholeDivide else TYPO_DIVIDE)
             }
             if (personalized) {
                 for (e in user.wordsStartingWith(lang, variant, 8)) {
@@ -193,14 +197,16 @@ class Suggester(context: Context) {
             }
         }
         TypoVariants.withoutLast(prefixKey)?.takeIf { it !in exact && !phonetic }?.let { k ->
-            val word = list?.word(k) ?: user.entry(lang, k)?.word?.takeIf { personalized }
+            val word = list?.word(k) ?: banglish?.word(k) ?: user.entry(lang, k)?.word?.takeIf { personalized }
             if (word != null) consider(k, word, list?.rank(k) ?: -1, TYPO_DIVIDE)
         }
 
-        return scores.entries
-            .sortedByDescending { it.value }
-            .take(MAX)
-            .map { matchCase(prefix, list?.word(it.key) ?: shown[it.key] ?: it.key) }
+        val best = scores.entries.sortedByDescending { it.value }.map { it.key }
+        // One spelling of a Bangla word is enough; a second one stays if it is an English word or the user's own.
+        val once = banglish?.oneSpelling(best) { key ->
+            (list?.rank(key) ?: -1) >= 0 || (personalized && (user.entry(lang, key)?.count ?: 0) >= 2)
+        } ?: best
+        return once.take(MAX).map { matchCase(prefix, list?.word(it) ?: shown[it] ?: it) }
     }
 
     /**
@@ -237,6 +243,7 @@ class Suggester(context: Context) {
 
     companion object {
         const val MAX = 18
+        private const val BANGLISH = "banglish"
         private const val TYPO_DIVIDE = 4.0
         private const val TYPO_WHOLE_DIVIDE = 1.5
         /** Phonetic typing: a word with the same sound, and one that starts with it. */

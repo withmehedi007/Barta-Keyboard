@@ -5,6 +5,7 @@ import com.barta.keyboard.keyboard.KeyCode
 import com.barta.keyboard.keyboard.KeyIcon
 import com.barta.keyboard.keyboard.KeyRow
 import com.barta.keyboard.keyboard.LabelSize
+import com.barta.keyboard.keyboard.REPH
 
 /**
  * Standard Probhat layout, placed as in the Ridmik screenshots.
@@ -62,7 +63,7 @@ object BanglaProbhatLanguage : InputLanguage {
         listOf(
             KeyRow(
                 listOf(
-                    bn("দ", "ধ"), bn("ূ", "ঊ"), bn("ী", "ঈ"), bn("র", RRA), bn("ট", "ঠ"),
+                    bn("দ", "ধ"), bn("ূ", "ঊ"), bn("ী", "ঈ"), bn("র", RRA, shiftHint = REPH), bn("ট", "ঠ"),
                     bn("এ", "ঐ", shiftHint = "ঞ"), bn("ু", "উ", shiftHint = "ৎ"), bn("ি", "ই"),
                     bn("ও", "ঔ"), bn("প", "ফ"), bn("ে", "ৈ"), bn("ো", "ৌ"),
                 ),

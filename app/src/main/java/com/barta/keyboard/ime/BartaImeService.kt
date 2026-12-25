@@ -415,7 +415,7 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
         scheduleRefresh()
     }
 
-    /** ⌫ held for a while: whole words go. One Undo brings back everything the hold deleted. */
+    /** ⌫ held with the finger moved up: whole words go. One Undo brings back everything the hold deleted. */
     override fun onDeleteWord(key: Key) {
         // The emoji search has only a word or two: letters are quick enough there.
         if (emojiSearch != null) return onKeyTap(key, "")
@@ -954,6 +954,11 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
     }
 
     override fun fieldToken(): Int = fieldToken
+
+    override fun copyText(text: String) {
+        clipboardManager?.setPrimaryClip(ClipData.newPlainText(null, text))
+        copiedToast(cut = false)
+    }
 
     override fun aiSource(): AiSource? {
         val ic = currentInputConnection ?: return null

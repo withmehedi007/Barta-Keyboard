@@ -1,0 +1,11023 @@
+# Built 2026-12-25 by tools/build_banglish.py from words_bn.txt: Bangla words in English letters, most frequent first, one word with its spellings per line. Sources as in words_bn.txt: hermitdave/FrequencyWords (OpenSubtitles 2018, CC BY-SA 4.0) and Wikipedia 20231101 (CC BY-SA 3.0).
+ami
+na
+tumi
+amar
+ki
+eta
+ar
+tomar
+ache ase
+se she
+ei
+amra amora
+kore
+hobe
+jonno zonno
+amader
+korte korote
+ekta ekota
+amake
+thik
+apni aponi
+to
+je ze
+tar
+theke
+kichu kisu
+sathe shathe
+kintu
+ekhane
+tomake
+hoy
+kon kono
+ekhon
+kotha
+mone
+jodi
+ebong
+niye
+apnar aponar
+chilo silo
+hoye
+take
+tara
+nei nai
+tahle tahole
+onek
+keno
+kora
+ha hae hya
+koro
+tai
+sob shob
+hoyeche hoyese hoise
+ek
+er
+hocche hosse hochhe
+jao zao
+kaj kaz
+ke
+kache kase
+shudhu sudhu
+ekti ekoti
+sar shar
+dao
+tader
+bhalo valo
+kothay
+diye
+ja za
+ekojon ekozon
+jani zani
+jete zete
+khub
+somoy shomoy
+korbe korobe
+jabe zabe
+chai
+pare
+shesh ses
+korar
+dhonnobad
+jokhon zokhon
+bolte bolote
+keu
+noy
+kori
+tui
+geche gese
+baba
+oke ok
+moto
+seta sheta
+hote
+chole
+oh
+ektu ekotu
+pari
+dekhte dekhote
+sobai shobai
+age
+dekha
+korchi korsi
+tini
+ber
+bole
+oi
+jay zay
+kor
+abar
+dite
+nam
+or
+parbe parobe
+naki
+kibhabe kivabe
+moddhe
+tomra tomora
+fire phire
+accha assa
+sahajjo shahajjo sahazzo
+apnake aponake
+manush manus
+ta
+ma
+cholo
+koreche korese
+dike
+dorkar
+sei shei
+asole ashole
+shuru suru
+ota
+dukhito
+din
+mane
+kinto
+tor
+tomader
+korche korse
+boro
+bolchi bolsi bolochi
+bisshas bissas
+bondho
+korechi koresi
+emon
+obosshoi oboshshoi obossoi
+nijer nizer
+karon
+korbo korobo
+beshi besi
+bochor bosor
+aso asho
+upor
+jacche jasse
+chesta
+taropor
+holo
+hei
+esob eshob
+dekho
+kichui kisui
+etai
+achi asi
+taka
+jacchi jassi zacchi
+jano zano
+bujhte bujhote
+aj
+bolo
+dhore
+kokhono
+kharap
+kemon
+plij pliz
+mara
+pochondo posondo
+sekhane shekhane
+chere sere
+chao
+nao
+somossa shomossha
+dekhe
+bhoy voy
+ni
+ekhono
+por
+thake
+sundor shundor
+tokhon
+bhul vul
+bhai vai
+okhane
+poronto
+notun
+pore
+thakte thakote
+ora
+jai
+onno
+khuje khuze
+bapare
+aro
+nite
+lok
+thakbe thakobe
+korun
+are
+phone
+meye
+bondhu
+hat
+lagbe lagobe
+eso esho
+jeno
+sotti shotti
+jibon zibon
+bol
+chinta
+somporke shomporke
+chele sele
+eto
+jeta zeta
+samne shamne samone
+jinis jinish zinis
+parbo parobo
+khuboi
+eti
+halo
+chilam silam
+opekkha
+korben koroben
+sobkichu sobkisu shobkichu sobokichu
+hoyto hoyoto
+uchit
+bepar byapar
+chara sara
+niche
+thako
+paro
+nischito
+hole
+eseche esese esheche
+ba
+sobcheye shobcheye sobocheye
+prothom
+ekhan
+joldi jolodi zoldi
+koto
+proyojon proyozon
+jante janote zante
+asbe ashbe asobe
+hoo
+ese eshe
+korcho korso korocho
+erokom
+sobosomoy shoboshomoy
+oder
+dui
+dekh
+toiri
+jon zon
+paren
+hate
+asche asse ashche asoche
+ekdom
+doya
+lagche lagse lagoche
+jak zak
+chay
+mere
+sottii shottii
+baire
+besh bes
+aste ashte asote
+guli
+bola
+diyeche diyese
+etar
+peyechi peyesi
+esechi esesi eshechi
+puro
+egulo
+jan zan
+jayga jayoga zayga
+choto
+amio
+giye
+chol
+taratari
+minit
+moja moza
+bari
+asha asa
+toke
+boleche bolese
+jekhane zekhane
+ebar
+jabo zabo
+thamo
+pulish pulis
+kauke
+hok
+nijeke nizeke
+jara zara
+shunte sunte shunote
+manusher manuser
+bose boshe
+fele phele
+hoyechilo hoyesilo
+jane zane
+upre upore
+matha
+mi
+dekhi
+gari
+cheye
+khun
+ashe
+songe shonge
+matro
+othoba
+aschi assi ashchi asochi
+pawa paoa
+korle korole
+darao
+jawa jaoa
+hoyni hoyoni
+majhe
+dicchi dissi
+apnader aponader
+rate
+acho
+dey
+chup
+bhule vule
+bebohar babohar
+obostha oboshtha
+mis mish
+koren
+sobaike shobaike
+tobe
+etake
+sobar shobar
+pete
+ay
+baccha
+beche
+hisebe hishebe
+jawar zawar
+parchi parsi parochi
+eka
+uni
+bolechi bolesi
+ebhabe evabe
+pabe
+dekhechi dekhesi
+drut
+proti
+bhitre bhitore vitre
+pagol
+apnara aponara
+dure
+juddho zuddho
+pray
+jar zar
+dibe
+noi
+nischoyi
+biye
+janen zanen
+lage
+shanto santo
+shubh subh shuv
+asol
+ekoi
+korecho koreso
+khobor
+ekbar
+babar
+khushi khusi
+rakho
+bolbe bolobe
+agei
+par
+giyeche giyese
+deoa dewa
+gelo
+sujog shujog suzog
+chan
+kaje kaze
+aslei ashlei asolei
+sombhob shombhob somvob
+achen asen
+jaygay jayogay zaygay
+bolche bolse boloche
+debe
+howar
+jothesto zothesto
+dorja doroja dorza
+rekhe
+ekhanei
+emonki emonoki
+poth
+chokh
+kina
+tin
+janina zanina
+royeche royese
+bhetre bhetore vetre
+jate zate
+kothao
+prosno
+rakhte rakhote
+uttor
+edike
+deya
+bhabe vabe
+baparta baparota
+prostut proshtut
+amaderke amaderoke
+korchen korsen korochen
+dekhchi dekhsi dekhochi
+sona shona
+chomotkar
+khabar
+bolar
+hai
+korechilam koresilam
+hum
+de
+ah
+bhebechilam bhebesilam vebechilam
+korechen koresen
+pani
+barite
+gele
+boli
+kebol
+shudhumatro sudhumatro
+dekhun
+shobdo sobdo
+khoma
+nosto
+hotta
+eksathe ekshathe ekosathe
+sombhobot shombhobot somvobot
+sohoj shohoj sohoz
+kapten
+diyechi diyesi
+rasta rashta
+bolun
+re
+amay
+bolechilam bolesilam
+rokkha
+baki
+kacho kaso
+karo
+tumii
+kothin
+kolo
+bos bosh
+number
+khoda
+raja raza
+dhongs dhongsh
+jibner jiboner zibner
+thakar
+sotto shotto
+kosto
+peye
+pichne pisne pichone
+shon son
+dhoro
+mon
+amii
+mukh
+ekhonoi
+mittha
+churi
+eke
+upay
+jemon zemon
+biday
+thak
+setai shetai
+isshor issor
+aghat
+ekmatro ekomatro
+kokhnoi kokhonoi
+asun ashun
+pacchi passi
+kom
+thaka
+jantam janotam zantam
+kar
+rakha
+dibo
+hajar hazar
+hariye
+gechi gesi
+hari
+asar ashar
+jigges jiggesh zigges
+howa hoa
+shokti sokti
+siddhanto shiddhanto
+khela
+sore shore
+poriskar
+korlam korolam
+nirapod
+debo
+khete
+chile sile
+bad
+bolbo bolobo
+chobi sobi
+pechne pesne pechone
+mohan
+ete
+kajer kazer
+bolle bolole
+sokol
+basay bashay
+korechilo koresilo
+kiser kisher
+deri
+jana zana
+taina
+tomay
+thakle thakole
+thekei
+firiye phiriye
+ostro oshtro
+shala sala
+parben paroben
+sagotom shagotom
+arekta arekota
+karne karone
+taderke taderoke
+name
+khule
+iccha issa
+sothik shothik
+chacchi chassi
+mayer
+ghore
+poribar
+pa
+jonne zonne
+mistar mishtar
+prithibir
+maf maph
+bolcho bolso bolocho
+mrittur
+dara
+chek
+nije
+dei
+dhorner dhoroner
+bishesh bises
+mathay
+ajke
+kal
+kokhon
+daktar
+bar
+prothme prothome
+nijei nizei
+bishoy bisoy
+rokto
+opor
+chilen silen
+golpo
+got
+ekdin ekodin
+lorai
+ager
+darun
+pay
+kheye
+jaccho jasso zaccho
+shunechi shunesi sunechi sunesi
+shopno sopno
+priyo
+dhorte dhorote
+dol
+sokal shokal
+bhaloi valoi
+stri shtri
+khali
+du
+bochrer bosrer bochorer
+odbhut odvut
+chotto
+khomta khomota
+korini
+pai
+pan
+gan
+bolen
+shono sono
+guruttopurno
+ongsh ongs
+alada
+koyek
+uthe
+marte marote
+jodio zodio
+mrit
+proman
+labh lav
+pashe pase
+baje baze
+pothe
+felbe felobe phelbe
+kete
+dharna dharona
+jonnoi zonnoi
+sahos shahosh
+tumio
+dhire
+shoktishali soktisali
+tottho
+somoye
+esecho eseso eshecho
+perechi peresi
+mukto
+takao
+dile
+dosto doshto
+meyer
+tate
+nijeder nizeder
+era
+shune sune
+he
+hoyot
+jiggasa jiggasha ziggasa
+peyeche peyese
+chalu
+ante anote
+dosh dos
+gopon
+pawar
+poriborton
+biruddhe
+giyechilo giyesilo
+rat
+lukiye
+onubhob onuvob
+tule
+giyechilam giyesilam
+thikoi
+ontot
+bolechen bolesen
+porikkha
+hobena
+boso bosho
+chaile
+boyos boyosh
+bacchader
+poribarer
+parbena parobena
+joto
+osombhob oshombhob osomvob
+sera shera
+bodle bodole
+eito
+korto koroto
+bebostha
+kheyal
+mas mash
+mohila
+jibne jibone zibne
+hoto
+temon
+takar
+samanno shamanno
+cholche cholse choloche
+kichuta kisuta
+osadharon oshadharon
+mrittu
+ekhni ekhoni
+dhora
+diner
+kalo
+boka
+bhebe vebe
+koreni
+profesor profeshor prophesor
+ferot pherot
+egiye
+onumti onumoti
+chitkar
+sokale
+soja shoja soza
+dolar
+korchilam korsilam korochilam
+legeche legese
+jibito zibito
+bonduk
+bolchen bolsen bolochen
+odhikar
+bikri
+nin
+bollam bololam
+lekha
+dicche disse
+prithibi
+holam
+ashi
+sabdhane shabdhane sabodhane
+dekhar
+rakhbe rakhobe
+kortam korotam
+bolechilo bolesilo
+sondeho shondeho
+bahire
+dio
+sadharon shadharon
+hoyechi hoyesi
+jahaj zahaz
+tham
+meyeke
+gulo
+ghotna ghotona
+korei
+iyaho
+cheyeo
+mojar mozar
+felo phelo
+char
+bolecho boleso
+bolechile bolesile
+korlo korolo
+sekend shekend
+eita
+dilam
+kajta kajota kazta
+chehara
+thaki
+shara
+paliye
+pele
+eisob eishob
+paben
+jonab zonab
+sabdhan shabdhan sabodhan
+maddhome
+jorjo zorzo
+somoyer shomoyer
+pach
+obosthay oboshthay
+chini
+dhor
+soptaho shoptaho
+dekhle dekhole
+chokhe
+skule shkule
+hay
+parini
+babake
+purno purono
+porikolpona
+bon
+porer
+jake zake
+bhalobasi bhalobashi valobasi
+mar
+bondhura
+lokder lokoder
+dayitto
+more
+gelam
+felechi felesi phelechi
+bhenge venge
+somman shomman
+kothakar
+shohor sohor
+prodhan
+noo
+ji zi
+chokher
+porichoy
+bhaggo vaggo
+jhamela
+jogajog zogazog
+bishoye bisoye
+ghrina
+dewar
+bas bash
+moddhei
+shohrer sohrer shohorer
+hobar
+bhalobasa bhalobasha valobasa
+dur
+duto
+bhag vag
+ekebare
+baniye
+atke atoke
+shohre sohre shohore
+kachakachi kasakasi
+bujhechi bujhesi
+eropor
+debta debota
+adesh ades
+boi
+beriye
+niyeche niyese
+thakbo thakobo
+feleche felese pheleche
+tora
+asbo ashbo asobo
+eder
+ghor
+dekhate
+jore zore
+dariye
+plan
+gorom
+hisabe hishabe
+motoi
+madam
+partam parotam
+dekhao
+onusoron onushoron
+parle parole
+porichito
+somadhan shomadhan
+poreche porese
+rume
+koi
+ghure
+cheyechilam cheyesilam
+rokom
+ghonta
+dujon duzon
+birokto
+rakh
+khola
+koriye
+lord
+hoytoba hoyotoba
+unar
+jebhabe jevabe zebhabe
+fel phel
+deyar
+mastar mashtar
+te
+jonmo zonmo
+agun
+cheler seler
+somporko shomporko
+raji razi
+peyechilam peyesilam
+mene
+nirapotta
+morte morote
+mai
+niu
+porte porote
+dik
+rater
+shanti santi
+jene zene
+somosto shomoshto
+redi
+thamao
+manushke manuske manushoke
+bollo bololo
+ejent ezent
+jinista jinishta jinisota zinista
+dekhacche dekhasse
+sathei shathei
+gud
+pitar
+ghoteche ghotese
+niyom
+miliyon
+ditiyo
+miniter
+as ash
+ghum
+chaina
+rastay rashtay
+rum
+dekhecho dekheso
+felte felote phelte
+khoti
+president preshident
+ore
+gach gas
+jabar zabar
+grohon
+bachate
+rekho
+shokto sokto
+lokta lokota
+dekhlam dekholam
+meyeta
+garir
+takiye
+kicchu kissu
+prithibite
+esechen esesen eshechen
+chukti
+ortho
+dhur
+mukhe
+shighroi sighroi
+lokkhjo lokkhzo
+jotokkhon zotokkhon
+kobe
+sompurno shompurno
+korechile koresile
+borong
+ebhabei evabei
+kahini
+bhetor vetor
+segulo shegulo
+lokojon lokozon
+cholbe cholobe
+garite
+ajker ajoker azker
+dam
+keui
+sotorko shotorko
+agamikal
+hoyna hoyona
+shorir sorir
+laglo lagolo
+monojog monozog
+paccho passo
+lokera
+school
+jei zei
+kapor
+ain
+ne
+allah
+shikar sikar
+shunun sunun
+bishal bisal
+oderke oderoke
+kofi kophi
+lomba
+uphar upohar
+rag
+hamla hamola
+ejonnoi ezonnoi
+jaben zaben
+bacchara
+dekhbe dekhobe
+ofisar ofishar ophisar
+man
+alo
+korona
+hah
+lal
+pulisher puliser
+dan
+kingba
+esechilo esesilo eshechilo
+ogulo
+kod
+parobna parobona
+pathiye
+jege zege
+malik
+ammu
+banate
+diyechen diyesen
+nojor nozor
+riport
+khetre
+ekojonke ekojonoke ekozonke
+bhinno vinno
+juddher zuddher
+puropuri
+abaro
+jader zader
+thakun
+kichur kisur
+cholun
+cha
+niyechi niyesi
+prarthona
+diyechilo diyesilo
+osustho oshushtho
+koris korish
+pelam
+loker
+hasi hashi
+thekeo
+akromon
+shasti shashti sasti
+sristi shristi
+buddhi
+make
+den
+banano
+obosthan oboshthan
+jaygata jayogata zaygata
+niyontron
+khao
+sobosomoyoi shoboshomoyoi
+chul
+prottek
+rakhar
+peyecho peyeso
+nebe
+prokash prokas
+jehetu zehetu
+kes kesh
+tobuo
+sabtaitel shabtaitel sabotaitel
+kara
+janar zanar
+bujhecho bujheso
+ordhek
+shas shash sas
+betha
+protidin
+franko phranko
+cheleke seleke
+poro
+amaroo
+thamate
+joruri zoruri
+porbe porobe
+chabi
+bujhe
+diyechilam diyesilam
+neya
+onekta onekota
+nichu
+parchina parsina parochina
+konta konota
+olpo
+sobkichui sobkisui shobkichui sobokichui
+pichu pisu
+probhu provu
+poroborti
+of oph
+mullo
+obossho obosso
+pabo
+chaliye
+bese
+sontan shontan
+amare
+bachao
+bolechilen bolesilen
+pao
+bolben boloben
+kam
+boma
+tim
+bhoyanok voyanok
+shami sami
+bondhuder
+balo
+holeo
+nicchi nissi
+hater
+samle shamle samole
+meshin mesin
+gechen gesen
+ap
+prem
+tren
+kothai
+iya
+felbo felobo phelbo
+faltu falotu phaltu
+baddho
+moner
+desher deser
+khujte khujote khuzte
+wao
+biyer
+mathar
+piche pise
+chaccho chasso
+bolini
+sharlok sarlok
+uddhar
+jeo zeo
+shoytan soytan shoyotan
+khawa khaoa
+ana
+lain
+dekhini
+dilo
+debhid devid
+dourao
+ti
+jog zog
+hiro
+nibe
+daran
+hridoy
+rekheche rekhese
+kake
+marar
+onubad
+meyeder
+duita
+etao
+bujhle bujhole
+maro
+theko
+chithi
+shotru sotru
+hoiche
+saheb shaheb
+bai
+gondho
+iyesang iyeshang
+bangla
+bastob bashtob
+bebsa babsa
+okhanei
+aut
+pouche pouse
+shuye suye
+god
+fela phela
+bah
+lege
+haspatale hashpatale hasopatale
+korchis korsis korchish korochis
+bhobisshot bhobissot vobisshot
+probesh probes
+sundori shundori
+bokti
+neme
+nahle nahole
+jele zele
+pobitro
+nilo
+setar shetar
+bag
+charai sarai
+barir
+choy soy
+bollen bololen
+bolchilam bolsilam bolochilam
+ofise ofishe ophise
+awaj awaz
+jadu zadu
+sabhabik shabhabik savabik
+opradh oporadh
+lash las
+da
+bishram bisram
+ney
+isshorer issorer
+baji bazi
+sada shada
+chorom
+mishon mison
+bujhlam bujholam
+khabe
+rakhun
+wel
+panir
+kothata
+janate zanate
+dine
+aidiya
+arektu arekotu
+jotno zotno
+korchilo korsilo korochilo
+onnanno
+pathano
+hothat
+sorasri shorashri sorasori
+kukur
+joni zoni
+neoa newa
+diyecho diyeso
+gadha
+hobo
+soriye shoriye
+bebi
+on
+utho
+joy zoy
+bhabo vabo
+sporsho shporsho sporso
+rakhe
+sottikarer shottikarer
+homos homosh
+kamera
+chinte chinote
+kupar
+otho
+buro
+doktor
+toder
+nio
+ranna
+jayni jayoni zayni
+kard
+chilna silna chilona
+abaroo
+obsheshe obsese obosheshe
+ekkhuni
+bojha
+bank
+eije eize
+video
+sohho shohho
+jacchen jassen zacchen
+chap
+esber eshber esober
+chelera selera
+bhabte bhabote vabte
+mail
+bipodojonok bipodozonok
+uddessho uddesso
+pathor
+muhurte
+eksokiuj ekshokiuj eksokiuz
+jekon zekon
+porechi poresi
+onujayi onuzayi
+janis janish zanis
+parti
+otar
+chakri chakori
+cholte cholote
+rekord
+onurodh
+achoron
+abbu
+dekhiye
+ordar
+onnoder
+macho maso
+sekhanei shekhanei
+meyera
+gotkal gotokal
+mile
+miya
+misti
+bhitor vitor
+obak
+sam sham
+mama
+rong
+um
+gobhir govir
+bipde bipode
+besto busy
+namer
+khelte khelote
+ene
+klanto
+putro
+sofol shofol sophol
+dim
+ondhokar
+kine
+parlam parolam
+bortho
+batha
+purush purus
+bhasha bhasa vasha
+jayna jayona zayna
+anondo
+bissher bisser
+bhabchilam bhabsilam bhabochilam vabchilam
+korechilen koresilen
+joggo zoggo
+sistem shishtem
+khoroch
+jenarel zenarel
+ekhankar ekhanokar
+dekhechilam dekhesilam
+pokkhe
+cheleta seleta
+ektai ekotai
+shikkha sikkha
+kosom koshom
+laf laph
+sutrang shutrang sutorang
+soboi shoboi
+mises mishesh
+thanda
+ful phul
+parena
+khol
+sarajibon sharajibon sarazibon
+obhinondon ovinondon
+potar
+korbi korobi
+matite
+paini
+ageo
+bipod
+atta
+bikkhat
+hoi
+upbhog upobhog upvog
+chor
+pathiyeche pathiyese
+morar
+dukh
+ekai
+mereche merese
+mod
+mote
+sedin shedin
+shopoth sopoth
+durbol
+tokhonoi
+samner shamner samoner
+icche isse
+jimi zimi
+pareni
+soptahe shoptahe
+pala
+jahajer zahazer
+kopi
+pran
+shunlam sunlam shunolam
+siriyas shiriyash
+choriye
+smriti shmriti
+sustho shushtho
+kotta kotota
+bhoyongkor voyongkor
+preme
+rajar razar
+poristhiti porishthiti
+chacchilam chassilam
+bhaiyer vaiyer
+chalate
+doler
+chacche chasse
+ekojner ekojoner ekozner
+ghote
+bhabchi bhabsi bhabochi vabchi
+protiti
+korbena korobena
+keo
+dhukte dhukote
+fail phail
+korina
+blak
+banor
+manushder manusder manushoder
+bap
+todonto
+ghontar
+bhorsa bhorsha bhorosa vorsa
+opekkhay
+ghumate
+enechi enesi
+jatra zatra
+tene
+sarjent sharjent sarzent
+nongra
+shudhui sudhui
+chintito
+mul
+sahajjer shahajjer sahazzer
+onuman
+pora
+mam
+babu
+thaken
+palao
+shuno suno
+jor zor
+bishoyta bisoyta bishoyota
+juddhe zuddhe
+sthan shthan
+strir shtrir
+chaini
+desh des
+humki humoki
+erik
+henri henori
+payer
+sh
+palate
+meri
+bhaggoban vaggoban
+sobgulo shobgulo sobogulo
+mukti
+chaibe
+unake
+bhara vara
+seo sheo
+ai
+gecho geso
+korechis koresis korechish
+shikhte sikhte shikhote
+bilding
+bacha basa
+soman shoman
+jonmodin zonmodin
+hocchi hossi
+uthte uthote
+lojja lozza
+poshak posak
+ghumiye
+chas chash
+iyes iyesh
+jomi zomi
+ejonno ezonno
+sat shat
+tag
+kachei kasei
+sheshe sese
+bahini
+dhorechi dhoresi
+protishodh protisodh
+bhashay bhasay vashay
+amrao amorao
+deshe dese
+emonta emonota
+alochna alochona
+dayi
+humom
+mal
+jerokom zerokom
+tachara tasara
+janle janole zanle
+nibo
+eimatro
+garita
+duniyar
+peyechen peyesen
+jotil zotil
+greftar grefotar grephtar
+chihno
+dhuke
+bujhi
+babhar
+khawar
+ghora
+nirdesh nirdes
+dhetteri
+chalao
+dirgho
+charli
+bristi
+bil
+pokkho
+injin inzin
+boktigot
+muche muse
+rekhechi rekhesi
+kortei korotei
+soro shoro
+bere
+ure
+sori shori
+hocchilo hossilo
+likhe
+tao
+protita
+thakto thakoto
+moteo
+chacchen chassen
+ag
+bondi
+bosun boshun
+koti
+kolpona
+somossata shomosshata
+parina
+neb
+plen
+jabena zabena
+ashen
+ghotbe ghotobe
+janto janoto zanto
+wen
+mangs mangsh
+ottonto
+kompani
+nebo
+badha
+picchi
+skuler shkuler
+barta
+lakh
+jemonta jemonota zemonta
+duniya
+pita
+parcho parso parocho
+parthokko
+gaye
+hon
+batas batash
+target
+jeto zeto
+amrai amorai
+diben
+paye
+morbe morobe
+speshal shpeshal spesal
+khoj khoz
+jini zini
+kalke
+korate
+prostab proshtab
+charo saro
+punray punoray
+parko
+dak
+nirapde nirapode
+gola
+dekheche dekhese
+maser masher
+bhogban bhogoban vogban
+dekhay
+ajob azob
+achis asis achish
+rakhi
+porche porse poroche
+koyekta koyekota
+kholo
+diyei
+fayar phayar
+bam
+prochur
+charlos charlosh
+porinot
+songkkha shongkkha
+kotdin kotodin
+grame
+taile
+pakhi
+orjon orzon
+koruk
+opradhi oporadhi
+mitthe
+rokter
+prosner
+suro shuro
+sondha shondha
+newar
+shorirer sorirer
+prostot proshtot
+bhorti vorti
+bakkha
+bacchar
+otake
+pash pas
+tinta tinota
+thikache thikase
+zeno
+parbi parobi
+shot sot
+joddha zoddha
+giyechile giyesile
+nischoy nishchoy
+buddhiman
+bojhate
+osob oshob
+idur
+parte parote
+jobab zobab
+baler
+tom
+fonta fonota phonta
+kobor
+onubhuti onuvuti
+bondhur
+perecho pereso
+somossar shomosshar
+bibhinno bivinno
+songket shongket
+tomaderke tomaderoke
+cheyechilo cheyesilo
+dekhabe
+obhijog ovijog obhizog
+korlen korolen
+karlo
+joghonno zoghonno
+pathate
+hoben
+bhabcho bhabso bhabocho vabcho
+sorkar shorkar sorokar
+neyar
+serokom sherokom
+nokol
+janiye zaniye
+surokkhito shurokkhito
+nari
+juta zuta
+harate
+elekso eleksho
+rakhben rakhoben
+sobuj shobuj sobuz
+dekhcho dekhso dekhocho
+office
+program
+ekomot
+obhar ovar
+nak
+eibar
+pacche passe
+miujik miuzik
+shishu sisu
+ben
+li
+dada
+nait
+robart
+chalak
+rakhbo rakhobo
+laine
+opre opore
+khuni
+meyetar
+hariyechi hariyesi
+jegulo zegulo
+hoyait
+gramer
+jemos jemosh zemos
+sohje shohje sohoje sohze
+protigga
+miting
+chuti suti
+oita
+bachte bachote
+uriye
+jhuki
+namta namota
+dabi
+mota
+joner zoner
+bame
+onekdin onekodin
+esechilam esesilam eshechilam
+ratri
+kompanir
+dokkho
+doitto
+etate
+itihas itihash
+sorao shorao
+shun sun
+jotdin jotodin zotdin
+sopner shopner
+agrohi
+message
+bhablam bhabolam vablam
+dokan
+kontrol
+koushol kousol
+boner
+khujchi khujsi khujochi khuzchi
+ahot
+onar
+kan
+shalar salar
+sekhan shekhan
+dekhechen dekhesen
+lagiye
+set shet
+ekhuni
+sut shut
+dekhbo dekhobo
+nouka
+meyetake
+at
+nirbhor nirvor
+dokhol
+bolto boloto
+kinte kinote
+uddesshe uddesse
+bhabi vabi
+lokke lokoke
+saradin sharadin
+sikiuriti shikiuriti
+pathao
+marti maroti
+plat
+boleni
+jadur zadur
+bichar
+fut phut
+get
+sahsi shahshi sahosi
+taim
+mansik manshik manosik
+oshudh osudh
+janala zanala
+gacher gaser
+goyenda
+jin zin
+shunecho shuneso sunecho suneso
+rani
+sale shale
+atmohotta
+goti
+inglish inglis
+puron
+nong
+ini
+uiliyam
+sombhabna shombhabna sombhabona somvabna
+dole
+bhalobasar bhalobashar valobasar
+soptaher shoptaher
+ghorer
+sad shad
+khelar
+diyechile diyesile
+boyse boyshe boyose
+deke
+matal
+don
+bohon
+feli pheli
+bochre bosre bochore
+es esh
+namao
+kichudin kisudin
+bodh
+mukhomukhi
+chumu
+nij niz
+jaihok zaihok
+jo zo
+palte
+haward
+amerikan
+khulte khulote
+dhorar
+dinar
+hocchena hossena
+akranto
+apnii aponii
+ano
+dorjar dorojar dorzar
+rastar rashtar
+iu
+praibhet praivet
+thakben thakoben
+bhalobhabe valovabe
+charpashe charpase charopashe
+fone
+lagte lagote
+biyar
+rajjo razzo
+nirdosh nirdos
+soinno shoinno
+dhakka
+obisshasso obisshassho obissasso
+barbar barobar
+ghoshna ghosna ghoshona
+okhan
+chaite
+dristi
+namiye
+poyent
+tritiyo
+bata
+biman
+prottekta prottekota
+neta
+thikana
+agami
+parbona
+khotom
+poramorsho poramorso
+do
+giyechi giyesi
+jarman zarman
+porishkar
+bob
+kotokkhon
+bhaiya vaiya
+sorboccho shorboccho
+iyorko
+chacha
+bulet
+forest foresht phorest
+bhalobase bhalobashe valobase
+arek
+flait phlait
+robot
+ghori
+poreo
+sposto shposto
+sodosso shodossho
+nicche nisse
+klas klash
+pacchen passen
+bela
+otirikto
+sigaret shigaret
+arekbar arekobar
+panite
+harbhi harvi
+kane
+porei
+brand
+nicher
+cheno
+obhinoy ovinoy
+tukra tukora
+sikret shikret
+ele
+jekono zekono
+zinish
+palon
+debar
+poysa poysha poyosa
+tibhi tivi
+khudharto
+bisshasoi bisshashoi bissasoi
+di
+sakkhat shakkhat
+king
+doshi dosi
+sobkichur sobkisur shobkichur sobokichur
+kothabarta
+tukro tukoro
+jorito zorito
+proshongsa proshongsha prosongsa
+holei
+starko shtarko
+dokkhin
+uth
+poribarke poribaroke
+matroi
+angul
+durghotna durghotona
+dag
+bou
+noyto noyoto
+diccho disso
+krismas krishmash krisomas
+bujhbe bujhobe
+manbo manobo
+uthbe uthobe
+san shan
+sottota shottota
+akashe akase
+mora
+bujhiye
+lait
+korchile korsile korochile
+elam
+khudha
+itimoddhe
+emnitei emonitei
+oth
+kagoj kagoz
+niyei
+loktake lokotake
+noile
+thamun
+kritoggo
+sho so
+maik
+konor
+dube
+dekhanor
+khuner
+elo
+bhoyabho bhoyaboho voyabho
+probhab provab
+parchen parsen parochen
+gram
+hotele
+mati
+bhromon vromon
+ajij aziz
+odrissho odrisso
+bakti
+oprer oporer
+ostitto oshtitto
+mor
+eneche enese
+jontro zontro
+prani
+kichuna kisuna
+shorire sorire
+deben
+otit
+dhoni
+bhodro vodro
+mamla mamola
+komandar
+khelo
+basha
+aseni asheni
+moddho
+khay
+mulloban
+bolchis bolsis bolchish bolochis
+dekhano
+bhan van
+bhit vit
+kompiutar
+eidike
+tore
+marbe marobe
+somponno shomponno
+greptar
+bechara
+batil
+obhishap obhisap ovishap
+jhogra jhogora
+porar
+ghorar
+dekhen
+takan
+erokomoi
+chintar
+bhalbhabe valvabe
+mohilar
+rajjer razzer
+dujner dujoner duzner
+lagano
+ekhaner
+janena zanena
+dragon
+dhoka
+non
+urte urote
+chikitsa chikitsha
+ron
+trene
+likhte likhote
+hotel
+etta etota
+nah
+dako
+tolay
+sheyar seyar
+uprer uporer
+chainij chainiz
+firte firote phirte
+songogroho shongogroho
+alap
+kornel
+sharomman saromman
+dake
+asben ashben asoben
+hassokor hasshokor
+tomakeo
+koyta koyota
+cheyechilen cheyesilen
+ghotnar ghotonar
+tarikh
+upjukto upojukto upzukto
+sadharonot shadharonot
+dane
+kuttar
+bhore vore
+beshii besii
+boste boshte bosote
+rege
+aslo ashlo asolo
+otikrom
+mukher
+kottheke
+giyecho giyeso
+leftennant lefotennant lephtennant
+sorger shorger
+anondito
+watoson watoshon
+parto paroto
+pike
+soh shoh
+elaka
+uposthito uposhthito
+nijosso nijossho nizosso
+jedin zedin
+chen
+poddhoti
+sopne shopne
+diya
+baniyeche baniyese
+toloyar
+bhoyonkor voyonkor
+bichanay bisanay
+nilam
+sor shor
+satelait shatelait
+jite zite
+dujnei dujonei duznei
+jetam zetam
+dorjata dorojata dorzata
+jotta jotota zotta
+odike
+setao shetao
+tinojon tinozon
+karnei karonei
+bhoye voye
+kliyar
+jounosongom jounoshongom zounosongom
+chaichi chaisi
+somet shomet
+kutta
+lusi lushi
+ledi
+sthane shthane
+ra
+jahaje zahaze
+lagao
+bortoman
+joriye zoriye
+bhot vot
+thomas thomash
+bachanor
+mondo
+ankel
+frencho phrencho
+tike
+rakhchi rakhsi rakhochi
+dakho
+jonnoo zonnoo
+amito
+biral
+diyechilen diyesilen
+abiskar
+jacchilam jassilam zacchilam
+ferar pherar
+star shtar
+nishana nisana
+muhurto
+mohamanno
+rohosso rohossho
+ditam
+bish bis
+janbe janobe zanbe
+hu
+gorbito
+eikhane
+osthir oshthir
+sompod shompod
+wan
+paharer
+jel zel
+pura
+nirdisto
+biroktikor
+bhalobaso bhalobasho valobaso
+mase mashe
+minite
+jabi zabi
+mitthuk
+tan
+egulor
+jhamelay
+sommanito shommanito
+kata
+hajir hazir
+amerika
+bolei
+purai
+bolchilo bolsilo bolochilo
+dringk
+onnokichu onnokisu
+sahajje shahajje sahazze
+onake
+uccho
+kis kish
+bhora vora
+sadhinta shadhinta sadhinota
+onnorokom
+janacchi janassi zanacchi
+uh
+har
+amakeo
+tarmane taromane
+bairer
+bariye
+jatiyo zatiyo
+redio
+paglami pagolami
+pap
+sokkhom shokkhom
+thaktam thakotam
+ghotche ghotse ghotoche
+gash
+kome
+purbo
+felar phelar
+ondho
+jokhonoi zokhonoi
+daka
+korena
+bhago vago
+ekosomoy ekoshomoy
+wain
+mani
+sommaner shommaner
+pasher paser
+jiniser jinisher ziniser
+khujche khujse khujoche khuzche
+tulte tulote
+kukurer
+sheshbar sesbar sheshobar
+bosbas boshbash bosobas
+atka atoka
+onner
+egula
+rashiyan rasiyan
+cheyaromman
+poriman
+kanna
+prothombar prothomobar
+otai
+onusthan
+subidha shubidha
+lokkho
+suri
+fole phole
+bondhuke
+bolis bolish
+chif chiph
+jadukor zadukor
+prachin
+choleche cholese
+anar
+onekei
+bel
+kris krish
+dudh
+loktar lokotar
+puriye
+bipder bipoder
+lathi
+arthar
+ghotte ghotote
+jongole zongole
+khulo
+janano zanano
+proyojniyo proyojoniyo proyozniyo
+nodir
+nigro
+hisab hishab
+nikhut
+felecho feleso phelecho
+groh
+surer shurer
+bistarito bishtarito
+folafol pholaphol
+afsos afshosh afosos aphsos
+iunit
+buk
+chiniye siniye
+duti
+bili
+chupchap chupochap
+onugroho
+smart shmart
+gres gresh
+haramjada haramojada haramzada
+sap
+sit shit
+pokete
+sekender shekender
+korna
+frodo phrodo
+kek
+thakuk
+pailot
+tumar
+katate
+korata
+logan
+rait
+ekodomoi
+abba
+pet
+ayla ayola
+danob
+rekh
+majhkhane majhokhane
+tel
+songi shongi
+dekhche dekhse dekhoche
+jol zol
+allahor
+dhorbe dhorobe
+shoytaner soytaner shoyotaner
+jure zure
+konkichu konkisu konokichu
+kren
+end
+samlate shamlate samolate
+dekhacchi dekhassi
+khodar
+taroporoo
+kothar
+draibh draiv
+halka haloka
+trak
+opradher oporadher
+sigonnal shigonnal
+jim zim
+maramari
+ossikar osshikar
+parshi
+uchu
+purbe
+songjog shongjog songzog
+tay
+somossay shomosshay
+ojon ozon
+thikthak thikothak
+bojhar
+parkar
+akash akas
+nishedh nisedh
+lagate
+somudro shomudro
+norachra norachora
+ujjol uzzol
+maikel
+bhiktor viktor
+debh dev
+jogte jogote zogte
+pibdi pibodi
+kap
+wada
+dori
+elakay
+washington wasington
+sukhi shukhi
+bhaike vaike
+porajito porazito
+eibhabe eivabe
+paund
+etdin etodin
+purano
+briddho
+shoktir soktir
+dito
+bhobisshote bhobissote vobisshote
+dani
+sai
+opman opoman
+koleje koleze
+trening
+shishur sisur
+bacchake
+mitar
+pochonder posonder
+ektuo ekotuo
+dekhashona dekhasona
+ayojon ayozon
+aram
+bhobisshoter bhobissoter vobisshoter
+ghire
+brus brush
+mil
+jeona zeona
+here
+pistol pishtol
+dat
+helikoptar
+dii
+pori
+baniyechi baniyesi
+cheyechile cheyesile
+charte sarte charote
+bujhate
+mubhi muvi
+dakati
+fait phait
+hanko
+jukti zukti
+boksing bokshing
+pere
+agroho
+bissho bisso
+glas glash
+bhari vari
+bachai basai
+supar shupar
+chaiche chaise
+mana
+paliyeche paliyese
+binimoye
+poroya
+bijoyi bizoyi
+klase klashe
+borof boroph
+setake shetake
+tiket
+skot shkot
+eida
+shef sef sheph
+bacchata
+thikomot
+tola
+boysi boyshi boyosi
+nisondehe nishondehe
+dadu
+buke
+seba sheba
+chayna chayona
+grup
+sorboshesh shorboshesh sorboses
+kichukkhon kisukkhon
+sonar shonar
+sagot shagot
+deh
+fol phol
+ed
+bananor
+anonder
+jama zama
+bhabini vabini
+jekhanei zekhanei
+oporke oporoke
+ghurte ghurote
+chad
+dekheni
+amakei
+tole
+dorjay dorojay dorzay
+lokti lokoti
+hoyechen hoyesen
+doure
+nayok
+rol
+dinta dinota
+sompotti shompotti
+unmad
+shikkhok sikkhok
+porishodh porisodh
+solomon sholomon
+fit phit
+gorto
+jinisopotro jinishopotro zinisopotro
+anbe anobe
+maratmok
+niya
+tebile
+dhar
+prithibike
+rojar rozar
+melomman
+golpota
+amerikar
+jibonta jibonota zibonta
+shabash sabas
+bedhe
+sontrasi shontrashi
+hart
+obbhas obbhash ovvas
+hotei
+soinik shoinik
+uttejito uttezito
+kothor
+mobail
+duniyay
+bhoyer voyer
+rog
+korlei korolei
+joma zoma
+sonamni shonamni sonamoni
+emonbhabe emonobhabe emonvabe
+jisas jishash zisas
+duijon duizon
+hete
+nach
+dhat
+shibham sibham shivam
+pulishke puliske pulishoke
+hagrid
+sakkhi shakkhi
+miuttant
+opohoron
+keser kesher
+jaygar jayogar zaygar
+dour
+sondhay shondhay
+borabor
+bicchinno bissinno
+dilen
+in
+dipe
+edi
+rup
+birat
+jongol zongol
+shuni suni
+benjamin benzamin
+shunbe sunbe shunobe
+taksi takshi
+amara
+oikhane
+hottar
+dhukiye
+charbe sarbe charobe
+bhuya vuya
+nile
+partite
+strike shtrike
+red
+songrokkhon shongrokkhon
+korten koroten
+natok
+unnoti
+palanor
+singh shingh
+emni emoni
+jekhan zekhan
+pata
+khaddo
+koira
+draibhar draivar
+ainer
+hotash hotas
+aslam ashlam asolam
+boltei bolotei
+janoyar zanoyar
+hey
+pichiye pisiye
+prayoi
+prokritir
+farst farsht pharst
+hamlar hamolar
+kamna kamona
+asini ashini
+chade sade
+sent shent
+dekhei
+mun
+sohjei shohjei sohojei sohzei
+osongkkho oshongkkho
+jetar zetar
+kottuku kototuku
+khai
+botol
+orokom
+norbe norobe
+nirapottar
+daktarer
+gosol goshol
+bipojjonok bipozzonok
+ring
+dekhchen dekhsen dekhochen
+samir shamir
+dicchen dissen
+bolod
+kotbar kotobar
+janu zanu
+theme
+hotam
+khelay
+makso maksho
+hoyecho hoyeso
+niyecho niyeso
+jhor
+test tesht
+podokkhep
+jeye zeye
+ajkal ajokal azkal
+dokane
+bachiye
+bhishon bhison vishon
+jonke jonoke zonke
+misail mishail
+no
+updesh updes upodesh
+apnio aponio
+sorkarer shorkarer sorokarer
+sussadu shusshadu
+bade
+nambare
+sukh shukh
+ghotechilo ghotesilo
+khele
+starling shtarling staroling
+etato
+holen
+manushera manusera
+deyni deyoni
+chagolchana sagolsana chagolochana
+futobol phutobol
+oskar oshkar
+shere
+gem
+ondhokare
+etukui
+mejor mezor
+ekebarei
+bhikkha vikkha
+steshne shteshne stesne steshone
+oboidh
+jukto zukto
+haspatal hashpatal hasopatal
+tulnay tulonay
+lak
+bonke bonoke
+dukher
+shunchi shunsi sunchi sunsi shunochi
+astha ashtha
+kotojon kotozon
+pi
+ashepashe asepase
+cheleder seleder
+bacchatake
+harano
+sain shain
+dibi
+anchi ansi anochi
+protirodh
+boltam bolotam
+sutro shutro
+sorboda shorboda
+oije oize
+steshon shteshon steson
+bhor vor
+jesob jeshob zesob
+hiu
+dhorun
+sinema shinema
+kiut
+chamra chamora
+ton
+takata
+biddut
+dhormo
+boyka boyoka
+othoch
+dohai
+prokrit
+beton
+pabar
+sobche shobche soboche
+tomakei
+khabarer
+upkar upokar
+utheche uthese
+moton
+sondhan shondhan
+nihot
+basto bashto
+choklet chokolet
+bhaya vaya
+bhebechi bhebesi vebechi
+purota
+pasport pashport pasoport
+bibahito
+angti
+bolbena bolobena
+bataser batasher
+mom
+ditektibh ditekotibh ditektiv
+opareshon opareson
+tinti tinoti
+taropre taropore
+sadhin shadhin
+pabena
+toni
+arekojon arekozon
+deyaler
+somoyta shomoyta somoyota
+cheyechi cheyesi
+deyal
+college
+stifen shtifen stiphen
+cheletar seletar
+paris parish
+bhitti vitti
+rumer
+brek
+starno shtarno
+bhogbaner bhogobaner vogbaner
+pereche perese
+nogod
+oidike
+mante manote
+sentral shentral
+obhiggota oviggota
+kobhar kovar
+lorte lorote
+mokabela
+chalano
+pahar
+edward edoward
+chena
+folo pholo
+hobei
+premik
+khujchen khujsen khujochen khuzchen
+bibechna bibechona
+tebil
+mire
+jacchis jassis jacchish zacchis
+sobaroi shobaroi
+ghumer
+sokaler shokaler
+ekaki
+dekhben dekhoben
+peona
+marko
+drissho drisso
+su shu
+dakte dakote
+nirbodh
+siri shiri
+bhanga vanga
+montro
+der
+shart sart
+batomman
+sarbhis sharbhish sarvis
+bhortekso bhorteksho bhorotekso vortekso
+blok
+baibel
+ukil
+omor
+sontaner shontaner
+bujha
+heijel heizel
+babostha baboshtha
+arekti arekoti
+nodi
+bolbi bolobi
+tikit
+tarai
+sena shena
+ishan isan
+proshikkhon prosikkhon
+chure sure
+tawar
+nischoyta nischoyota
+gujob guzob
+fri phri
+netritto
+mari
+shishuder sisuder
+damboldor dambolodor
+go
+pakhir
+manchitro manochitro
+baik
+haranor
+pechon peson
+korni koroni
+jontrona zontrona
+hatte hatote
+ros rosh
+kacher kaser
+eijonno eizonno
+prostuti proshtuti
+alor
+diyo
+boyofrend boyophrend
+hatiyar
+golay
+pure
+eyar
+bojay bozay
+chute sute
+kortobbo
+angkel
+soi shoi
+mohilake
+emonoi
+jitte jitote zitte
+taja taza
+rin
+sotteo shotteo
+darling
+gret
+merei
+obbhosto obbhoshto ovvosto
+banay
+chire sire
+jora zora
+boye
+hariyeche hariyese
+gore
+jeren zeren
+huh
+tano
+militari
+bhabtam bhabotam vabtam
+ekosonge ekoshonge
+odhine
+ithan
+ojha
+ou
+gorbo
+bajbe bajobe bazbe
+kagojopotro kagozopotro
+onusthane
+brayan
+koutuk
+moyla moyola
+ullekh
+das dash
+uts utsh
+shantite santite
+bodlate bodolate
+sorge shorge
+gobeshna gobesna gobeshona
+aschoro
+othe
+shunle sunle shunole
+biggan
+aguner
+gorjon gorzon
+prappo
+kim
+onusondhan onushondhan
+bi
+komishnar komisnar komishonar
+obhabe ovabe
+amaroi
+dorshon dorson
+miliye
+boiyer
+ubhoy uvoy
+alfa alofa alpha
+ainjibi ainojibi ainzibi
+jongoler zongoler
+jotoi zotoi
+nisshas nisshash nissas
+songbad shongbad
+gard
+somorthon shomorthon
+dami
+samrik shamrik samorik
+chabita
+british britis
+bokar
+sakkhjo shakkhjo sakkhzo
+adalte adalote
+thakbena thakobena
+armi
+bhabche bhabse bhaboche vabche
+parche parse paroche
+saikel shaikel
+hiuj hiuz
+bobsar bobshar bobosar
+bro
+dusto
+batase batashe
+bhairas bhairash vairas
+bobhrit bobohrit
+lagle lagole
+poriborte
+esechilen esesilen eshechilen
+matir
+hapi
+bord
+direktor
+sagor shagor
+ter
+jen zen
+thambe thamobe
+nen
+amago
+niyechilam niyesilam
+guptochor
+sebhabe shebhabe sevabe
+debtar debotar
+fad phad
+pagla pagola
+dhokar
+saropraij sharopraij saropraiz
+lancho
+sakkhor shakkhor
+pepar
+bhese bheshe vese
+list lisht
+dil
+kichukkhoner kisukkhoner
+matra
+etoi
+somudrer shomudrer
+porle porole
+dekhtei dekhotei
+golper
+aschen assen ashchen asochen
+samnei shamnei samonei
+faruk pharuk
+ofar ophar
+bolli bololi
+khelna khelona
+obosor oboshor
+jeni zeni
+koyekojon koyekozon
+ghorir
+chawa
+biyete
+eriye
+chiyarso chiyarsho
+bijnes bijnesh bijones biznes
+saraho sharaho
+obosthar oboshthar
+protirokkha
+pichon pison
+palo
+otithi
+sarkas sharkash
+gechilam gesilam
+jacchilo jassilo zacchilo
+hatta hatota
+paona
+tumito
+chalenjo chalenzo
+akorshon akorson
+sottita shottita
+pola
+shap
+dekhai
+dandike danodike
+bhaiyera vaiyera
+bond
+oneke
+nikot
+londone
+pol
+kichutei kisutei
+dekhan
+kothagulo
+pathanor
+kere
+protikriya
+churanto
+bekub
+gotrate gotorate
+shroddha sroddha
+tak
+rajkumari rajokumari razkumari
+shubheccha shubhessa subheccha subhessa shuveccha
+prothomot
+ekotro
+bisforon bishforon bisphoron
+shikhe sikhe
+petam
+bhetrer bhetorer vetrer
+pablik pabolik
+rini
+abeg
+chal
+khojar khozar
+sorkari shorkari sorokari
+faka phaka
+ena
+saimon shaimon
+ofiser ofisher ophiser
+chaicho chaiso
+puraton
+dad
+bohu
+jibneo jiboneo zibneo
+unnot
+norbena norobena
+roye
+sorgiyo shorgiyo
+aha
+bhalor valor
+ononto
+kopal
+dekhchilam dekhsilam dekhochilam
+fishar fisar phishar
+tarao
+blek
+kaukei
+tangk
+lagbena lagobena
+chaitam
+adorsho adorso
+enecho eneso
+jogter jogoter zogter
+sparo shparo
+sudorshon shudorshon sudorson
+bote
+bhabei vabei
+bondhutto
+shodh sodh
+rajnoitik rajonoitik raznoitik
+mamni mamoni
+wales walesh
+marbo marobo
+dayitte
+sejonno shejonno sezonno
+groher
+amarta amarota
+diche dise
+not
+poripurno
+gita
+jed zed
+kormi
+rimot
+em
+koster
+hoyechilam hoyesilam
+cheleti seleti
+jonmer zonmer
+la
+chatro satro
+jadukri jadukori zadukri
+gulir
+rajotto razotto
+kros krosh
+koray
+bhagger vagger
+pahara
+duschinta
+oshubh osubh oshuv
+torun
+sommukhin shommukhin
+rogi
+base bashe
+gelen
+log
+sthir shthir
+rekhechilam rekhesilam
+janten janoten zanten
+pouchate pousate
+doyalu
+ghuriye
+dom
+oj oz
+drag
+mondir
+muktir
+putul
+montri
+pelo
+sombondhe shombondhe
+jibonto zibonto
+ronjito ronzito
+poristhitite porishthitite
+shikhechi shikhesi sikhechi sikhesi
+somapti shomapti
+parise parishe
+udi
+gurutto
+sup shup
+uthao
+tir
+dujonoi duzonoi
+spanish shpanish spanis
+janabe zanabe
+mostisko moshtisko
+satheo shatheo
+ossabhabik osshabhabik ossavabik
+tupi
+ghumao
+bodmash bodmas bodomash
+somoyoi shomoyoi
+giyechilen giyesilen
+nay
+tomaroi
+kholar
+ashirbad asirbad
+katte katote
+prodhanomontri
+janai zanai
+khit
+loke
+atkate atokate
+filip philip
+khabo
+roket
+poshu posu
+dokkhota
+ot
+dhoiro
+lukano
+partir
+ettukui etotukui
+korchina korsina korochina
+khulbe khulobe
+balok
+anbo anobo
+janao zanao
+niti
+liste lishte
+sokler shokler sokoler
+dikei
+oti
+jome zome
+akasher akaser
+baj baz
+jahanname zahanname
+shotruder sotruder
+cheyeche cheyese
+onekgulo onekogulo
+tolo
+boroi
+sorgo shorgo
+jas jash zas
+thorin
+shrestho srestho
+shuncho shunso suncho sunso shunocho
+choshma chosma choshoma
+janoi zanoi
+gadhar
+hocchen hossen
+charjo charzo
+si shi
+jabot zabot
+opradhider oporadhider
+korao
+pak
+kondin konodin
+porishrom porisrom
+ihudi
+lagto lagoto
+ajaira azaira
+protik
+gobhire govire
+foner phoner
+dadi
+tibhite tivite
+ultapalta
+bhog vog
+kort
+dhap
+jonnei zonnei
+kemne kemone
+shesher seser
+khan
+jolodossu jolodosshu zolodossu
+obhijan ovijan obhizan
+bichana bisana
+khomtar khomotar
+norom
+gendalof gendaloph
+mondire
+onnora
+ghran
+itihaser itihasher
+adda
+shok sok
+chalanor
+hoyei
+belay
+boy
+toto
+marfo marpho
+katar
+liwar
+pant
+komopokkhe
+charcho
+moreche morese
+dijain dizain
+norke noroke
+jamal zamal
+dong
+lukas lukash
+bideshi bidesi
+poschim
+tomaroo
+hingsro hingshro
+sorate shorate
+kaleb
+shior sior
+somrat shomrat
+briddhi
+tahlei taholei
+raj raz
+jius jiush zius
+edik
+sontander shontander sontanoder
+dilei
+belt
+taiper
+payni payoni
+pahare
+shukiye sukiye
+niyontrone
+hawa
+bakso baksho
+ostad oshtad
+khudro
+blu
+dekhechile dekhesile
+plene
+paoni
+hot
+amma
+guru
+ekotrito
+batari
+ibha iva
+smoron shmoron
+khoni
+ur
+mongol
+bahinir
+trener
+shokh sokh
+obhijukto ovijukto obhizukto
+aborjona aborzona
+jokar zokar
+bujhtei bujhotei
+ojana ozana
+uilo
+songo shongo
+taropreo taroporeo
+bangke
+prodan
+uthun
+adha
+omon
+korli koroli
+dent
+jos josh zos
+pagler pagoler
+cheletake seletake
+dawat
+onnay
+maniye
+beracche berasse
+netwarko netowarko
+bhartiyo bharotiyo vartiyo
+boktir
+bokso boksho
+tomi
+mugdho
+rajje razze
+agune
+dujonke dujonoke duzonke
+likheche likhese
+nikhoj nikhoz
+modhu
+nasta nashta
+uthche uthse uthoche
+paiye
+barer
+kobita
+pashei pasei
+mishe mise
+mukhosh mukhos
+premika
+merechi meresi
+egsi egshi egosi
+uttore
+onushilon onusilon
+purushder purusder purushoder
+ibru
+jubok zubok
+jatir zatir
+bangker
+sesob sheshob
+dostora doshtora
+iha
+sosta shoshta
+eirokom
+chapa
+morfiyas morfiyash morphiyas
+kajei kazei
+shunechen shunesen sunechen sunesen
+prasad prashad
+tomare
+rajkiyo rajokiyo razkiyo
+tedi
+torko
+klarko
+takagulo
+ghurao
+london
+taito
+bosa bosha
+onusare onushare
+selo shelo
+nischoi
+bornona
+shason shashon sason
+ipos iposh
+shunini sunini
+amaro
+ariya
+beili
+jonogner jonogoner zonogner
+shubhratri subhratri shubhoratri shuvratri
+mriduhasi mriduhashi
+ekorokom
+nishiddho nisiddho
+chine
+hoibo
+porbot
+totokkhon
+silona
+tol
+dekhabo
+barita
+porun
+jaliye zaliye
+niyechilo niyesilo
+dekhiyeche dekhiyese
+echara esara
+chaya saya
+paniyo
+tala
+samajik shamajik samazik
+premer
+khoje khoze
+ket
+chein
+sthapon shthapon
+pathacchi pathassi
+onnodike
+hit
+gre
+protibha protiva
+durotto
+dip
+kebhin kevin
+nijeo nizeo
+bolten boloten
+bhaba vaba
+adalot
+shantir santir
+birti biroti
+mathe
+shohorbasi shohorbashi sohorbasi shohorobasi
+ratei
+mohot
+bismito bishmito
+mach
+kumar
+legechilo legesilo
+dafon daphon
+amder amoder
+prokar
+hukum
+borfer borofer borpher
+rokkhar
+ronger
+hayre hayore
+pasward pashward pasoward
+chalay
+porlo porolo
+dhorei
+bhulei vulei
+tokhonoo
+etokkhon
+ghorita
+jetei zetei
+bisshosto bisshoshto bissosto
+surokkha shurokkha
+etay
+felche felse feloche phelche
+kaman
+siddhartho shiddhartho
+luk
+bapre bapore
+me
+lageni
+bhebechile bhebesile vebechile
+medikel
+parfekt parofekt parphekt
+mostisker moshtisker
+somogro shomogro
+elis elish
+janabo zanabo
+thakbi thakobi
+pabi
+dana
+chihnito
+meyeti
+ashroy asroy
+sthaniyo shthaniyo
+hiuston hiushton
+otha
+pother
+hosen hoshen
+aidi
+masej mashej masez
+chej chez
+asbi ashbi asobi
+soubhaggo shoubhaggo souvaggo
+fadar phadar
+korobna korobona
+charidike
+aju azu
+ledis ledish
+ascho asso ashcho asocho
+tamil
+gopne gopone
+nachte nachote
+poroo
+sonakto shonakto
+bisheshoggo bisesoggo
+porichalna porichalona
+monke monoke
+gifot giphot
+jesi jeshi zesi
+beshikkhon besikkhon
+sharirik saririk
+faktori phaktori
+thamte thamote
+satar shatar
+bekar
+hak
+parchilam parsilam parochilam
+nebar
+bhut vut
+ghar
+rekhecho rekheso
+insopektor inshopektor
+rokmer rokomer
+tu
+khulun
+nii
+fade phade
+forso forsho phorso
+ekhonkar ekhonokar
+jutar zutar
+hasan hashan
+bhebecho bhebeso vebecho
+jogot zogot
+bhaijan vaijan bhaizan
+sima shima
+komand
+laisenso laishensho
+masum mashum
+ulto
+niben
+amontron
+mathata
+tailar
+kapurush kapurus
+site shite
+puroskar
+seirokom sheirokom
+thikbhabe thikobhabe thikvabe
+bokami
+art
+gupto
+jiniyas jiniyash ziniyas
+khoka
+harmayoni haromayoni
+hridoyer
+dirghosshas dirghosshash dirghossas
+gelei
+holud
+konbhabei konobhabei konvabei
+dadar
+bostu boshtu
+oushodh ousodh
+somporkito shomporkito
+bipokkhe
+lasher laser
+chobir sobir
+mask mashk
+nomuna
+oho
+obhab ovab
+korai
+shunechilam shunesilam sunechilam sunesilam
+adhunik
+ederke ederoke
+hoccheta hosseta
+bhinu vinu
+an
+durbolta durbolota
+khot
+felle felole phelle
+bhabna bhabona vabna
+pichner pisner pichoner
+biggani
+banabo
+mangser mangsher
+hatu
+emniteo emoniteo
+motamot
+somproti shomproti
+tariye
+proyog
+niymito niyomito
+poraye
+pachta pachota
+mot
+richard
+arki aroki
+diona
+bicharok
+manushta manusta manushota
+bot
+nesha nesa
+jonogon zonogon
+orthohin
+lokgulo lokogulo
+chutir sutir
+oprichito oporichito
+chagol sagol
+sare share
+seilor sheilor
+poribesh poribes
+shromik sromik
+laiga
+etokkhone
+nirdharon
+jottuku jototuku zottuku
+monehoy
+bharno varno
+parker
+ghush ghus
+beshirbhag besirbhag beshirobhag beshirvag
+esechis esesis eshechish
+sottikar shottikar
+apatot
+bisshasghatok bisshashghatok bissasghatok bisshasoghatok
+jonta jonota zonta
+danso dansho
+edwardos edwardosh edowardos
+ektao ekotao
+bage
+fosol foshol phosol
+protishruti protisruti
+janna janona zanna
+khati
+chembar
+atok
+garlofrend garlophrend
+bollei bololei
+ghumanor
+bastobta bashtobta bastobota
+mejaj mezaz
+elakar
+nacher
+ghushi ghusi
+brij briz
+moharaj moharaz
+fellam felolam phellam
+prodorshon prodorson
+apnaderke aponaderoke
+chola
+charbo sarbo charobo
+mishiye misiye
+koyekdin koyekodin
+iyorke
+chingri
+bismoyokor bishmoyokor
+lokojner lokojoner lokozner
+denis denish
+kadte kadote
+derek
+draibhing draiving
+pithe
+hand
+mulot
+dhormer
+tebiler
+banabe
+gampo
+chiken
+paichi paisi
+bagta bagota
+noksha noksa nokosha
+dis dish
+cholar
+jef zef jeph
+skipar shkipar
+kuil
+hauj hauz
+jinisgulo jinishgulo jinisogulo zinisgulo
+bolchina bolsina bolochina
+shotrur sotrur
+dekhiyecho dekhiyeso
+jibonke jibonoke zibonke
+buri
+koste
+gayeb
+saler shaler
+plet
+soinnoder shoinnoder
+torbari torobari
+kampo
+songjukto shongjukto songzukto
+tep
+jati zati
+kola
+rajokonna razokonna
+orchi
+gothamer
+tobi
+porapto
+baper
+chuler
+inglland
+bom
+mero
+oloukik
+noukay
+boyosk boyoshk
+probhur provur
+efbiai efobiai ephbiai
+manushoi manusoi
+forhad forohad phorhad
+protarna protarona
+litol
+dakche dakse dakoche
+jetake zetake
+pit
+dilek
+chalan
+ghurche ghurse ghuroche
+sherif serif sheriph
+parona
+lukanor
+hanor
+malopotro
+dheke
+garanti
+chene
+purotai
+bhabbe bhabobe vabbe
+diker
+anti
+boser bosher
+chobigulo sobigulo
+soinnora shoinnora
+bolchile bolsile bolochile
+asami ashami
+takei
+digri
+ponchash ponchas
+nijederke nijederoke nizederke
+rakhen
+praktis praktish prakotis
+jal zal
+mele
+salam
+chobita sobita
+onnokon
+dhoreche dhorese
+talika
+tichar
+komiye
+charar sarar
+niyechen niyesen
+ganer
+namo
+lokojonder lokojonoder lokozonder
+det
+jotdur jotodur zotdur
+peo
+sukhe shukhe
+bujhechen bujhesen
+strit shtrit
+rakhche rakhse rakhoche
+nisthur
+antorjatik antorzatik
+projatir prozatir
+simba shimba simoba
+chepe
+basar bashar
+asto ashto
+bhebo vebo
+janan zanan
+ongshidar ongsidar
+abedon
+kather
+meramot
+angtita
+udhao
+gordon
+usno
+gitake
+kidonnap
+daini
+sobkhane shobkhane sobokhane
+ga
+pothei
+dutoi
+nijerai nizerai
+gusto gushto
+model
+serokomoi sherokomoi
+kopale
+itimoddhei
+dhet
+chenen
+kat
+obhishopto obhisopto ovishopto
+bij biz
+los losh
+namte namote
+dristite
+asbena ashbena asobena
+ghotlo ghotolo
+charta charota
+bhabchen bhabsen bhabochen vabchen
+maya
+sohjogita shohjogita sohojogita sohzogita
+golo
+biliyon
+esposito eshposhito esoposito
+jonmogrohon zonmogrohon
+guha
+gorobor
+bak
+othar
+kajoi kazoi
+ektar ekotar
+shorto sorto
+rokkhok
+anonde
+poristhitir porishthitir
+punrabritti punorabritti
+klarik
+bachar
+lab
+kenna kenona
+ghotnata ghotonata
+buker
+banao
+pacchina passina
+skan shkan
+grohe
+jomir zomir
+kontho
+bhongo vongo
+prathmik prathomik
+agao
+murkho
+plener
+parmanbik paromanobik
+konna
+sohkari shohkari sohokari
+manei
+banan
+upadan
+bhokto vokto
+moder
+shikari sikari
+korenni korenoni
+bikolpo
+loraiyer
+eyarporte eyaroporte
+lod
+jogar zogar
+kamor
+pathiyechen pathiyesen
+nekre nekore
+etom
+nirbachon
+fas fash phas
+tuio
+samortho shamortho
+haste hashte hasote
+wa
+morning
+pegasas pegashash
+sorano shorano
+bhulte bhulote vulte
+raund
+boita
+jananor zananor
+nich
+sekso sheksho
+katnis katnish katonis
+bisshaser bisshasher bissaser
+lojjito lozzito
+kenar
+odhik
+pus push
+lifot liphot
+jole zole
+tolar
+map
+pachay pasay
+oggan
+gotrer
+nishpap nispap
+otiter
+krishok krisok
+dinarer
+kutosito kutoshito
+rekhechilo rekhesilo
+felechilo felesilo phelechilo
+sabek shabek
+dhorshon dhorson
+haddi
+parking
+top
+gang
+bistha
+bisshasghatokta bisshashghatokta bissasghatokta bisshasoghatokota
+bagh
+surokkhar shurokkhar
+katiye
+porechilam poresilam
+deyale
+day
+niyti niyoti
+siniyor shiniyor
+ochena
+chanel
+bhinsent bhinshent bhinosent vinsent
+narso narsho
+icchuk issuk
+khatire
+ammuke
+prosnota
+udjapon udojapon udzapon
+bibhranto bivranto
+maddhakorshon maddhakorson
+pechner pesner pechoner
+meshiner mesiner
+mare
+hed
+bishop bisop
+samlao shamlao samolao
+molker moloker
+chalaki
+boloni
+atmar
+sombhabbo shombhabbo somvabbo
+felechilam felesilam phelechilam
+pacha pasa
+ongshota ongsota
+bathrume bathorume
+tarnar
+bajare bazare
+shunchen shunsen sunchen sunsen shunochen
+jogdan jogodan zogdan
+dibna dibona
+fokso foksho phokso
+somudre shomudre
+bachbe bachobe
+cholen
+soundoro shoundoro
+sondehbhajon shondehbhajon sondehobhajon sondehvajon sondehbhazon
+uttorer
+polatok
+milito
+rediote
+sebhabei shebhabei sevabei
+baktigot
+chore
+charao sarao
+peyechilo peyesilo
+ayoron
+juniyor zuniyor
+jigay zigay
+bobsayi bobshayi bobosayi
+bhitrer bhitorer vitrer
+jib zib
+pouchanor pousanor
+thele
+mishne misne mishone
+lidar
+dussopno dusshopno
+fog phog
+gechis gesis gechish
+nirash niras
+dres dresh
+shobdota sobdota
+macher
+nik
+porikkhar
+hasbe hashbe hasobe
+shotangsh sotangs
+khaiche khaise
+tulbe tulobe
+korba koroba
+parna
+likha
+duibar
+dhukeche dhukese
+gurutor
+hoteler
+ostrer oshtrer
+para
+pres presh
+spot shpot
+nirdeshna nirdesna nirdeshona
+rajkumar rajokumar razkumar
+paglamo pagolamo
+sekretari shekretari
+boigganik
+porikkhay
+rom
+kolom
+bimane
+sagrer shagrer sagorer
+ashay asay
+wakar
+iyorker
+beye
+gopniyta goponiyota
+sohayta shohayta sohayota
+abhawa abohawa
+debi
+shoshur sosur
+fil phil
+mukhta mukhota
+klab
+ekaunt
+partonar
+handel
+dinare
+brenda
+rakhlam rakholam
+bare
+paltate
+fete phete
+porobekkhon
+riko
+moha
+sararat shararat
+bojhano
+firbe firobe phirbe
+pathabo
+poschime
+anguler
+dolarer
+normo
+esechile esesile eshechile
+ruti
+shalara salara
+loge
+prakritik
+saja shaja saza
+monekri monekori
+gere
+rahul
+mritdeho mritodeho
+ongshe ongse
+grand
+sondehojonok shondehojonok sondehozonok
+dakbe dakobe
+uposthapon uposhthapon
+kot
+korano
+shubhoskal shubhoshkal subhoskal shubhosokal shuvoskal
+chaichilam chaisilam
+bicharer
+felechen felesen phelechen
+nambarta nambarota
+bhuler vuler
+koreo
+mohima
+sristikorta shristikorta
+dadima
+filiyes filiyesh philiyes
+nomoskar nomoshkar
+ailland
+mitiye
+porashona porasona
+joyer zoyer
+bachiyeche bachiyese
+giyechen giyesen
+gopniyo goponiyo
+drirh
+ojoy ozoy
+washingtoner wasingtoner
+janbo janobo zanbo
+poribortito
+bajche bajse bajoche bazche
+dhori
+papa
+otta otota
+barni
+chutite sutite
+takay
+osim oshim
+bhangar vangar
+kebolmatro kebolomatro
+majhemoddhe
+ho
+gordobh gordov
+nirman
+ob
+bhodrolok vodrolok
+ko
+emili
+takeo
+narbhas narbhash narvas
+hati
+oksijen okshijen oksizen
+nagrik nagorik
+banacchi banassi
+onubadok
+udbhot udvot
+peni
+bone
+geli
+moron
+apotti
+jaini zaini
+thakchi thaksi thakochi
+nama
+bir
+goru
+am
+ukong
+moris morish
+niriho
+roona
+kha
+kheyeche kheyese
+amerikay
+chumo
+indiya
+ghare
+akorshoniyo akorsoniyo
+songorokkhito shongorokkhito
+shotabdi sotabdi
+igo
+norok
+jitechi jitesi zitechi
+main
+pesh pes
+niccho nisso
+charche
+chintam chinotam
+taip
+lari
+sinduk shinduk
+akromner akromoner
+klabe
+kole
+atmosomorpon atmoshomorpon
+harabe
+jebhabei jevabei zebhabei
+debtader debotader
+moiden
+porinti porinoti
+dojon dozon
+juger zuger
+khacche khasse
+ju zu
+pathrer pathorer
+bhais bhaish vais
+asoto
+katrina katorina
+guchiye gusiye
+mitran
+etdur etodur
+thamanor
+sing shing
+paip
+bakira
+stail shtail
+eguli
+jiggasabad jiggashabad ziggasabad
+bla
+kaoke
+inchi
+bruno
+mubhir muvir
+shurur surur
+darko
+bokobok
+khomtadhor khomotadhor
+bholdemort bholodemort voldemort
+ekojonoi ekozonoi
+film philm
+drop
+dakbo dakobo
+jhuliye
+bodhohoy
+ston shton
+bhodromhodoyogon bhodromohodoyogon vodromhodoyogon
+prokriya
+niyog
+bijoy bizoy
+naybichar nayobichar
+karigor
+kungfu kungphu
+konbhabe konobhabe konvabe
+path
+majhei
+beimmakso beimmaksho
+poket
+prante
+hospitale hoshpitale hosopitale
+emnii emonii
+chardike charodike
+obosthane oboshthane
+manibbag
+kardota
+jaderke jaderoke zaderke
+rokte
+potro
+khacchi khassi
+khabi
+etuku
+cholechi cholesi
+milar
+felchi felsi felochi phelchi
+maui
+khaben
+gulor
+lagchilo lagsilo lagochilo
+lej lez
+roilo
+jottosob jottoshob zottosob
+opochondo oposondo
+sorol shorol
+mo
+khul
+parten paroten
+bhagge vagge
+naker
+bongsher bongser
+bhat vat
+atna
+lora
+kail
+bhangte bhangote vangte
+oitihasik oitihashik
+khelche khelse kheloche
+gontobbo
+jun zun
+ottachar
+shubhkamna subhkamna shubhokamona shuvkamna
+nirbachito
+gorte
+somoyomot shomoyomot
+kheyechi kheyesi
+dourate
+dhormiyo
+atmiyo
+sokriyo shokriyo
+joyi zoyi
+onnothay
+nischitbhabe nischitobhabe nischitvabe
+dhaka
+durgondho
+oprottashito oprottasito
+bonno
+prapto
+kheli
+priya
+mukut
+sontusto shontusto
+apon
+esbe eshbe esobe
+badam
+onekbar onekobar
+gota
+oto
+bobi
+poton
+sur shur
+bomi
+chabuk
+linguini
+paina
+dibhais dibhaish divais
+remi
+bonduker
+astam ashtam asotam
+somajer shomajer somazer
+bhorun vorun
+krismaser krishmasher krisomaser
+dhongser dhongsher
+bidroho
+pelen
+prokriti
+dobi
+memori
+gani
+facebook
+northo
+bhabteo bhaboteo vabteo
+dhorbo dhorobo
+siti shiti
+selai shelai
+nabik
+ram
+hatei
+neben
+chennai
+samike shamike
+gache gase
+merecho mereso
+shone sone
+prochar
+rekhechen rekhesen
+asteche astese ashteche asoteche
+upolobdhi
+sarcho sharcho
+it
+khoja khoza
+bhitu vitu
+jahannam zahannam
+porecho poreso
+itihase itihashe
+salo shalo
+kacheo kaseo
+kagje kagoje kagze
+prottasha prottasa
+ganta ganota
+morada
+kraist kraisht
+manobjatir manobojatir manobzatir
+injiniyar inziniyar
+arale
+uthiye
+bobsay bobshay bobosay
+diuk
+protibeshi protibesi
+daun
+umom
+dabol
+delibhari delivari
+dujonkei dujonokei duzonkei
+gaite
+bahir
+barota
+bum
+poribortoner
+bhobisshodbani bhobissodbani vobisshodbani
+bujhechis bujhesis bujhechish
+megh
+roj roz
+golam
+koralain
+idurer
+dharon
+ontor
+durbhaggoboshot durbhaggobosot durvaggoboshot
+thakis thakish
+thakleo thakoleo
+parke
+pathiyechi pathiyesi
+nikkhep
+choritro
+janlen janolen zanlen
+mitthabadi
+ekso eksho
+paka
+sokalei shokalei
+thaman
+keil
+shilpi silpi
+res resh
+martin marotin
+keteche ketese
+maunt
+motamuti
+projonmer prozonmer
+ashakri asakri ashakori
+shekhar sekhar
+murti
+ham
+au
+kompanite
+gandalof gandaloph
+ustad ushtad
+patrik
+chili sili
+sabtaitelti shabtaitelti sabotaiteloti
+sohokormi shohokormi
+kaktaliyo kakotaliyo
+kaner
+triniti
+sadhintar shadhintar sadhinotar
+promanito
+charojon charozon
+bhijoy vijoy bhizoy
+kasi kashi
+suich shuich
+kotdur kotodur
+mridu
+task tashk
+hauje hauze
+palacche palasse
+etei
+kredit
+renjar renzar
+kajin kazin
+orthat
+ajkei ajokei azkei
+rupanjel rupanzel
+khujchilam khujsilam khujochilam khuzchilam
+paspartu pashpartu pasparotu
+bajar bazar
+deini
+bakoap
+jentolomman zentolomman
+soto
+kampe
+hottakari
+eksident ekshident
+bhetrei bhetorei vetrei
+ted
+jatri zatri
+roman
+opurbo
+nana
+socheton shocheton
+giya
+mairala
+sebay shebay
+lokeder
+saban shaban
+bishakto bisakto
+samudrik shamudrik
+purusher puruser
+kubra kubora
+eki
+saij shaij saiz
+aslan ashlan asolan
+luis luish
+munni
+tollashi tollasi
+amke amoke
+bati
+boidh
+loncho
+stet shtet
+oddhapok
+bakita
+onusthaner
+sheshbarer sesbarer sheshobarer
+totoi
+niraton
+shikkhito sikkhito
+bapok
+sajano shajano sazano
+kokkhono
+jein zein
+berate
+oshay oshhay osohay
+porechilo poresilo
+echarao esarao
+kalker kaloker
+sab shab
+rakhle rakhole
+krischiyan
+tamasha tamasa
+lojjajonok lozzazonok
+mejhete
+baburchi
+segulor shegulor
+sarata sharata
+hoilo
+marle marole
+boktobbo
+jachai zachai
+onnobhabe onnovabe
+bhilen vilen
+babao
+bhumi vumi
+amaderoi
+sutkes shutkesh sutokes
+karagare
+behuda
+meyetike
+foto photo
+klaber
+dokhle dokhole
+chintay
+bujhcho bujhso bujhocho
+waho
+abosshok abossok
+marselas marshelash maroselas
+ekbaroo ekobaroo
+jishu jisu zishu
+milos milosh
+bajao bazao
+dhorchi dhorsi dhorochi
+jordan zordan
+iyor
+ondhokarer
+bibhag bivag
+kansar kanshar
+lainer
+dhumpan dhumopan
+jalal zalal
+anu
+ossharohi ossarohi
+kritoggota
+shindolar sindolar
+gunda
+amin
+uik
+gotham
+hasche hasse hashche hasoche
+nojre nojore nozre
+darabe
+jontropati zontropati
+cheharar
+kondike konodike
+dokaner
+ador
+choturtho
+pacchilam passilam
+jawata zawata
+chader sader
+bishrinkhola bisrinkhola
+kolejer kolezer
+patta
+utsorgo utshorgo
+gorib
+khelata
+shuyor suyor
+mayere
+howay
+sohay shohay
+opochoy
+boyser boysher boyoser
+darate
+cheyar
+konay
+kannakati
+durdanto
+poroi
+jimmi zimmi
+uthar
+chithita
+cheshta
+jeler zeler
+jonmodiner zonmodiner
+jhamelar
+jahok zahok
+dukhojonok dukhozonok
+labe
+khobrer khoborer
+suparish shuparish suparis
+dokkhine
+shukrobar sukrobar
+bhaloy valoy
+dichi disi
+ane
+posha posa
+bagan
+lokkhon
+sukher shukher
+konkichui konkisui konokichui
+gothon
+prothombarer prothomobarer
+korteche kortese koroteche
+sandouich shandouich
+chalacche chalasse
+korchilen korsilen korochilen
+durbhaggo durvaggo
+manushra manusra manushora
+bigganer
+songjukti shongjukti songzukti
+utha
+shunno sunno
+ekosh ekos
+helen
+shobder sobder
+shikhiye sikhiye
+bosbe boshbe bosobe
+morbo morobo
+bujhini
+lebhel level
+sristir shristir
+kharaper
+moyana
+jaite zaite
+suparomman shuparomman
+ekor
+ekotre
+gru
+kortripokkho
+sinemar shinemar
+abal
+kobo
+felun phelun
+lekhar
+madar
+siyarso shiyarsho
+onnoke
+dibhiya diviya
+jeson jeshon zeson
+ajibon azibon
+kuttan
+endaroson endaroshon
+jinisoi jinishoi zinisoi
+uthlo utholo
+joun zoun
+singher shingher
+rajputro rajoputro razputro
+howata
+manniyo manoniyo
+lobh lov
+jagiye zagiye
+bisforito bishforito bisphorito
+barao
+chariye sariye
+rohossomoy rohosshomoy
+jiya ziya
+sobhiyet shobhiyet soviyet
+umar
+nok
+intarnet intaronet
+baton
+pretatma
+chirkal chirokal
+sagre shagre sagore
+beta
+oisob oishob
+sonali shonali
+rakhis rakhish
+ammur
+doshta dosta doshota
+biprit biporit
+handosam handosham
+sno shno
+maiya
+ragannito
+chi
+dhatu
+kortritto
+nebhigeshon nebhigeson nevigeshon
+eguloi
+mehman mehoman
+presidenter preshidenter
+niuj niuz
+juto zuto
+nato
+bessha bessa
+aidiyata
+ittadi
+teilor
+homom
+enechen enesen
+paribarik
+trake
+saf shaf saph
+shurute surute
+udbigno
+thaklo thakolo
+maiki
+maliker
+bhumikompo vumikompo
+baganer
+botam
+romantik
+korleo koroleo
+pelei
+shonacche shonasse sonacche sonasse
+dekhis dekhish
+jacchena jassena zacchena
+lin
+arekojner arekojoner arekozner
+noromman
+jemi zemi
+hopar
+landing
+bilbo
+dakh
+bolechili bolesili
+tibro
+projonmo prozonmo
+paper
+moddheo
+juba zuba
+obotoron
+rannaghre rannaghore
+artonad
+katuk
+thakata
+kath
+kotgulo kotogulo
+jonso jonsho zonso
+nalish nalis
+ghas ghash
+moshai mosai
+periye
+porbo porobo
+protijogita protizogita
+chamrar chamorar
+restora reshtora
+janiyeche janiyese zaniyeche
+chayni chayoni
+pathay
+eyarport eyaroport
+uronto
+iyang
+dekhechis dekhesis dekhechish
+diyechis diyesis diyechish
+bibaho
+mojambike mozambike
+rajake razake
+kuin
+tapmatra tapomatra
+siddhante shiddhante
+taroi
+lu
+bajiye baziye
+ulta
+diyetar
+itomoddhe
+bortomane
+dudin
+prodorshoni prodorsoni
+sorbonash shorbonash sorbonas
+klu
+zosh
+hoiya
+omanno
+dharalo
+janio zanio
+chirdiner chirodiner
+dalton
+brein
+prohri prohori
+land
+apel
+sneip shneip
+opare
+ol
+chaku
+mojadar mozadar
+tulna tulona
+astei ashtei asotei
+dekhashuna dekhasuna
+bhalobaste bhalobashte bhalobasote valobaste
+manejar manezar
+borkhasto borkhashto borokhasto
+kamerar
+sofor shofor sophor
+protteke
+ned
+puroshkar
+madarchod madarochod
+charcher
+shunbo sunbo shunobo
+kormokorta
+bathrum bathorum
+tomarta tomarota
+subidhar shubidhar
+pathan
+shukno sukno shukono
+todonter
+hoyo
+jamai zamai
+prochond
+dekeche dekese
+bhi vi
+kesta keshta kesota
+ekbare ekobare
+mina
+joggota zoggota
+tawarer
+guhay
+chokra sokra chokora
+doura
+porlam porolam
+meyor
+joro zoro
+kena
+osposto oshposto
+etike
+haus haush
+ghumacche ghumasse
+math
+bohiskar
+ingreji ingrezi
+ojuhat ozuhat
+shironam sironam
+gloriya
+bhabar vabar
+babsha babosa
+mohilara
+bandhobi
+murgir murogir
+badh
+staf shtaf staph
+markas markash
+shalake salake
+mohammod
+kilomitar
+chikitsar chikitshar
+sojasuji shojashuji sozasuzi
+harami
+jolil zolil
+dorshok dorsok
+banko
+birodhi
+ason ashon
+mekanik
+dekhlei dekholei
+namok
+josef joshef zosef joseph
+haso hasho
+nigroder
+bichanar bisanar
+dibena
+banai
+choli
+totta totota
+paket
+bojhe
+bojhai
+kaku
+stibh shtibh stiv
+majh
+medhabi
+propoj propoz
+tokhni tokhoni
+aboddho
+dipartoment
+zanona
+sastho shashtho
+bolechis bolesis bolechish
+presidentoke preshidentoke
+tuleche tulese
+nodite
+rome
+aka
+odhikangsh odhikangs
+timer
+telifon teliphon
+tana
+sthanantor shthanantor
+hom
+bachabe
+thaklei thakolei
+asuk ashuk
+pakha
+prottekei
+kokkhe
+kinechi kinesi
+bhar var
+laif laiph
+lekhok
+khotir
+uccharon
+lenden lenoden
+jam zam
+bhaider vaider
+ejonnei ezonnei
+rogir
+poribare
+gorbhobti gorbhoboti gorvobti
+beshidin besidin
+namoo
+dikta dikota
+lukate
+pulishe pulise
+hostokkhep hoshtokkhep
+gomej gomez
+bonna
+ofisarer ofisharer ophisarer
+ajoo azoo
+iujin iuzin
+sobosomoyer shoboshomoyer
+khojo khozo
+malofoy malophoy
+onumodon
+priyotma priyotoma
+olibhiya oliviya
+eguloke
+durghotnay durghotonay
+iye
+warent
+daniyel
+noya
+tinkar
+porom
+kheyecho kheyeso
+bastobe bashtobe
+bristir
+jus jush zus
+ojoggo ozoggo
+katanor
+dharnai dharonai
+golar
+pranir
+saplai shaplai
+bachan
+bhabun vabun
+utosaho utoshaho
+ekodol
+madok
+chobite sobite
+oisshorik oissorik
+dustu
+ratta ratota
+bodi
+sompadna shompadna sompadona
+najjo nazzo
+nijera nizera
+lukao
+morales moralesh
+senabahini shenabahini
+markin
+konorokom
+bujhchi bujhsi bujhochi
+nahoy
+bharsammo bharshammo bharosammo varsammo
+bibhager bivager
+dok
+timi
+diyen
+injiner inziner
+big
+protteker
+noukar
+khoborta khoborota
+gobhirbhabe gobhirobhabe govirvabe
+trabhel travel
+bhogbanke bhogobanoke vogbanke
+tumake
+hoccho hosso
+best besht
+janalar zanalar
+adou
+obshisto obsisto oboshisto
+nikte nikote
+kader
+chahida
+bhodromhila bhodromohila vodromhila
+udahoron
+nitam
+thikomto thikomoto
+lut
+bharter bharoter varter
+parlo
+doridro
+be
+bhalobhabei valovabei
+franser fransher phranser
+durghotnar durghotonar
+shekhate sekhate
+kali
+sejonnoi shejonnoi sezonnoi
+musa musha
+jeyo zeyo
+cheyare
+otate
+pistolta pishtolta pistolota
+egoo
+wala
+bhobon vobon
+takso taksho
+chaichen chaisen
+pristha
+smritir shmritir
+hobu
+ulof uloph
+jater zater
+jhule
+oidin
+chala
+churir
+chino
+thamiye
+chotbelay sotbelay chotobelay
+dino
+loraiye
+meyetir
+biniyog
+bayu
+bhoyes bhoyesh voyes
+protisthan
+hoishe
+parba paroba
+mariya
+khuli
+marshal marsal
+komla komola
+chiol
+projati prozati
+bormo
+dehe
+aghater
+lokkhi
+ogastas ogashtash
+balan
+beje beze
+golof goloph
+sarthopor sharthopor
+pop
+tomij tomiz
+jari zari
+khushir khusir
+jonneo zonneo
+bishri bisri
+boktitto
+miuttantoder
+bajano bazano
+daoni
+muhurter
+frend phrend
+daki
+marben maroben
+chaka
+sekende shekende
+protishodher protisodher
+osobbho oshobbho osovvo
+matrikso matriksho
+hatir
+songstha shongshtha
+mohilader
+chak
+silko shilko
+shubhosondha shubhoshondha subhosondha shuvosondha
+ercheye erocheye
+digun
+dekhni dekhoni
+sekhankar shekhankar sekhanokar
+karonta karonota
+majik mazik
+oitihho
+potaka
+orjun orzun
+ku
+potrika
+baro
+andaj andaz
+sombar shombar somobar
+chalabe
+probhabito provabito
+bolni
+selin shelin
+flore phlore
+ij iz
+begom
+gun
+horin
+shikarer sikarer
+edmand edomand
+narir
+kamrul kamorul
+ghorao
+chakrita chakorita
+onubadokder onubadokoder
+kebin
+lokkhje lokkhze
+pontha
+modhur
+achei asei
+thikoache thikoase
+fuler phuler
+transofar transhofar transophar
+mrittute
+debtara debotara
+cholonto
+hil
+protidinoi
+uhu
+ingito
+tait
+ghotar
+gordo gorodo
+dekhlen dekholen
+peyo
+peyechile peyesile
+okejo okezo
+ditiybar ditiyobar
+jaygate jayogate zaygate
+hridoye
+boyej boyez
+sthayi shthayi
+secchay sessay shecchay
+west wesht
+nambe namobe
+sinetor shinetor
+kirokom
+kubrar kuborar
+hoya
+peter
+gotite
+monjog monzog
+onnotom
+jiba ziba
+short sort
+perechen peresen
+pod
+iuniformo iuniphormo
+kendro
+kaptener
+laigga
+emil
+keis keish
+faul phaul
+obhibhabok ovivabok
+hema
+saport shaport
+dainosor dainoshor
+lagot
+deo
+jiro ziro
+jitbe jitobe zitbe
+fred phred
+somriddho shomriddho
+tokhno tokhono
+gorur
+pojishon pojison pozishon
+prinso prinsho
+atmohottar
+bibhage bivage
+oy
+tomrai tomorai
+durlobh durlov
+bamon
+sojag shojag sozag
+bindu
+disembor dishembor
+prinses prinshesh
+olredi oloredi
+dekhale
+prothmei prothomei
+prottakkhan
+parlen parolen
+jokarer zokarer
+mojbut mojobut mozbut
+poddhotite
+probesher probeser
+karokrom
+ismail ishmail isomail
+niukliyar
+drutoi
+parosso parossho
+doyakre doyakore
+podartho
+dron
+ekhaneo
+bujho
+kru
+shikha sikha
+berote
+eigula
+poshur posur
+jonopriyo zonopriyo
+potrikay
+boiye
+duniyate
+ditiyot
+piyano
+upaye
+oddhay
+sasther shashther
+bhalobasbe bhalobashbe bhalobasobe valobasbe
+pil
+chachar
+jabna jabona zabna
+pis pish
+bondukta bondukota
+ema
+cheletir seletir
+ajrate ajorate azrate
+banglay
+keh
+naile
+account
+bhumika vumika
+bandor
+rid
+dhorecho dhoreso
+fainal phainal
+bhaja vaja bhaza
+nirdharito
+flash flas phlash
+sorboshrestho shorboshrestho sorbosrestho
+kiti
+ibi
+arekojonke arekojonoke arekozonke
+hol
+sotter shotter
+dujne dujone duzne
+bilobo
+thakena
+mushkil muskil mushokil
+dicchilo dissilo
+parolo
+roger
+murgi murogi
+pith
+bor
+ucchota
+lon
+buddhimaner
+chirotre chirotore
+jontu zontu
+emontai emonotai
+korteo koroteo
+tinii
+kamne kamone
+golmal golomal
+hasir hashir
+danber danober
+porda
+barthode
+eitai
+majheo
+chidro sidro
+gordi
+dekhchis dekhsis dekhchish dekhochis
+golden
+etgulo etogulo
+bakider
+sobaikei shobaikei
+shekhano sekhano
+chetna chetona
+itomoddhei
+bohut
+amaderoo
+slip shlip
+jaoni zaoni
+tarcheye tarocheye
+bodlay bodolay
+bosiye boshiye
+bujhlen bujholen
+somadhaner shomadhaner
+sauth shauth
+chanso chansho
+zoto
+sothikbhabe shothikbhabe sothikobhabe sothikvabe
+cholman choloman
+anun
+bahirer
+manushojon manusojon manushozon
+bisforok bishforok bisphorok
+bisshasi bisshashi bissasi
+jacchina jassina zacchina
+kortecho korteso korotecho
+projekt prozekt
+shim sim
+bishuddho bisuddho
+medikkal
+ren
+shoping soping
+majhemajhe
+flag phlag
+torof toroph
+rajdhani rajodhani razdhani
+sorobraho shorobraho soroboraho
+lanistar lanishtar
+northap
+jubti juboti zubti
+jhorer
+dhawa
+jaygatei jayogatei zaygatei
+koy
+gardiyan
+shorojontro sorojontro shorozontro
+kleyar
+aral
+cheyechen cheyesen
+darano
+dibhorso dibhorsho divorso
+ashish
+totdin totodin
+lusiyas lushiyash
+prakton
+loki
+ela
+gao
+obolombon
+sotorkota shotorkota
+lojjar lozzar
+resipi reshipi
+dhuye
+dheu
+tonno
+somporker shomporker
+nirob
+biddhosto biddhoshto
+pocha
+kichute kisute
+fello felolo phello
+jothestho zothestho
+shikhiyeche shikhiyese sikhiyeche sikhiyese
+uttoradhikari
+hujur huzur
+bhagabhagi vagavagi
+apnakeo aponakeo
+shohid sohid
+bubh buv
+dorkari dorokari
+sommoti shommoti
+pacchis passis pacchish
+ip
+ekla ekola
+chotbela sotbela chotobela
+julos julosh zulos
+barno
+monche
+tarka taroka
+hoini
+kathrin kathorin
+karur
+hese heshe
+trafik traphik
+porichalito
+isshorke issorke isshoroke
+thamano
+barabari
+onubhut onuvut
+khelbe khelobe
+sitir shitir
+kadhe
+bhanu vanu
+onnokeu
+dimu
+prochondo
+dekechi dekesi
+roni
+drutgami drutogami
+chuye
+bhromner bhromoner vromner
+jale zale
+emobroj emobroz
+oitai
+sani shani
+nacho
+patsi patshi patosi
+onekokkhon
+mrittuke
+jafor zafor japhor
+fera phera
+traker
+helmet helomet
+humkir humokir
+atkao atokao
+pathabe
+senabahinir shenabahinir
+hisebei hishebei
+khacha
+futej futez phutej
+paudar
+singhason shinghashon
+shoktike soktike
+haspataler hashpataler hasopataler
+ghumay
+choyta soyta choyota
+tulo
+toylet toyolet
+chayar sayar
+rashiya rasiya
+niyontroner
+tikte tikote
+dekechen dekesen
+bikele
+opradhike oporadhike
+dhare
+grin
+rut
+afrikar aphrikar
+bheja veja bheza
+kritrim
+isa isha
+eigulo
+rupoktha rupokotha
+bojho
+prosarito prosharito
+kire
+welkam welokam
+uttorta uttorota
+bujhli bujholi
+presar preshar
+kormochari
+spes shpesh
+duyen
+karkhana karokhana
+chinen
+bolna bolona
+put
+ofisarder ofisharder ofisaroder ophisarder
+aschorojonok aschorozonok
+bisforner bishforner bisforoner bisphorner
+jaj zaz
+kise kishe
+gechilo gesilo
+laki
+gobhornor govornor
+morbi morobi
+bouyer
+moshiur mosiur
+lo
+islam ishlam isolam
+gali
+toras torash
+sorofraj shorofraj soroforaj sorofraz sorophraj
+chorcha
+kasel kashel
+rok
+ona
+rod
+tanko
+gula
+kraim
+juktorastrer zuktorastrer
+kichene
+chorer
+famili phamili
+kinbe kinobe
+somapto shomapto
+rannaghor
+prithibita
+baginso baginsho
+lobhi lovi
+bair
+ekbaroi ekobaroi
+mondirer
+koloski koloshki
+chakrir chakorir
+uprei uporei
+balthajar balothajar balthazar
+dupurer
+janaben zanaben
+shrenir srenir
+ajebaje azebaze
+ghontay
+grishmer grismer
+lektar lekotar
+gusti
+sos shosh
+gruper
+jug zug
+bhaluk valuk
+churita surita
+uttom
+koranor
+pul
+peli
+lokoi
+fajlami fajolami fazlami phajlami
+idaning
+bondider
+kadche kadse kadoche
+bina
+hou
+starker shtarker
+beray
+porinam
+oshudher osudher
+disk dishk
+jaygamot jayogamot zaygamot
+bujhar
+nati
+greis greish
+sondhar shondhar
+cheharata
+khotikor
+kostokor
+korbona
+porechen poresen
+niymer niyomer
+protijogi protizogi
+duniyata
+aotay
+jogajoger zogazoger
+aramdayok aramodayok
+moriyarti
+karokor
+khanek
+post posht
+bhittite vittite
+akare
+khap
+prosnoi
+chotkhato sotkhato chotokhato
+bhulo vulo
+tap
+uijli uijoli uizli
+bakse bakshe
+projukti prozukti
+ratre
+felben feloben phelben
+guruji guruzi
+tire
+nirmito
+eh
+beyadob
+osohho oshohho
+rupe
+sabmisibh shabmishibh sabomisibh sabmisiv
+rakkhos rakkhosh
+porimane
+bhashon bhason vashon
+satta shatta satota
+eker
+etim
+milion
+koli
+jadukorder jadukoroder zadukorder
+arame
+ankol
+kese keshe
+jibonjapon jibonojapon zibonzapon
+banacche banasse
+netritte
+furti phurti
+kato
+manushtake manustake manushotake
+katano
+injekoshon injekoson inojekoshon inzekoshon
+temni temoni
+shimul simul
+lagar
+mair
+karder
+etakei
+joggu jogogu zoggu
+obhijane ovijane obhizane
+pathai
+sthogito shthogito
+helpo
+ditei
+kendre
+jorimana zorimana
+blakoud
+okhankar okhanokar
+patro
+tare
+lagena
+sisteme shishteme
+chaona
+sangghatik shangghatik
+bondhon
+tali
+skainet shkainet
+tal
+adalter adaloter
+uposthiti uposhthiti
+neytiri neyotiri
+dragner dragoner
+sistemer shishtemer
+shonibar sonibar
+songkkhipto shongkkhipto
+shuneche shunese suneche sunese
+baniyecho baniyeso
+merin
+dhape
+dosharop dosarop
+geleo
+thama
+antorik
+marche marse maroche
+ekok
+bhalbhabei valvabei
+ani
+hanah
+jast jasht zast
+gonna gonona
+bikal
+juge zuge
+asena ashena
+jenechi jenesi zenechi
+golpe
+akar
+likhito
+mitra
+laganor
+palano
+somaj shomaj somaz
+chomke chomoke
+cheharay
+peyechis peyesis peyechish
+koyekbar koyekobar
+shuyorer suyorer
+barche barse baroche
+barate
+chakuri
+nebhil nevil
+chalok
+smith shmith
+bolobna bolobona
+kichudiner kisudiner
+hampoti
+ohe
+enastasiya enashtashiya enasotasiya
+sora shora
+bodol
+siddhanter shiddhanter
+atkano atokano
+rajkumarer rajokumarer razkumarer
+en
+parochna parosna parochona
+mamlar mamolar
+uf uph
+stop shtop
+onuposthito onuposhthito
+prottahar
+glinda
+jema zema
+golapi
+fain phain
+lagchena lagsena lagochena
+bhebechilo bhebesilo vebechilo
+hadoson hadoshon
+ponchom
+matrar
+bager
+komoi
+bungdong
+opradhira oporadhira
+tatu
+durgo
+maddhomei
+franse franshe phranse
+hira
+epril
+jawai zawai
+tresarekt tresharekt
+ponir
+jet zet
+lein
+bhalobasen bhalobashen valobasen
+jaket zaket
+temopleton
+roshi rosi
+abha ava
+binso binsho
+onorthok
+jetate zetate
+start shtart
+loksan lokshan lokosan
+takabe
+sundorbhabe shundorbhabe sundorobhabe sundorvabe
+ghorafera ghoraphera
+jago zago
+sthol shthol
+komti komoti
+okkhot
+gitar
+chitro
+tarso tarsho
+bhulben bhuloben vulben
+akkhorik
+bhitrei bhitorei vitrei
+sarite sharite
+sokle shokle sokole
+astechi astesi ashtechi asotechi
+jinder jinoder zinder
+nirjon nirzon
+chintabhabna chintabhabona chintavabna
+pariser parisher
+deshke deske deshoke
+otite
+tinbar tinobar
+songsthar shongshthar
+bikrir
+dhadha
+glubhar gluvar
+rastropti rastropoti
+tomas tomash
+pranider
+aschilo assilo ashchilo asochilo
+shissho sisso
+sref shref sreph
+manchi mansi manochi
+china
+diyeo
+khujbe khujobe khuzbe
+shilpo silpo
+porbote
+melate
+klik
+sebhen shebhen seven
+band
+ksi kshi
+noyot
+itjak itzak
+motabek
+senapti shenapti senapoti
+jiuser jiusher ziuser
+bimaner
+montobbo
+minamma
+bajate bazate
+osukh oshukh
+londoner
+toirir
+manobjati manobojati manobzati
+iyeho
+bhable bhabole vable
+romer
+khodai
+toylete toyolete
+barbe barobe
+koyojon koyozon
+chaito
+jiyang ziyang
+dhoya
+hoyche hoyse hoyoche
+surongo shurongo
+tomara
+dupur
+sait shait
+dud
+chomok
+potit
+chalai
+mongolbar mongolobar
+totokkhone
+sotta shotta sotota
+nokh
+fireche firese phireche
+brijer brizer
+boiddutik
+pret
+kolar
+elijabeth elizabeth
+porittokto
+oshru osru
+tatei
+rupantorito
+nitei
+taroo
+chotur
+jakob zakob
+lup
+nambarer
+jontronabhog jontronavog zontronabhog
+sohojbhabe shohojbhabe sohojobhabe sohojvabe sohozbhabe
+kajgulo kajogulo kazgulo
+tobu
+joyen zoyen
+garej garez
+kajti kajoti kazti
+ahban
+pitiye
+hata
+urchi ursi urochi
+nap
+reibhen reiven
+richar
+dhir
+dhongsabshesh dhongshabshesh dhongsabses dhongsaboshesh
+sontanke shontanke sontanoke
+suit shuit
+erojonno erozonno
+sarer sharer
+pongu
+sadhu shadhu
+sajiye shajiye saziye
+planta planota
+sobbho shobbho sovvo
+prarthonar
+sil shil
+bobharer boboharer
+dhoriye
+botikrom
+safoller shafoller sapholler
+anugotto
+orbo
+spostobhabe shpostobhabe spostovabe
+ektha ekotha
+jodina zodina
+okkhor
+brabho bravo
+airin
+meil
+kandi
+hakan
+jentolmen jentolomen zentolmen
+bopare
+rumta rumota
+chaibo
+ettai etotai
+chit
+jaroj zaroz
+gobeshnar gobesnar gobeshonar
+bujhben bujhoben
+thot
+hajaro hazaro
+feltam felotam pheltam
+bojhanor
+konaros konarosh
+frij friz phrij
+koriyeche koriyese
+daray
+sadik shadik
+fufa phupha
+hard
+merida
+megher
+wetar
+pachar
+somarset shomarshet somaroset
+hanso hansho
+onumito
+rayan
+daye
+cheletike seletike
+chenjo chenzo
+kart
+shuting suting
+nisongo nishongo
+thamabe
+emoeloe
+stor shtor
+unmukto
+sofi shofi sophi
+makhon
+dhorechilam dhoresilam
+programer
+probahito
+nachbe nachobe
+stuyart shtuyart
+ashepasher asepaser
+layon
+karor
+akosmik akoshmik
+birot
+motei
+jaya zaya
+manay
+harli haroli
+nojordari nojorodari nozordari
+franso fransho phranso
+doyalin
+dakat
+karol
+rosayon roshayon
+haturi
+biraler
+duniyake
+songkkhay shongkkhay
+shariye
+niyeo
+kheloyar
+furiye phuriye
+ghot
+italiyan
+dekhiyechen dekhiyesen
+kendriyo
+bishoyti bisoyti bishoyoti
+biporoy
+peto
+jarai zarai
+bagher
+hostantor hoshtantor
+pakistan pakishtan
+boktigotbhabe boktigotobhabe boktigotvabe
+suli shuli
+esei eshei
+joldii jolodii zoldii
+biler
+merechilo meresilo
+bhuleo vuleo
+chintao
+borden
+khabarta khabarota
+churay
+khotipuron
+opashe opase
+babol
+bokse bokshe
+ghumote
+mui
+onchole
+arombho aromvo
+sethu shethu
+kartar
+sohag shohag
+toi
+chekhe
+anando
+gheu
+sarbhiser sharbhisher sarviser
+bibhokto bivokto
+kaunt
+patla patola
+akriti
+iuro
+sorner shorner
+harabo
+korabe
+prochesta
+bhorpur bhoropur vorpur
+jolche jolse joloche zolche
+bhalobasto bhalobashto bhalobasoto valobasto
+sobtheke shobtheke sobotheke
+porerbar porerobar
+dompoti
+totto
+rodos rodosh
+normal noromal
+kortechi kortesi korotechi
+ghuro
+khawate
+paroni
+janlam janolam zanlam
+sobji shobji soboji sobzi
+trishul trisul
+laglam lagolam
+dhan
+sunam shunam
+nake
+trip
+gachta gasta gachota
+robter roboter
+chule
+ghoray
+beshir besir
+sekoshon shekoshon sekoson
+shohorke sohorke shohoroke
+porobortite
+sombedna shombedna somobedona
+sobha shobha sova
+parni
+chalacchi chalassi
+hongkong
+porchi porsi porochi
+gonesh gones
+houk
+kik
+tas tash
+pashapashi pasapasi
+ghoteni
+korio
+bots botsh
+jalani zalani
+kamai
+robibar
+flin phlin
+binamulle
+komol
+mishel misel
+boddho
+opareshner oparesner opareshoner
+hiseb hisheb
+raifel raiphel
+kukkhat
+tuccho tusso
+beguni
+osubidha oshubidha
+ford phord
+icchar issar
+elarmo
+norker noroker
+bohudin
+dolke doloke
+bidrohi
+khaiye
+ofisiyal ofishiyal ophisiyal
+montronaloy
+katiyechi katiyesi
+bharate varate
+khara
+bordin borodin
+manuyal
+bhampayar vampayar
+bera
+said shaid
+oncholer
+likhechi likhesi
+chacchilo chassilo
+khotigrosto khotigroshto
+programe
+somoyei shomoyei
+grag
+eropre eropore
+braun
+deher
+biddoman
+bolena
+jindabad zindabad
+kastomar kashtomar
+chachato
+pin
+shredar sredar
+abiskrit
+profail prophail
+maner
+torongo
+chamoch
+fesbuke feshbuke fesobuke phesbuke
+bacchakaccha
+soronjam shoronjam soronzam
+mathamota
+diten
+formo phormo
+shikago sikago
+lashta lasta lashota
+khal
+bhalobese bhalobeshe valobese
+korchena korsena korochena
+kompiutarer
+dhal
+bargar
+keji kezi
+poridorshon poridorson
+siriyasli shiriyashli siriyasoli
+bondhugon
+safollo shafollo saphollo
+porittag
+polapan
+tolob
+alingon
+bichi
+bhatikkan vatikkan
+kokkho
+oito
+dhoirjo dhoirzo
+jamata zamata
+bhebeche bhebese vebeche
+songshodhon shongshodhon songsodhon
+ajoi azoi
+khosh khos
+ettuku etotuku
+shikhate sikhate
+haujer hauzer
+samal shamal
+gustor gushtor
+dupure
+dubar
+fredi phredi
+soni shoni
+karen
+samar shamar
+shila sila
+shonen sonen
+doj doz
+spaidar shpaidar
+hi
+klaser klasher
+pulishra pulisra pulishora
+borshi borsi boroshi
+nijukto nizukto
+oli
+diyar
+sangbadik shangbadik
+fan phan
+part
+benji benzi
+olek
+dekhbhal dekhobhal dekhval
+ghonistho
+moira
+cholafera cholaphera
+atmake
+fouj fouz phouj
+jiteche jitese ziteche
+belor
+fransis franshish phransis
+tinojner tinojoner tinozner
+sheshmesh sesmes sheshomesh
+huiski huishki
+mostiske moshtiske
+tomrao tomorao
+opradhe oporadhe
+bibriti
+signal shignal sigonal
+morei
+firdaus firdaush firodaus phirdaus
+diper
+achar
+mokkel
+lohar
+dhele
+sodossoder shodosshoder
+tenoshon tenoson
+etii
+flate phlate
+ostrota oshtrota
+khushite khusite
+imarjensi imarjenshi imarojensi imarzensi
+temonoi
+likhechen likhesen
+jesas jeshash zesas
+chagler sagler chagoler
+choya soya
+jonmodine zonmodine
+punruddhar punoruddhar
+taroporoi
+ingllander
+bonganubade
+skarlet shkarlet skarolet
+jacchile jassile zacchile
+biyeta
+barti baroti
+moulik
+waltar
+kariyar
+mullayon
+haray
+deuliya
+mohodoyogon
+beproya beporoya
+bajeyapto bazeyapto
+bhabchis bhabsis bhabchish bhabochis vabchis
+mishner misner mishoner
+norche norse noroche
+chekta chekota
+mritder mritoder
+ogrosor ogroshor
+uthechi uthesi
+nirbhorshil nirbhorsil nirbhoroshil nirvorshil
+bosar boshar
+orthe
+bishleshon bisleson
+duijner duijoner duizner
+sobsheshe shobsheshe sobsese sobosheshe
+bisheshbhabe bisesbhabe bisheshobhabe bisheshvabe
+ali
+jamu zamu
+soikte shoikte soikote
+fu phu
+elen
+tometo
+farmo pharmo
+parchis parsis parchish parochis
+bhed ved
+namar
+gras grash
+osomman oshomman
+chaiben
+shotrura sotrura
+tante tanote
+nirbachne nirbachone
+bosi boshi
+grut
+bolta bolota
+shonao sonao
+bachara basara
+nis nish
+pujar puzar
+motor
+rul
+jahapna jahapona zahapna
+joler zoler
+bhabben bhaboben vabben
+poli
+prottekdin prottekodin
+buddha
+snoden shnoden
+khetro
+dhokabaj dhokabaz
+poyda poyoda
+jontrota zontrota
+khamar
+ragi
+amen
+mulle
+ongshogrohon ongsogrohon
+brekfast brekfasht brekofast brekphast
+nokkhotro
+bicharker bicharoker
+dicchis dissis dicchish
+jahajta jahajota zahazta
+chorte chorote
+chuktir
+aisokrim aishokrim
+dokkhotar
+porboter
+felto feloto phelto
+fing phing
+parlei parolei
+bisshasjoggo bisshashjoggo bissasjoggo bisshasojoggo bisshaszoggo
+somadhi shomadhi
+leg
+eni
+distarbo dishtarbo
+pouchte pouste pouchote
+dhorche dhorse dhoroche
+flor phlor
+kobrer koborer
+bachos bachosh
+jigu zigu
+oneker
+sobchaite shobchaite sobochaite
+truti
+uthle uthole
+porichalok
+mahmud mahomud
+polisi polishi
+bani
+maind
+tur
+meshinta mesinta meshinota
+unii
+patay
+fiuri phiuri
+falao phalao
+simito shimito
+dekhbi dekhobi
+po
+karagar
+chodmobesh sodmobesh chodmobes sodmobes
+lancher
+ullas ullash
+protibhaban protivaban
+mrittudondo
+spid shpid
+eli
+patar
+seth sheth
+chanselor chanshelor
+sochol shochol
+kofin kophin
+min
+poralekha
+hoteo
+kajokormo kazokormo
+saijer shaijer saizer
+agomon
+kaunsil kaunshil
+ghon
+ret
+nichei
+siriyal shiriyal
+chiriyakhana
+krodh
+bura
+dayomond
+chawar
+charun sarun
+ubhoyer uvoyer
+taigar
+gile
+keda
+uish uis
+ing
+fatiye phatiye
+mullohin
+bisorjon bishorjon bisorzon
+badami
+chalabo
+poribesher poribeser
+jetai zetai
+piramid
+romanso romansho
+sarjo sharjo sarzo
+fro phro
+baser basher
+straikar shtraikar
+porikolponar
+akristo
+mahima
+shunche shunse sunche sunse shunoche
+srosta shrosta
+protibondhi
+alaikum
+ogulor
+shohorta sohorta shohorota
+soubhagger shoubhagger souvagger
+niyen
+salad shalad
+kobir
+belun
+konfarenso konfarensho konofarenso konpharenso
+abishkar
+sektor shektor
+thatta
+molok
+fusfus fushfush fusofus phusphus
+ashepashei asepasei
+ojtha ojotha oztha
+bheste bheshte veste
+monib
+seksi shekshi
+choi
+kili
+bagane
+bharot varot
+lorbe lorobe
+parodorshi parodorsi
+ghatite
+sokolke shokolke sokoloke
+marbi marobi
+moshokra mosokra moshokora
+dekhenni dekhenoni
+risarcho risharcho
+bat
+potbhumi potobhumi potvumi
+simana shimana
+somkami shomkami somokami
+krome
+purber
+dhorechilo dhoresilo
+susposto shushposto
+karbar karobar
+rafayel raphayel
+magi
+shampen sampen
+alamot
+ekoibhabe ekoivabe
+poka
+sorbotro shorbotro
+airis airish
+gole
+edomond
+malar
+pakka
+bhije vije bhize
+intarnete intaronete
+dhukle dhukole
+metro
+tarikhe
+ohongkari
+obhodro ovodro
+pesha pesa
+chaichilo chaisilo
+perechilam peresilam
+samrajjer shamrajjer samrazzer
+dakatir
+hani
+mosrin moshrin
+chakor
+parfium parofium parphium
+grened
+laibh laiv
+khulle khulole
+tarer
+bidhba bidhoba
+shamil samil
+khipto
+shunani sunani
+haran
+kedo
+chin
+hotasha hotasa
+bhanuke vanuke
+kolponao
+proshikkhito prosikkhito
+natasha natasa
+drakula
+nabhoroski nabhoroshki navoroski
+soshostro shoshoshtro sosostro
+boktrita
+britha
+hatar
+sommot shommot
+riti
+sohjogi shohjogi sohojogi sohzogi
+othao
+bolenni bolenoni
+bhalobasay bhalobashay valobasay
+bhabtei bhabotei vabtei
+eich
+karopobh karopov
+sfotik shfotik sphotik
+bujhbo bujhobo
+boseche bosese bosheche
+pathacche pathasse
+khejur khezur
+dijital dizital
+manbe manobe
+etir
+mein
+prarthi
+ongikar
+manushtar manustar manushotar
+biskut bishkut
+kompiutare
+utpadon
+protarok
+podatik
+gibos gibosh
+salah shalah
+sobguloi shobguloi soboguloi
+cholchilo cholsilo cholochilo
+payna payona
+dekhaccho dekhasso
+thaktei thakotei
+shromikder sromikder shromikoder
+kram
+songgram shonggram
+bali
+rashiyar rasiyar
+hoyechile hoyesile
+mafiya maphiya
+ayna ayona
+dar
+egote
+korleyne korleyone
+shahriyar sahriyar shahoriyar
+karkhanay karokhanay
+proyojne proyojone proyozne
+bijoyer bizoyer
+bisshobiddaloy bissobiddaloy
+ray
+koyantam
+bismoy bishmoy
+soite shoite
+aijjak aizzak
+rekha
+chori
+ogni
+shotruta sotruta
+palos palosh
+koyen
+eris erish
+songkranto shongkranto
+brash bras
+bador
+shitol sitol
+dhonuk
+bolchilen bolsilen bolochilen
+baniyechen baniyesen
+penguin
+kortripokkher
+kormo
+faris farish pharis
+behush behus
+minar
+hoitache hoitase
+oji ozi
+bacchatar
+klimenso klimensho
+moli
+samprotik shamprotik
+chokkor
+armir
+adrer adorer
+klanko
+skar shkar
+obbahot
+bouke
+juddhokkhetre zuddhokkhetre
+auch
+apu
+om
+jolohosti jolohoshti zolohosti
+shairon sairon
+trai
+erokomta erokomota
+atoshbaji atosbaji atoshobaji atoshbazi
+afrika aphrika
+jaker zaker
+rilakso rilaksho
+manej manez
+pode
+thaklam thakolam
+protidbondbi
+parsiyas parshiyash
+ghotnasthole ghotnashthole ghotonasthole
+sitite shitite
+chip
+susan shushan
+bisheshotto bisesotto
+sentar shentar
+ranir
+rohomot
+hant
+songit shongit
+intarbhiu intarobhiu intarviu
+chaper
+paunder
+atonkito
+hingsa hingsha
+intaresting intareshting
+obosthito oboshthito
+sorup shorup
+teknolji tekonoloji teknolzi
+bosonto boshonto
+potarer
+protistha
+konti konoti
+mamuli
+maunten
+mud
+arko
+sujan shujan suzan
+komor
+tiuring
+jorjiya zorziya
+ibhi ivi
+stormo shtormo
+badhon
+indiyar
+sijar shijar sizar
+khujcho khujso khujocho khuzcho
+pensil penshil
+dhatur
+palish palis
+osot oshot
+karkhanar karokhanar
+mokabila
+rikhtar rikhotar
+jothajoth zothazoth
+long
+chailei
+iunaited
+munafa munapha
+sarkaser sharkasher
+lagiyeche lagiyese
+ekosho
+saheber shaheber
+sheshoporonto sesoporonto
+temonta temonota
+sorno shorno
+prodorshonir prodorsonir
+mohamari
+tuli
+mat
+sirir shirir
+chikon
+bhege vege
+gold
+mohilata
+obcheton obocheton
+prithok
+bejonma bezonma
+bistar bishtar
+bhisa bhisha visa
+awajer awazer
+hobi
+chayer
+grik
+danka
+indi
+achorner achoroner
+kolponar
+apa
+chabir
+malokom
+utsob utshob
+koruna
+bapartai baparotai
+ostitter oshtitter
+kede
+faibh faiv phaibh
+khomaprarthi
+orther
+domon
+jonjal zonzal
+udarta udarota
+bit
+negetibh negetiv
+monika
+upekkha
+chaoni
+kritdas kritdash kritodas
+shikhbe sikhbe shikhobe
+khato
+peinting
+ant
+janay zanay
+riporte
+elomelo
+khachay
+niyechilen niyesilen
+koriyan
+tayar
+jiyan ziyan
+giyar
+hatokra hatokora
+rastriyo
+janiyechen janiyesen zaniyechen
+ekei
+maikrofot maikrophot
+porikolponay
+eksathei ekshathei ekosathei
+shahajadi sahajadi shahazadi
+nirdoy
+mohakorsho mohakorso
+kalponik
+ogradhikar
+okormar
+market
+dekhechilo dekhesilo
+prerna prerona
+alu
+hotona
+icchamot issamot
+martha
+angtir
+chalito
+prokritopokkhe
+distrikt dishtrikt
+faunten phaunten
+roktopat
+dinei
+ekkhon
+drak
+susu shushu
+balti baloti
+formula phormula
+amom
+onnokaro
+kompas kompash
+wajda wajoda wazda
+joddhar zoddhar
+tanel
+porto poroto
+parar
+boishishto boisisto
+tip
+hush hus
+jakoson jakoshon zakoson
+obhishek obhisek ovishek
+promaner
+hobit
+pich
+unader
+grant
+gordhob
+chotkhat sotkhat chotokhat
+hedis hedish
+urche urse uroche
+time
+dolneta doloneta
+narniyar naroniyar
+seto sheto
+balin
+enigma enigoma
+jopmala jopomala zopmala
+borsha borsa
+jordaner zordaner
+bechari
+udbhid udvid
+sandi shandi
+upjati upojati upzati
+nijekei nizekei
+suriya shuriya
+marlin
+trish tris
+parenni parenoni
+jontrer zontrer
+shute
+bachiyecho bachiyeso
+chaira saira
+lobhe love
+miniyon
+gayer
+dhukbe dhukobe
+neyni neyoni
+horno
+jinistar jinishtar jinisotar zinistar
+jenaretor zenaretor
+onchol
+ontorbhukto ontorvukto
+steil
+oggat
+rehai
+ijabel izabel
+siddharther shiddharther
+dhon
+thakten thakoten
+lagbei lagobei
+ejenter ezenter
+sommane shommane
+abiskarer
+bahu
+shunei sunei
+buddhita
+lukochuri
+poschima
+maira
+pranto
+dekheshune dekhesune
+dhukche dhukse dhukoche
+takai
+shoshosh sosos
+magajin magazin
+ahare
+sistar shishtar
+ish is
+siaie shiaie
+jolonto zolonto
+holi
+assalamu
+shastir shashtir sastir
+korter
+forensik forenshik forenosik phorensik
+lokojonke lokojonoke lokozonke
+durbritto
+poribeshon poribeson
+shekha sekha
+dushito dusito
+fese feshe phese
+borbad borobad
+madarcho madarocho
+arohon
+dorshokder dorsokder dorshokoder
+iurop
+bapartar baparotar
+sapa
+dot
+kodom
+dekhlo dekholo
+dudher
+korechili koresili
+otibahito
+mumbai
+shekhor sekhor
+protibedon
+dhulo
+rohosser rohossher
+chador
+tushar tusar
+kriket
+kabhar kavar
+budhbar budhobar
+bhugte bhugote vugte
+han
+teler
+hoyeo
+batake
+poschimer
+upkul upokul
+dekhteo dekhoteo
+jaba zaba
+notish notis
+kormu koromu
+osam osham
+promoshon promoson
+obilombe
+obhiggo oviggo
+khujo khuzo
+gosthi
+roki
+loktike lokotike
+baritei
+watar
+niyechile niyesile
+toliye
+dubiye
+bojhay
+niyme niyome
+icchay issay
+bherar verar
+gutiye
+bojhapra bojhapora
+guliye
+royechen royesen
+baranor
+bikroy
+hariyechen hariyesen
+emiliya
+jatray zatray
+nirbachner nirbachoner
+harun
+senader shenader
+mishrer misrer mishorer
+onutopto
+oshok osok
+kada
+rakhtam rakhotam
+thri
+kamerata
+netar
+debdut debodut
+bhobani vobani
+rana
+kand
+bamonder bamonoder
+otay
+morubhumite moruvumite
+harir
+alga aloga
+fufu phuphu
+monobhab monovab
+komoboysi komoboyshi komoboyosi
+shishuke sisuke
+jalao zalao
+promij promiz
+jihba zihba
+meksikan mekshikan
+gai
+wet
+lafao laphao
+bod
+poshuder posuder
+engejment enogejoment engezment
+kreta
+flaite phlaite
+burir
+obogot
+charpasher charpaser charopasher
+premikar
+betner betoner
+sayokobh shayokobh sayokov
+chittakorshok chittakorsok
+faile phaile
+forasi forashi phorasi
+choudhuri
+jomoj zomoz
+kufuri kuphuri
+bojjat bozzat
+khanikta khanikota
+jonni jononi zonni
+botei
+sohel shohel
+basinda bashinda
+bisforne bishforne bisforone bisphorne
+totther
+karoroi
+kuyeti
+jomuna zomuna
+podottag
+difenso difensho diphenso
+rejalt rezalt
+pandora
+doyar
+pathiyechilam pathiyesilam
+kohli koholi
+kamper
+faktorir phaktorir
+katiya
+lainta lainota
+mubhite muvite
+sobhab shobhab sovab
+kaka
+gorber
+beaini
+fedarel phedarel
+khunir
+ofeliya opheliya
+hayti hayoti
+bikrit
+dourano
+grenoli
+sofoltar shofoltar sofolotar sopholtar
+bhegase bhegashe vegase
+bhumite vumite
+store shtore
+pichao pisao
+firchi firsi firochi phirchi
+bisshe bisse
+ihudir
+atonko
+fajil fazil phajil
+frai phrai
+ihudider
+fita phita
+fild phild
+jiner ziner
+rebeka
+asbei ashbei asobei
+shikare sikare
+aplod apolod
+khujechi khujesi khuzechi
+etak
+onnokothao
+girja girza
+sabbosto shabboshto
+gune
+ri
+batommaner
+singhasne shinghashne singhasone
+morti moroti
+krishokder krisokder krishokoder
+boske boshke bosoke
+pitha
+suparhiro shuparhiro suparohiro
+banalam
+shasok shashok sasok
+sadman shadman sadoman
+lifter lifoter liphter
+dragos dragosh
+memar
+roilam
+le
+banker
+bedrume bedorume
+chokhei
+selfon shelfon selofon selphon
+khuji khuzi
+urar
+somoytate shomoytate somoyotate
+peshadar pesadar
+prottekti prottekoti
+hotbuddhi hotobuddhi
+duiti
+laga
+amerikander amerikanoder
+kousholta kousolta kousholota
+marla
+chokhgulo chokhogulo
+khobre khobore
+gradi
+meshine mesine
+moro
+geye
+dusongbad dushongbad
+kabab
+guptodhon
+tiktiki tikotiki
+mamlata mamolata
+nare
+onugot
+lek
+bo
+khulche khulse khuloche
+shikhecho shikheso sikhecho sikheso
+berei
+kit
+aila
+border boroder
+bolidan
+thakay
+sordar shordar
+kotipti kotipoti
+thappor
+otograf otograph
+durge
+bang
+kash kas
+konovabe
+niyojito niyozito
+meyeo
+homwarko homowarko
+makorsa makorsha makorosa
+warld
+poreni
+ghotnay ghotonay
+noyta noyota
+moriya
+thiyetar
+dayer
+klayent
+jamakapor zamakapor
+bereche berese
+rasaynik rashaynik rasayonik
+praner
+ten
+ebarer
+dustumi
+reting
+urdhosshas urdhosshash urdhossas
+chaliyeche chaliyese
+taroprei taroporei
+dhara
+restoray reshtoray
+obbahti obbahoti
+mathabbotha
+labher laver
+thamen
+opdartho opodartho
+onlaine onolaine
+besobol beshobol
+patarno
+onurodhe
+iyar
+durer
+dukhe
+eksel ekshel
+jonsongkkha jonshongkkha jonosongkkha zonsongkkha
+memri
+aschilam assilam ashchilam asochilam
+buddhir
+orai
+dame
+kaunsilor kaunshilor
+dek
+lagay
+denni denoni
+keboloi
+cholbena cholobena
+bojhen
+seje sheje seze
+lokgulor lokogulor
+katche katse katoche
+krekojhiya
+khulbo khulobo
+sofolta shofolta sofolota sopholta
+etosob etoshob
+idurta idurota
+juliyan zuliyan
+jaygatake jayogatake zaygatake
+sulibhan shulibhan sulivan
+monta monota
+amded amoded
+medel
+mojai mozai
+albart alobart
+hoite
+koitachi koitasi
+anle anole
+landon
+iustes iushtesh
+bholt volt
+bikiron
+ohongkar
+deting
+samla shamla samola
+torol
+fak phak
+dili
+hridoyta hridoyota
+cholle cholole
+praim
+pothta pothota
+prosrab proshrab
+proshanto prosanto
+snaipar shnaipar
+dater
+bima
+sorso shorsho
+chabay
+fast fasht phast
+poysar poyshar poyosar
+sabash
+denter
+fasi fashi phasi
+bilupto
+etdine etodine
+mortei morotei
+shukriya sukriya shukoriya
+protinidhitto
+majhamajhi
+dhonno
+korbei korobei
+faki phaki
+ograhho
+sakkhater shakkhater
+ropon
+strite shtrite
+shunben sunben shunoben
+anuke
+muslim mushlim musolim
+medha
+mmom
+tarar
+apdet apodet
+boitha
+ekda ekoda
+rel
+brikkho
+irsha irsa
+belar
+fufi phuphi
+sobtuku shobtuku sobotuku
+sather shather
+palabe
+kinbo kinobo
+bodla bodola
+grini
+dokument
+fajlamo fajolamo fazlamo phajlamo
+protidan
+helena
+projapti projapoti prozapti
+upnibesh upnibes uponibesh
+lorbo lorobo
+dekhtam dekhotam
+arob
+bip
+chelei selei
+sorboshoktiman shorboshoktiman sorbosoktiman
+kodta kodota
+grupe
+chailo
+markar
+job zob
+dinoo
+nidorshon nidorson
+nandu
+jomiye zomiye
+ognito ogonito
+seita sheita
+perek
+machi masi
+kontai konotai
+chacchis chassis chacchish
+fatafati phataphati
+doinondin
+loktir lokotir
+sarbhar sharbhar sarvar
+bosti boshti bosoti
+manbik manobik
+ekkere
+nain
+kingbodonti
+upjogi upojogi upzogi
+lokkhmi
+cholchi cholsi cholochi
+huk
+lagabe
+bhedalam vedalam
+ishara isara
+seti sheti
+obhijaner ovijaner obhizaner
+elija eliza
+setu shetu
+bujhina
+kukurke kukuroke
+rekhei
+olos olosh
+protisthaner
+dhoke
+baparoi
+jotbar jotobar zotbar
+khetrei
+koros korosh
+stibhen shtibhen stiven
+monjur monzur
+prasade prashade
+obisshas obisshash obissas
+franki phranki
+simanar shimanar
+gha
+chata sata
+jhere
+marcho
+aschena assena ashchena asochena
+nirmata
+firbo firobo phirbo
+riportar
+prottekke prottekoke
+latin
+ajgubi ajogubi azgubi
+khole
+chape
+bachano
+moylar moyolar
+barte barote
+kamre kamore
+borde
+iyard
+ekgheye ekogheye
+hatchara hatsara hatochara
+moyna moyona
+thanay
+koyekti koyekoti
+pristhay
+jogakhichuri zogakhichuri
+riyel
+binimoy
+skoyad shkoyad
+badur
+khelchi khelsi khelochi
+uponnas uponnash
+obbhontorin ovvontorin
+khobordar khoborodar
+rakib
+profeshnal profesnal profeshonal propheshnal
+porichiti
+sarajibner sharajibner sarajiboner sarazibner
+epartoment
+prosthan proshthan
+rajdhanir rajodhanir razdhanir
+jahai zahai
+kana
+protihingsa protihingsha
+bolir
+kanchon
+faktorite phaktorite
+khalisi khalishi
+lio
+kauboy
+pakej pakez
+bodmaish bodmais bodomaish
+dhorle dhorole
+doni
+dekhuk
+dileo
+kings kingsh
+etkichu etkisu etokichu
+inoformeshon inoformeson inoforomeshon inophormeshon
+boluk
+agam
+emonti emonoti
+samlacchi samlassi shamlacchi samolacchi
+chithir
+kisob kishob
+ingrej ingrez
+gudouin
+moni
+ekkebare
+shobdoo sobdoo
+koroan
+soklei shoklei sokolei
+karbon
+mogoj mogoz
+bolleo bololeo
+choora
+dakar
+tottai tototai
+horas horash
+uttejna uttejona uttezna
+likhbe likhobe
+orao
+sristikortar shristikortar
+bhalluk valluk
+soinnodol shoinnodol
+garejer garezer
+jomite zomite
+prinsipal prinshipal
+poucheche pousese
+suchna shuchna suchona
+komon
+rajniti rajoniti razniti
+kos kosh
+irak
+parasut parashut
+rumal
+afganistane afganishtane afoganistane aphganistane
+protibar
+kak
+bosonter boshonter
+kobi
+pablo pabolo
+bhulta bhulota vulta
+uthlam utholam
+dushomon dusomon
+golap
+kagjer kagojer kagzer
+poshushabok posusabok
+dimentor
+orakol
+abbar
+mitthar
+kilai
+sohisnuta shohisnuta
+tarif tariph
+bhaggobti bhaggoboti vaggobti
+inu
+garder
+gale
+koder
+sefti shefti sefoti sephti
+polard
+ogo
+lore
+tahleo taholeo
+lagbo lagobo
+songghorsho shongghorsho songghorso
+soinnobahini shoinnobahini
+taiberiyas taiberiyash
+narider
+bachiyechen bachiyesen
+rohom
+rokkhakorta
+oshudhta osudhta oshudhota
+delta
+banaccho banasso
+agot
+biprite biporite
+atkiye atokiye
+hattali hatotali
+moharani
+thamistiklis thamishtiklish thamisotiklis
+portal
+buddhimotta
+shusko susko
+monekor
+old
+suijarolland shuijarolland suizarolland
+mohashoy mohasoy
+dinkal dinokal
+besamrik beshamrik besamorik
+pordin porodin
+sigareter shigareter
+dishe
+nagrikder nagorikoder
+boltechi boltesi bolotechi
+nirobta nirobota
+desomond deshomond
+champiyon
+jhap
+angulgulo angulogulo
+shikkharthider sikkharthider
+borbor
+bacchagulo
+chandu
+komse komshe komose
+permul peromul
+lifomman liphomman
+opekkhar
+bibek
+poroporoi
+dete
+ghotuk
+badhte badhote
+mansikbhabe manshikbhabe manosikobhabe mansikvabe
+pathiyechilo pathiyesilo
+daktarra daktarora
+trigar
+namei
+takapoysa takapoysha takapoyosa
+longhon
+nisa nisha
+morubhumi moruvumi
+bhikhari vikhari
+pe
+somoyoo shomoyoo
+koolaski koolashki
+majher
+sohit shohit
+somossai shomosshai
+hut
+chorbi
+aipies aipiesh
+kobre kobore
+emnite emonite
+staile shtaile
+unmochon
+ongo
+ontore
+mosko moshko
+mubhiti muviti
+flat phlat
+setings shetingsh
+simanto shimanto
+esoboi eshoboi
+dilli
+tulche tulse tuloche
+konkichur konkisur konokichur
+fatema phatema
+spre shpre
+obichar
+solpo sholpo
+tibhir tivir
+thei
+ekekta ekekota
+kharapbhabe kharapobhabe kharapvabe
+janlo janolo zanlo
+ekaunte
+boddo
+dhatteri
+urbe urobe
+somikoron shomikoron
+bigot
+prachirer
+malamal
+gareje gareze
+daunlod daunolod
+kaprer kaporer
+hayodrabad
+beyar
+berabe
+hoyecheta hoyeseta
+bachiyechi bachiyesi
+dayana
+boba
+soyong shoyong
+sonchoy shonchoy
+mamlay mamolay
+skor shkor
+khomtay khomotay
+attayi atotayi
+niskriyo
+gor
+midiya
+bradar
+kothopokothon
+soran shoran
+koyekdiner koyekodiner
+dhorben dhoroben
+birokti
+mol
+refika rephika
+protarito
+mata
+suprobhat shuprobhat suprovat
+topossiji toposshiji topossizi
+khepe
+kormider
+helikoptarer
+ochol
+telugu
+bhaben vaben
+baibeler
+roge
+eksopekto ekshopekto
+baye
+sotej shotej sotez
+bhuter vuter
+jotgulo jotogulo zotgulo
+paler
+ostre oshtre
+fotografar photographar
+berute
+tinojonke tinojonoke tinozonke
+upottokay
+poshakta posakta poshakota
+chokro
+onuprerna onuprerona
+odik
+jishur jisur zishur
+bujh
+somprochar shomprochar
+borthota
+hana
+abdullaho abodullaho
+bahinike
+fisfis fishfish fisofis phisphis
+tres tresh
+songskriti shongshkriti
+amanda
+ronan
+chare
+pagli pagoli
+mather
+jorate zorate
+dekhchina dekhsina dekhochina
+moncho
+baparei
+marchi marsi marochi
+monu
+buno
+jimmay zimmay
+shiper siper
+palta
+sukkhmo shukkhmo
+kilar
+nem
+kartik
+edhorner edhoroner
+chaileo
+ghoraghuri
+dilan
+takio
+uphas uphash upohas
+hindi
+mamma
+onoitik
+jentelomman zentelomman
+updesta upodesta
+lafiye laphiye
+nousena noushena
+nirdeshe nirdese
+kenton
+dienoe
+toruk
+suraster shurashter
+sottoke shottoke
+shele
+simar shimar
+khonon
+preston preshton
+ban
+markete
+foske foshke fosoke phoske
+risibh rishibh risiv
+chioler
+majhrate majhorate
+soptahei shoptahei
+bart
+dablin dabolin
+odhikari
+okkhom
+britto
+uttoradhikar
+saper shaper
+songgroher shonggroher
+graund
+dinti dinoti
+pormanu poromanu
+amerikanra amerikanora
+fota phota
+ainostain ainoshtain
+ogrogti ogrogoti
+duidin
+kukurta kukurota
+dakchi daksi dakochi
+bolay
+ailin
+apnakei aponakei
+nicchen nissen
+fute phute
+protibad
+kobja koboja kobza
+for phor
+mashi
+jogsutro jogshutro jogosutro zogsutro
+gorgo
+nogno
+baranda
+manchitrer manochitrer
+dosha dosa
+ghumano
+bhanur vanur
+resturent reshturent
+bachadhon basadhon
+bochreroo bosreroo bochoreroo
+donald
+lifte lifote liphte
+konovabei
+asokto ashokto
+khana
+hoichoi
+rojarso rojarsho rozarso
+papi
+ulte
+arkota
+bodlabe bodolabe
+reinold
+nala
+shantobhabe santobhabe shantovabe
+prostoti proshtoti
+namate
+simaboddho shimaboddho
+nibhe nive
+ontorer
+chestai
+indiyan
+eitar
+gaiche gaise
+lokderke lokoderoke
+takate
+transomitar transhomitar
+thiori
+sorbodai shorbodai
+jadukrer jadukorer zadukrer
+klaris klarish
+petrol
+chestay
+dicchilam dissilam
+poribohon
+gudbai gudobai
+mashallah
+arlo arolo
+kale
+nikaroson nikaroshon
+nikolas nikolash
+songkkhepe shongkkhepe
+bairei
+koyartar
+doriya
+iliyas iliyash
+bartho
+langdon
+hooni
+seter sheter
+dhoko
+jatrar zatrar
+bharnon varnon
+dominenter
+ran
+didha
+bajite bazite
+rukhe
+balchal balsal balochal
+totkkhonat
+japon zapon
+fin phin
+fud phud
+kofir kophir
+mithila
+kukurchana kukursana kukurochana
+omullo
+nischihno
+pokkher
+lorenso lorensho
+sofotooyyar shofotooyyar sophotooyyar
+poribeshe poribese
+khalas khalash
+bongsh bongs
+trebhor trevor
+sharte sarote
+shunechis shunesis shunechish sunechis sunesis
+jok zok
+uchute
+niyo
+areh
+shiter siter
+khaccho khasso
+sorun shorun
+shukor sukor
+monostar monoshtar
+shayesta shayeshta sayesta
+krim
+pakistani pakishtani
+pishach pisach
+bishisto bisisto
+protishedhok protisedhok
+chithite
+eo
+bhulbo bhulobo vulbo
+gardonar
+pollom
+opradhir oporadhir
+archar
+nasa nasha
+biplob
+guloke
+udar
+preron
+deta
+hotocchara hotossara
+gochgach gosgas gochogach
+noyoi
+jaygati jayogati zaygati
+hariyecho hariyeso
+ward
+bhiro viro
+jelkhanay jelokhanay zelkhanay
+koriyechi koriyesi
+chero sero
+porayer
+dari
+oproyojniyo oproyojoniyo oproyozniyo
+korsho
+bayam
+gawar
+iyu
+somprodayer shomprodayer
+hotbhaga hotobhaga hotvaga
+srostar shrostar
+pappi
+kostium koshtium
+uthchi uthsi uthochi
+hoile
+perechilo peresilo
+bideshe bidese
+obhela obohela
+rekhechis rekhesis rekhechish
+bosta boshta
+itibachok
+onkur
+dabar
+gardo
+tulun
+sultan shultan sulotan
+kade
+krash kras
+bigganira
+poriye
+kiiba
+thankiu
+baktir
+feyari pheyari
+utgulor utogulor
+felechile felesile phelechile
+bapareo
+ge
+sari shari
+jitecho jiteso zitecho
+porikkhamulok
+ekadhik
+habijabi habizabi
+prodotto
+has hash
+hiror
+atmobisshas atmobisshash atmobissas
+rames ramesh
+jonoi zonoi
+noyeji noyezi
+geim
+mrittuboron
+patos patosh
+alote
+lobon
+let
+pobon
+frost frosht phrost
+dekhechilen dekhesilen
+isra ishra isora
+bhirer virer
+asamike ashamike
+chouddo
+bojhao
+ostrogulo oshtrogulo
+bibrot
+parthokkota
+grambasi grambashi gramobasi
+opmanito opomanito
+martini
+brihospotibar brihoshpotibar
+bishoyer bisoyer
+ingllande
+nirbasito nirbashito
+monei
+gollay
+khachar
+uddharer
+raul
+barlin
+barano
+supta shupta supota
+abu
+kicchuna kissuna
+pement
+grenjar grenzar
+magol
+ektur ekotur
+hospital hoshpital hosopital
+goj goz
+jerujalemer zeruzalemer
+thekechi thekesi
+boler
+gothame
+jeteo zeteo
+shikhechilam shikhesilam sikhechilam sikhesilam
+ekdiner ekodiner
+aslaner ashlaner asolaner
+karlenko karolenoko
+senetor shenetor
+jeremi zeremi
+gondhota
+rekhechile rekhesile
+poshaker posaker
+nishesh nises
+charti charoti
+enechilam enesilam
+thangkos thangkosh
+stobdho shtobdho
+mobaile
+gulita
+dingulo dinogulo
+charidik
+shirsho sirso
+diuti
+draibharer draivarer
+adim
+saibar shaibar
+ojner ojoner ozner
+thekate
+oparetor
+babai
+selim shelim
+bindumatro
+eksoplorar ekshoplorar
+mebhis mebhish mevis
+thamle thamole
+jakichu jakisu zakichu
+sorboprothom shorboprothom
+harale
+bhashar bhasar vashar
+pojishne pojisne pojishone pozishne
+totthogulo
+ahmed ahomed
+enechis enesis enechish
+eiguli
+ninda
+doptor
+banda
+udbeg
+tulbo tulobo
+meyad
+juyenna zuyenna
+nijere nizere
+chipta chipota
+ibhan ivan
+bholte volte
+marka
+sobjaygay shobjaygay sobojayogay sobzaygay
+sohanubhuti shohanubhuti sohanuvuti
+juktorastro zuktorastro
+tahmid tahomid
+drinkos drinkosh
+bohor
+baksota bakshota
+madamer
+karbi
+kajoo kazoo
+hadaram
+saide shaide
+pothik
+bikrom
+hara
+dipartomente
+kach
+teksot tekshot
+jomita zomita
+loha
+madi
+kalkei kalokei
+portam porotam
+oguloke
+kolet
+rima
+kadbe kadobe
+boring
+jarmani zarmani
+tej tez
+kul
+humomom
+chinis chinish
+alochnar alochonar
+shaon saon
+kun
+bicched bissed
+riset rishet
+dinoi
+setate shetate
+boroncho
+dog
+sarakkhon sharakkhon
+royechi royesi
+nichok nisok
+iuri
+chaiteo
+paji pazi
+namun
+ofisarke ofisharke ofisaroke ophisarke
+sujogta shujogta sujogota suzogta
+niyechis niyesis niyechish
+palok
+dakle dakole
+bhala vala
+puja puza
+kilo
+bhitur vitur
+sibhil shibhil sivil
+resturente reshturente
+beri
+joddhader zoddhader
+soranor shoranor
+asoni ashoni
+fasite fashite phasite
+kith
+dhorechen dhoresen
+koiro
+stok shtok
+libhar livar
+choila
+odhir
+ote
+januk zanuk
+bisshase bisshashe bissase
+mubh muv
+mali
+sabbas shabbash
+lekhapra lekhapora
+fatol phatol
+nijeroi nizeroi
+kabol
+jelkhana jelokhana zelkhana
+songgothon shonggothon
+shindolarer sindolarer
+sirite shirite
+obbhutthan ovvutthan
+batar
+ghontaddhoni
+niuiyorko
+komred komored
+maniyeche maniyese
+meyei
+talikay
+juya zuya
+tarahuro
+khorgosh khorgos khorogosh
+dariyeche dariyese
+keyar
+chiriyakhanay
+khobh khov
+koriyar
+erate
+tottabdhayok tottabodhayok
+priyotom
+soyan shoyan
+sohayok shohayok
+garido
+oposhon oposon
+chailen
+ghurbe ghurobe
+rikoleti
+mukkho
+bildingyer
+biboron
+khelbo khelobo
+bolabli bolaboli
+bulos bulosh
+brant
+noboborsho noboborso
+jhukite
+gloin
+bhager vager
+timke timoke
+kriminal
+bhitali vitali
+jinishota zinishta
+sorkarke shorkarke sorokaroke
+derite
+muthoy
+chij chiz
+lusinda lushinda
+bhetorta bhetorota vetorta
+kholakhuli
+katabe
+hefajte hefajote hefazte hephajte
+nashnal nasnal nashonal
+kiu
+adeshe adese
+dokanta dokanota
+takano
+abeger
+giyei
+bhodrota vodrota
+ghrinno
+japan zapan
+jetay zetay
+jentalomman zentalomman
+chuktita
+krititto
+nirghat
+aladabhabe aladavabe
+meksiko mekshiko
+inossurenso inosshurensho
+sosshal shosshal sossal
+hindu
+bogite
+ukiler
+netader
+bhairaser bhairasher vairaser
+juddhokkhetro zuddhokkhetro
+gangstar gangshtar
+jobabdihi jobabodihi zobabdihi
+felcho felso felocho phelcho
+pancho
+obhibhut ovivut
+dekhto dekhoto
+kang
+cheleo seleo
+bholdemorter bholodemorter voldemorter
+pecha
+forser forsher phorser
+dhukao
+bilal
+durger
+spai shpai
+dadabhai dadavai
+churikaghat surikaghat
+rohman rohoman
+kenoi
+chollam chololam
+lejar lezar
+porider
+amerikate
+biddhongsi biddhongshi
+dimer
+ghumabo
+bhoge voge
+pouranik
+dekhacchilo dekhassilo
+dor
+mastarer mashtarer
+bolina
+putuler
+plastik plashtik
+thor
+fes fesh phes
+hasahasi hashahashi
+guyang
+shipe sipe
+chuinggam
+iusuf iushuf iusuph
+duyarfo duyarpho
+dram
+potrikar
+richep
+kannar
+nanu
+idiyot
+mithran
+korbin korobin
+biraj biraz
+rebharend revarend
+trisnarto
+biggapon
+dutor
+atota
+kujon kuzon
+sobdik shobdik sobodik
+keoi
+bhen ven
+iris irish
+ronin
+bubhra bubhora buvra
+soubhaggoboshot shoubhaggoboshot soubhaggobosot souvaggoboshot
+orko
+kortachi kortasi korotachi
+palabar
+oo
+ghapla ghapola
+jampo zampo
+shishura sisura
+jonathon zonathon
+brit
+palabo
+bachbo bachobo
+digonto
+tane
+neloson neloshon
+upadhi
+didi
+iyen
+shoktiman soktiman
+thakche thakse thakoche
+benoji
+medik
+kaure
+shis shish sis
+adh
+awasti awashti
+dayna dayona
+dimentorder dimentoroder
+dimentorra dimentorora
+probol
+porontoi
+ahoh
+onubhutita onuvutita
+purbei
+bhebechen bhebesen vebechen
+obhijat ovijat obhizat
+ekdine ekodine
+koba
+dharmik
+grammo
+toderke toderoke
+akte akote
+jenei zenei
+esi eshi
+bonorokkhok
+koop
+komik
+janacche janasse zanacche
+skotolland shkotolland
+uparjon uparzon
+komitir
+ila
+adure
+longsshankos longsshankosh longssankos
+tisu tishu
+tothakthito tothakothito
+ph
+uthbo uthobo
+hascho hasso hashcho hasocho
+shonabe sonabe
+mape
+bonam
+somoyke shomoyke somoyoke
+chana sana
+mila
+homser homsher homoser
+suter shuter
+seisob sheishob
+goli
+mariyon
+eyarlain eyarolain
+asata ashata
+muhurtei
+dujneroi dujoneroi duzneroi
+agost agosht
+grim
+saikol shaikol
+lajlo lajolo lazlo
+bhodka bhodoka vodka
+gotir
+odbitiyo
+benedikt
+teknik tekonik
+pachti pachoti
+jimir zimir
+mobailer
+choritrer
+jeri zeri
+jokhni jokhoni zokhni
+monobol
+sarjari sharjari sarzari
+bujhis bujhish
+thakai
+bhasao bhashao vasao
+bhobner bhoboner vobner
+kristofar krishtofar krisotofar kristophar
+neksot nekshot
+golok
+inglishe inglise
+bhalbese bhalbeshe valbese
+basketobol bashketobol
+birol
+tissu tisshu
+dinke dinoke
+steshner shteshner stesner steshoner
+kahinir
+jokos jokosh zokos
+tindin tinodin
+nischinte
+lagiyechi lagiyesi
+jaki zaki
+beshe
+sin shin
+obhinetri ovinetri
+prokashito prokasito
+iti
+ekoirokom
+manabe
+chestao
+libarti
+chintai sintai chinotai
+rekording
+prosikiutor proshikiutor
+midiyar
+kajtai kajotai kaztai
+loraku
+somalochna shomalochna somalochona
+okorma
+ekdike ekodike
+spondon shpondon
+katbe katobe
+jhulonto
+septembor sheptembor
+targeter
+data
+dhoron
+rosikta roshikta rosikota
+janteo janoteo zanteo
+telibhishon telibhison telivishon
+chabikathi
+kloj kloz
+sorbossanto shorbosshanto
+bhongi vongi
+koydin koyodin
+pabna pabona
+kei
+morubhumir moruvumir
+uporoi
+bathrumer bathorumer
+khala
+banijjo banizzo
+mohilati
+thaba
+projojjo prozozzo
+vangote
+soda shoda
+porrastro pororastro
+boiche boise
+bohishkar
+dalal
+smritigulo shmritigulo
+mashul masul
+smritite shmritite
+upharer upoharer
+uddhot
+palai
+nibondhon
+jolodossuder jolodosshuder zolodossuder
+dhuko
+neshay nesay
+huyan
+kheyechilo kheyesilo
+kontrole
+srot shrot
+poruk
+gawa
+heyar
+akre akore
+ghoniye
+bhoj voj bhoz
+aday
+sodoy shodoy
+port
+bori
+bishoyok bisoyok
+flawar phlawar
+poray
+takiyo
+gangyer
+deko
+barel
+sheshta sesta sheshota
+entibdi entibodi
+onara
+chinno sinno
+ghumai
+romanchokor
+khujbo khujobo khuzbo
+futo phuto
+mitmat mitomat
+bojh
+nikuchi
+beroo
+pim
+bhejal vejal bhezal
+shikol sikol
+mite
+uthechilo uthesilo
+bhalobastam bhalobashtam bhalobasotam valobastam
+prottaborton
+koratai
+gaid
+bhromne bhromone vromne
+naman
+epartomente
+garlo
+fasir fashir phasir
+bhasiye bhashiye vasiye
+matrikser matriksher
+poshake posake
+jinda zinda
+onubade
+bhashi bhasi vashi
+shorobot sorobot
+bidduter
+gombhir gomvir
+protha
+lefot lephot
+seiram sheiram
+baniyechilo baniyesilo
+unnotir
+okhaner
+kapche kapse kapoche
+ekodhorner ekodhoroner
+saddho shaddho
+jinra jinora zinra
+amgo amogo
+jinisti jinishti jinisoti zinisti
+roshmi rosmi
+palote
+ordho
+salut shalut
+oisshoriya oissoriya
+sheshkritto seskritto sheshokritto
+lion
+toldeshe toldese tolodeshe
+tadashi tadasi
+uthate
+dhila
+amostardam amoshtardam amostarodam
+shikhao sikhao
+hottakander
+kothit
+dhomki dhomoki
+dhoira
+kodor
+sonnasider shonnashider
+jonei zonei
+dhorlam dhorolam
+shurutei surutei
+wang
+hodis hodish
+prochlito procholito
+manushgulo manusgulo manushogulo
+met
+oprahno oporahno
+kahinita
+pakistaner pakishtaner
+bhou vou
+radar
+fular phular
+bhiki viki
+protifolon protipholon
+last lasht
+maratnok
+sorbadhik shorbadhik
+hare
+ekbhabe ekobhabe ekvabe
+ahammok
+bhatikkaner vatikkaner
+borthotar
+bhabis bhabish vabis
+shokriya sokriya shokoriya
+jinispati jinishpati jinisopati zinispati
+lekso leksho
+janii zanii
+sedrik shedrik sedorik
+mokkeler
+sontrasider shontrashider
+pissi
+otao
+skanar shkanar
+soikot shoikot
+armider
+kasino kashino
+plastiker plashtiker
+kocchop kossop
+borosor boroshor
+laiter
+elbhish elbhis elobhish elvish
+golokdhadhay golokodhadhay
+chakar
+thuthu
+shotabdir sotabdir
+breking
+th
+sikarokti shikarokti
+sarbhise sharbhishe sarvise
+abasik abashik
+ghorite
+sayenso shayensho
+ekhanta ekhanota
+protiniyot
+bhaisob bhaishob vaisob
+gotro
+dhus dhush
+dril
+teresa teresha
+porashuna porasuna
+bolenso bolensho
+malekith
+somaje shomaje somaze
+chopar
+jeneo zeneo
+silbhar shilbhar silobhar silvar
+minho minoho
+daren
+shikh sikh
+bichlito bicholito
+narike
+esobkichu esobkisu eshobkichu esobokichu
+lanso lansho
+deikha
+rishi risi
+rajokonnar razokonnar
+upkare upokare
+lokeshon lokeson
+dekhchile dekhsile dekhochile
+hasikhushi hashikhushi hasikhusi
+notuba
+monomugdhokor
+doittora
+khrist khrisht
+onuprobesh onuprobes
+ghorei
+shunanir sunanir
+prottekeroi
+hagu
+fokir phokir
+parbina parobina
+git
+karokri karokori
+nibi
+thamai
+koutuhol
+bru
+dottok
+pathalo
+jenetik zenetik
+dhong
+bhangti vangti
+bhutta vutta
+moddhokar
+madamke madamoke
+ossosti osshoshti
+lokguloke lokoguloke
+jitle jitole zitle
+morge
+dunan
+taitanik
+grihit
+bek
+ibh iv
+kabu
+hoyat
+juddhota zuddhota
+abhas abhash avas
+baparti baparoti
+ghotol
+nobhembor novembor
+parsho
+samogri shamogri
+jiggas jiggash ziggas
+deyna deyona
+bacchati
+bhitamin vitamin
+chipay
+diba
+kando
+hangama
+chokhta chokhota
+nirmom
+obibahito
+dicchina dissina
+dooson dooshon
+jera zera
+protinidhi
+shakha sakha
+bosechilo bosesilo boshechilo
+puroi
+joib zoib
+icchemot issemot
+alofred alophred
+parsonal parshonal
+soptom shoptom
+intelijenso intelijensho intelizenso
+bishoygulo bisoygulo bishoyogulo
+pepare
+durmullo
+sathi shathi
+jahannamer zahannamer
+khunike
+asshas asshash assas
+noukate
+jat zat
+fule phule
+thek
+desk deshk
+khide
+jela zela
+achilo asilo
+rile
+parthoj parthoz
+sompurnorupe shompurnorupe
+gham
+bhitikor vitikor
+chollish chollis
+astana ashtana
+telibhishner telibhisner telibhishoner telivishner
+sodor shodor
+onnota
+komlar komolar
+onumtir onumotir
+poysao poyshao poyosao
+gramos gramosh
+obbhorthona ovvorthona
+hiliyas hiliyash
+janeman zaneman
+bhulgulo bhulogulo vulgulo
+obhijoge ovijoge obhizoge
+katabo
+tula
+koch
+opbitro opobitro
+bloker
+khaichi khaisi
+buletopruf buletopruph
+komay
+dal
+bashi basi
+hasib hashib
+kolmer kolomer
+badho
+binodner binodoner
+jalaton zalaton
+poridhan
+kab
+bujhacchi bujhassi
+rupokthar rupokothar
+bodlanor bodolanor
+jharu
+choray soray
+westarno weshtarno
+khocha
+charchi sarsi charochi
+eliyen
+lojjay lozzay
+shoytanta soytanta shoyotanota
+borlok borolok
+shobdogulo sobdogulo
+royyal
+porben poroben
+taware
+aynar ayonar
+kathamo
+poren
+khawanor
+thiyetare
+proyojner proyojoner proyozner
+chora
+joyan zoyan
+udoy
+porajoy porazoy
+jebhiyar jeviyar zebhiyar
+dayal
+plutoniyam
+wein
+cheyarommaner
+kate
+taratarii
+sobjanta shobjanta sobojanta sobzanta
+ogula
+nachbo nachobo
+charpash charpas charopash
+meksikote mekshikote
+markaj marokaj markaz
+palay
+daroyan
+warldos warldosh
+ponno
+diteo
+kharapoo
+sikso shiksho
+bristite
+suis shuish
+geto
+bu
+nayer
+soljar sholjar solojar solzar
+katao
+sarir sharir
+jarmanra jarmanora zarmanra
+pristho
+protijogitar protizogitar
+janamte janamote zanamte
+suiti shuiti
+ekbarer ekobarer
+sarke sharke saroke
+kadh
+leker
+bhobne bhobone vobne
+sobbhota shobbhota sovvota
+mori
+panpatro panopatro
+blad
+aitem
+sadhubaba shadhubaba
+opriharo oporiharo
+lao
+foler pholer
+ostittoi oshtittoi
+bipodmukto bipodomukto
+hobhart hovart
+pumba pumoba
+koroboi
+noro
+tost tosht
+rukkho
+hamilton
+nilen
+desker deshker
+gom
+kasumi kashumi
+seint sheint
+somokokkho shomokokkho
+koloni
+kup
+debena
+kacha
+rajnitibid rajonitibid raznitibid
+foger phoger
+jajok zazok
+aiche aise
+daktari
+khomtaban khomotaban
+mukhosher mukhoser
+chachake
+gaja gaza
+unara
+bujhay
+lourar
+haway
+somjhota shomjhota somojhota
+ekhne ekhone
+bafalo baphalo
+print
+songider shongider
+bosbo boshbo bosobo
+brije brize
+nanan
+mongeya
+otitke otitoke
+pichle pisle pichole
+mafiyar maphiyar
+ahsan ahshan ahosan
+kaunsiler kaunshiler
+sneho shneho
+hayodrabade
+rastata rashtata
+dristanto
+japane zapane
+botler botoler
+shunchis shunsis shunchish sunchis sunsis shunochis
+penguinder penguinoder
+but
+garlofrender garlophrender
+mileche milese
+bacchaderke bacchaderoke
+shebh sebh shev
+testing teshting
+rajshahi rajsahi rajoshahi razshahi
+kemikkal
+rabar
+labbaik
+simanay shimanay
+golokdhadhar golokodhadhar
+dhorlo dhorolo
+bolio
+motbhed motobhed motved
+aghate
+blast blasht
+mareni
+slidarin shlidarin
+shuntei suntei shunotei
+daba
+thaika
+shuneni suneni
+mammi
+lathir
+felechilen felesilen phelechilen
+eromoddhe
+jah zah
+lebu
+tesla teshla tesola
+mitingye
+jinise jinishe zinise
+garike
+poriskarbhabe poriskarobhabe poriskarvabe
+salim shalim
+koborosthane koboroshthane
+khuleche khulese
+lokra lokora
+prachir
+toyale
+susongbad shushongbad
+khulchi khulsi khulochi
+rupantor
+fand phand
+merechen meresen
+kaler
+doittoder
+jonos jonosh zonos
+bhebechilen bhebesilen vebechilen
+kansarer kansharer
+deker
+leina
+sochib shochib
+rastro
+bapke bapoke
+shilpa silpa
+kubrake kuborake
+khomar
+shekhay sekhay
+gariti
+purbopurush purbopurus
+eksopart ekshopart
+siur shiur
+sosti shoshti
+somorthok shomorthok
+bikel
+watarso watarsho
+jipies jipiesh zipies
+oni
+sobe shobe
+nache
+manubhai manuvai
+prolubdho
+ariyan
+serata sherata
+helos helosh
+mother
+baike
+onontokal
+bhond vond
+dhuro
+borshito borsito
+felbi felobi phelbi
+lota
+motolob
+achomka achomoka
+chardik charodik
+harbe harobe
+daro
+margaret
+binodon
+daktarke daktaroke
+romni romoni
+jebra zebra
+khulben khuloben
+britter
+onusondhane onushondhane
+janemon zanemon
+seribro sheribro
+kadcho kadso kadocho
+porir
+katiyal
+jolodossur jolodosshur zolodossur
+melbin melobin
+baranday
+adom
+kaspiyan kashpiyan
+suta shuta
+estas eshtash
+pakhira
+danton
+deputi
+fereshta feresta fereshota phereshta
+mekoap
+gum
+edwardoser edwardosher edowardoser
+mananosoi mananoshoi
+mao
+chenar
+agate
+ahotder ahotoder
+sid shid
+ashonka asonka
+daybhar dayobhar dayvar
+onumodito
+chembare
+timothi
+fitjerald fitojerald fitzerald phitjerald
+blog
+thala
+bidrohider
+protidbondbita
+kameray
+mantei manotei
+erika
+kalar
+songkkhar shongkkhar
+nambargulo nambarogulo
+damboldorer dambolodorer
+merechilam meresilam
+koushler kousler kousholer
+enjelo enzelo
+osontusto oshontusto
+jegulor zegulor
+dhil
+ship sip
+natker natoker
+tokhonkar tokhonokar
+allar
+tingkar
+ajkabane ajokabane azkabane
+chotbelar sotbelar chotobelar
+ottodhik
+chilena silena
+bodnam bodonam
+ghatti ghatoti
+wacher
+bhegas bhegash vegas
+addhatmik
+sekkhetre shekkhetre
+simay shimay
+haramir
+nichotlay nichotolay
+aschorer
+moth
+eit
+poshon poson
+takale
+cheyecho cheyeso
+bhebona vebona
+malena
+shekhrer sekhrer shekhorer
+songkkhok shongkkhok
+eidai
+lekho
+mukta
+chirdin chirodin
+shalay salay
+moreni
+sontrosto shontroshto
+gojrani gojorani gozrani
+peshab pesab
+jonaba zonaba
+eksopeliarmos ekshopeliarmosh
+dhukechi dhukesi
+liliyana
+hangor
+akarer
+kostelo koshtelo
+grid
+batommanke batommanoke
+ghur
+jokarke jokaroke zokarke
+likhun
+montrir
+songkkhata shongkkhata
+nobha nova
+namche namse namoche
+bihin
+kormokortader
+jothasaddho jothashaddho zothasaddho
+chirjibon chirojibon chirzibon
+dipartomenter
+nina
+konfarmod konofarmod konpharmod
+fayda fayoda phayda
+jarmander jarmanoder zarmander
+sindiket shindiket
+rik
+mem
+agneyastro agneyashtro
+girgiti girogiti
+duijonke duijonoke duizonke
+hoyechilen hoyesilen
+glaser glasher
+ekar
+jibonoi zibonoi
+boraddo
+obaddho
+bikreta
+shuke suke
+bluprint
+rikardo
+deth
+chubena subena
+topossi toposshi
+bharte bharote varte
+khattaber
+dustami
+baka
+roktakto
+sonata shonata
+bojropat bozropat
+huil
+karina
+lekchar lekochar
+duitai
+patha
+chapiye
+dremman
+waste washte
+kargo
+khatiye
+injiniyaring inziniyaring
+shorojontrer sorojontrer shorozontrer
+golabarud
+bharjiniya varjiniya bharziniya
+nara
+halay
+ayat
+khudhay
+koriya
+bobsayider bobshayider bobosayider
+khawano
+iuniyon
+selki shelki seloki
+beimani
+rij riz
+kiron
+bajai bazai
+dhanda
+thanday
+tobei
+harte harote
+kormer
+ritiniti
+sensor shenshor
+birodhita
+ajib azib
+elan
+meramter meramoter
+nischinto
+bodlano bodolano
+firle firole phirle
+jinisopotrer jinishopotrer zinisopotrer
+labhojonok lavojonok labhozonok
+hajarer hazarer
+mohasagor mohashagor
+dhanday
+chayay sayay
+morle morole
+manno
+sahse shahshe sahose
+ektake ekotake
+tekka
+biporosto biporoshto
+shader
+jadumontro zadumontro
+nicchis nissis nicchish
+ghota
+jaggu zaggu
+iji izi
+chiting
+marlo marolo
+jaibo zaibo
+armite
+nagaler
+stein shtein
+gotbar gotobar
+chaiya
+restorar reshtorar
+borabrer boraborer
+dhula
+garitake
+dhokabaji dhokabazi
+dipojit dipozit
+premikake
+chatroder satroder
+lorder
+dekheo
+petronam
+likhbo likhobo
+nirapottay
+jot zot
+kuidich
+babsar babshar babosar
+onlain onolain
+toka
+haf haph
+postar poshtar
+glenobruk
+walar
+ghotghot ghotoghot
+songskar shongshkar
+shotruke sotruke
+dristir
+obdan obodan
+nastar nashtar
+uki
+husein hushein
+denij deniz
+otato
+len
+obhabei ovabei
+mokaddar
+pitja pitza
+frijer frizer phrijer
+thekche thekse thekoche
+roksen rokshen
+komodor
+denohham
+jinistai jinishtai jinisotai zinistai
+julai zulai
+jimike zimike
+mohaprachirer
+aslen ashlen asolen
+bomar
+dadir
+jinisoo jinishoo zinisoo
+sarthe sharthe
+ais aish
+iuniter
+sobkhanei shobkhanei sobokhanei
+kh
+icchakritbhabe issakritbhabe icchakritobhabe icchakritvabe
+chinina
+podok
+charle sarle charole
+potanor
+heiya
+bujte bujote buzte
+adesher adeser
+egulote
+katay
+chu
+soiche soise shoiche
+bist bisht
+helikoptare
+shikhiyechen shikhiyesen sikhiyechen sikhiyesen
+sa sha
+dicchena dissena
+momom
+hamond
+sajate shajate sazate
+malayali
+resing reshing
+saddher shaddher
+bujhechilam bujhesilam
+nori
+lagi
+ranar
+poritran
+tenisi tenishi
+asne ashne asone
+thard
+hibru
+prostabta proshtabta prostabota
+goya
+boite
+deniyelos deniyelosh
+tamija tamiza
+ekkhan ekokhan
+bhidiota vidiota
+kothamot
+bisher biser
+anna
+aynay ayonay
+bhumikomper vumikomper
+bistrit bishtrit
+obosre oboshre obosore
+rokkhakari
+hurre hurore
+kaufod kauphod
+pinta pinota
+goragri goragori
+paba
+pouchano pousano
+biri
+khanto
+beshirbhagoi besirbhagoi beshirobhagoi beshirvagoi
+dadimar
+janalay zanalay
+beshikichu beshikisu besikichu besikisu
+miujiyame miuziyame
+bhritto vritto
+bochreo bosreo bochoreo
+agomner agomoner
+chithigulo
+onu
+goriye
+sugondhi shugondhi
+chumuk
+dorjagulo dorojagulo dorzagulo
+paltao
+poriskarer
+uha
+konorso konorsho
+engel
+ekkhetre
+bosei boshei
+tikkhno
+goutom
+dhatob
+okeo
+boktike
+gohbor
+tabij tabiz
+anlam anolam
+porikolponata
+porisheshe porisese
+mekhe
+modiul
+nritto
+nangta
+rajdhanite rajodhanite razdhanite
+grifindorer griphindorer
+takalam
+jantrik zantrik
+rillakso rillaksho
+sombol shombol
+koler
+chitke sitke chitoke
+temontai temonotai
+gregri gregori
+sliping shliping
+mrittui
+akano
+jaygatay jayogatay zaygatay
+jhakkas jhakkash
+linda
+kompon
+suyen shuyen
+moddhorate
+chokleter chokoleter
+bled
+ossostikor osshoshtikor
+manhaton manohaton
+khaite
+rutin
+sthanantorito shthanantorito
+foysala foyshala foyosala phoysala
+kontrakt
+porerta porerota
+nistar nishtar
+kudret kudoret
+gotipoth
+lapotop
+rupi
+jang zang
+intaronnashnal intaronnasnal intaronnashonal
+bibortoner
+mesejta meshejta mesejota mesezta
+korporal koroporal
+jouktik zouktik
+ghotnasthol ghotnashthol ghotonasthol
+doshok dosok
+korporeshner korporesner korporeshoner
+nijeroo nizeroo
+kineche kinese
+namgulo namogulo
+nirostro niroshtro
+agle agole
+koling
+gayetri
+marlam marolam
+choyojon soyojon choyozon
+nothi
+lipto
+chinbe chinobe
+hoibe
+guliborshon guliborson
+morchi morsi morochi
+imeil
+shekhabe sekhabe
+medhar
+shekh sekh
+porihito
+geshe
+peint
+odhikarer
+tul
+protisthito
+jarbhis jarbhish jarvis zarbhis
+bhabto bhaboto vabto
+jonomer
+fresh fres phresh
+komander
+bobosthar boboshthar
+dhalu
+ojoyke ojoyoke ozoyke
+kundolibishisto kundolibisisto
+uthi
+sentare shentare
+tarminal
+douranor
+haracchi harassi
+dourabe
+debhidke debhidoke devidke
+alokito
+tes tesh
+asonno ashonno
+beki
+mokkhom
+gajor gazor
+bhalobas bhalobash valobas
+ektukhani ekotukhani
+brihot
+khawao
+ontim
+banar
+smritishokti shmritishokti smritisokti
+saddhomot shaddhomot
+hubhu hubohu
+churmar churomar
+alekjandar alekojandar alekzandar
+ayesh ayes
+kichuto kisuto
+gobhirta gobhirota govirta
+kichuke kisuke
+tale
+seda sheda
+merit
+pakiye
+jalate zalate
+mejhe
+kameron
+tikto
+peshay pesay
+kheyechen kheyesen
+koyedi
+blakbiyard blakobiyard
+afrikay aphrikay
+peyeo
+kinaray
+hogwartoser hogwartosher hogowartoser
+sobhay shobhay sovay
+montronaloyer
+prayoschitto
+pleyar
+miliyner miliyoner
+khorgosher khorgoser khorogosher
+wach
+ghoritar
+jhore
+thiyetarer
+bhera vera
+beyadbi beyadobi
+ostreliya oshtreliya
+smorniyo shmorniyo smoroniyo
+urao
+osthayi oshthayi
+hamlay hamolay
+we
+hoyrani hoyorani
+bobsayik bobshayik bobosayik
+rost rosht
+niramoy
+niyontrito
+hogwartos hogwartosh hogowartos
+bismoyer bishmoyer
+paykhana payokhana
+troy
+kaliforniya kaliphorniya
+gardoder
+gobeshok gobesok
+bhabchile bhabsile bhabochile vabchile
+thoter
+obsan obshan obosan
+aillande
+obhibadon ovibadon
+biplober
+shalare salare
+chandolar
+malta malota
+tohbil tohobil
+rajokonnake razokonnake
+monojogi monozogi
+blakbeyard blakobeyard
+harford haroford harphord
+kheyei
+hayodra
+jannate zannate
+skutar shkutar
+gred
+dhukiyeche dhukiyese
+pijja pizza
+golokdhadha golokodhadha
+garlos garlosh
+sotorkotar shotorkotar
+badike
+ist isht
+behala
+parsiyan parshiyan
+marun
+otiprakrit
+bajanor bazanor
+nobir
+samrajjo shamrajjo samrazzo
+shombhu sombhu shomvu
+anche anse anoche
+hitlar hitolar
+bondor
+agekar
+bosechilam bosesilam boshechilam
+hakuna
+dekhaben
+ekante
+bhalentain valentain
+lothar
+dristibhongi dristivongi
+rakun
+lajuk lazuk
+gotkaler gotokaler
+gorote
+ejenor ezenor
+narikel
+baktider
+talgol talogol
+koshe kose
+prokolpo
+fili phili
+bedna bedona
+dibos dibosh
+komate
+rokomoi
+urate
+sarkit sharkit
+piknik pikonik
+kolinso kolinsho
+tulechilo tulesilo
+jhukipurno
+kasinote kashinote
+iurope
+jonogonke jonogonoke zonogonke
+purohito
+jeid zeid
+didra didora
+sohochor shohochor
+chuktite
+choriyeche soriyese
+maikrofon maikrophon
+chereche serese
+remas remash
+khunta khunota
+bikkhipto
+sombhabnar shombhabnar sombhabonar somvabnar
+sobhaber shobhaber sovaber
+hob
+khristan
+grontho
+gollum
+jiggasabader jiggashabader ziggasabader
+banaiche banaise
+drinko
+prodesh prodes
+opareshne oparesne opareshone
+intarpol intaropol
+arthik
+durniti
+koyla koyola
+bofur bophur
+bhiyetnamer bhiyetonamer viyetnamer
+kastomarder kashtomarder kastomaroder
+bra
+isidoro ishidoro
+bodmasher bodmaser bodomasher
+janben janoben zanben
+failta failota phailta
+slidariner shlidariner
+mosha mosa
+nogri nogori
+gest gesht
+doking
+moncher
+sondhane shondhane
+majhari
+bibhrom bivrom
+ghaser ghasher
+sobbhotar shobbhotar sovvotar
+nito
+komishon komison
+komanor
+dayitter
+nomro
+sobkichutei sobkisutei shobkichutei sobokichutei
+pathu
+seting sheting
+khujun khuzun
+protihot
+bhatija vatija bhatiza
+bhage vage
+maper
+ekses ekshesh
+prottekbar prottekobar
+sobta shobta sobota
+zabona
+protibaroi
+bege
+pouchabe pousabe
+saddam shaddam
+waleser walesher
+guhar
+artho
+igor
+jajabor zazabor
+hedmastar hedmashtar hedomastar
+chudte chudote
+pulishder pulisder pulishoder
+musolman musholman musoloman
+orjoner orzoner
+uings uingsh
+oguli
+dutabas dutabash
+ojnur ojonur oznur
+rao
+suithart shuithart suitohart
+jerujalem zeruzalem
+sinduker shinduker
+mukuter
+shikhar sikhar
+khabare
+thomposon thomposhon
+skotollander shkotollander
+saito shaito
+sindiketer shindiketer
+shuruta suruta
+potarke potaroke
+gherao
+dhormoguru
+bhengeche bhengese vengeche
+mohasagre mohashagre mohasagore
+haralam
+sohokormider shohokormider
+juddha zuddha
+opradhmulok oporadhomulok
+notjanu notojanu notzanu
+bhebechis bhebesis bhebechish vebechis
+andarograund
+mude
+bishramer bisramer
+hocchis hossis hocchish
+nokkhotrer
+shorirta sorirta shorirota
+libhing living
+somahito shomahito
+upkari upokari
+jonmechi jonmesi zonmechi
+bich
+mairi
+pig
+apnaroi aponaroi
+rakhcho rakhso rakhocho
+failer phailer
+robi
+sondhi shondhi
+uintarfele uintarofele uintarphele
+jayon zayon
+poche
+soyar shoyar
+lokal
+nirnoy
+bren
+jarmanite zarmanite
+ekhantay ekhanotay
+bolai
+odi
+mistik mishtik
+chakkhush chakkhus
+dhukate
+dainir
+bhane vane
+buddhimottar
+nachanachi
+prosab proshab
+kapoten
+shampein sampein
+borjo borzo
+marchison marchishon marochison
+kuttatake
+gon
+oikkoboddho
+botolta botolota
+kholamela
+kuner
+shunen sunen
+amler amoler
+onutap
+belikof belikoph
+nojordarir nojorodarir nozordarir
+entri
+mising mishing
+brifkes brifkesh brifokes briphkes
+anusthanikbhabe anusthanikobhabe anusthanikvabe
+bhabnar bhabonar vabnar
+ghorta ghorota
+kokkhopthe kokkhopothe
+luthar
+skoch shkoch
+doli
+jiniske jinishke jinisoke ziniske
+eijonnoi eizonnoi
+morji morzi
+madurai
+karfiu karofiu karphiu
+kutti
+erai
+ohoh
+sottar shottar sototar
+onusthito
+kornar
+likh
+bala
+skru shkru
+duta
+mamar
+puchke puchoke
+bondhutter
+asli ashli asoli
+manushgulor manusgulor manushogulor
+okajer okazer
+hagrider
+onektai onekotai
+iwa
+makgonagol makogonagol
+kariyarer
+imran imoran
+ghumonto
+bhiktorer viktorer
+golaper
+ukilke ukiloke
+kruddho
+smritii shmritii
+bolata
+tulechi tulesi
+putrer
+uiloson uiloshon
+warden
+suiming shuiming
+milche milse miloche
+porikolpito
+namoi
+garigulo
+gane
+pistoler pishtoler
+bhugche bhugse bhugoche vugche
+traking
+dhorshoner dhorsoner
+fi phi
+pakrao pakorao
+oyyar
+milarer
+hach
+bostur boshtur
+obosthata oboshthata
+abbur
+sitbelt shitbelt sitobelt
+bondore
+bakko
+gosler goshler gosoler
+lig
+sistemta shishtemta sistemota
+dilit
+hais haish
+tikiter
+dolil
+upolokkhe
+monorom
+likhchi likhsi likhochi
+mailer
+barline
+santona shantona
+ski shki
+ghuraghuri
+hato
+mohilatike
+bachi
+jibonoo zibonoo
+ihudira
+somanbhabe shomanbhabe somanobhabe somanvabe
+proticchobi protissobi
+emne emone
+flaiter phlaiter
+marsedij marshedij marsediz
+holer
+lebel
+felechis felesis felechish phelechis
+bastobik bashtobik
+fis fish phis
+siddho shiddho
+sabjekt shabjekt sabojekt sabzekt
+paros parosh
+tatagliya
+sisitibhi shishitibhi sisitivi
+machli masli macholi
+otopor
+mormo
+bhalkiri valkiri
+eksoperiment ekshoperiment
+pati
+doinik
+janur zanur
+stej shtej stez
+shushe suse
+fusa fusha phusa
+dhuklo dhukolo
+baikta baikota
+epos eposh
+britener
+sahsikta shahshikta sahosikota
+targete
+subas shubash
+chakurir
+janoyarer zanoyarer
+theika
+shrinkhola srinkhola
+mufasa mufasha muphasa
+koter
+thangk
+chatri satri
+shasker shashker sasker shasoker
+mrittuta
+sobgulor shobgulor sobogulor
+riki
+prodhaner
+sandobhal shandobhal sandoval
+rilij riliz
+prokoushli prokousli prokousholi
+apne apone
+amrato amorato
+sandobhalke shandobhalke sandobhaloke sandovalke
+tek
+megamaind
+probaho
+makorsar makorshar makorosar
+ucchotay
+buira
+chitiye sitiye
+baniyechilam baniyesilam
+protijogitay protizogitay
+ghotnagulo ghotonagulo
+boyed
+biriyani
+jhapiye
+iyakub
+doyay
+jhuri
+ayu
+gay
+fayaring phayaring
+sombhabnamoy shombhabnamoy sombhabonamoy somvabnamoy
+websait webshait webosait
+welos welosh
+jonmay zonmay
+abhawar abohawar
+ojouktik ozouktik
+ari
+tarahura
+peyechilen peyesilen
+somonnoy shomonnoy
+rashiyanra rasiyanra rashiyanora
+kroy
+nekrer nekorer
+hasibujjaman hashibujjaman hasibuzzaman
+sosej shoshej sosez
+intarneter intaroneter
+sinemay shinemay
+dewata
+metate
+bapartay baparotay
+enechilo enesilo
+ekpashe ekpase ekopashe
+suchok shuchok
+dukhi
+sooda shooda
+krismase krishmashe krisomase
+hatahati
+bhaj vaj bhaz
+fingaroprint phingaroprint
+arkaibh arkaiv
+nobi
+mordu morodu
+potate
+ankeler
+mole
+protokol
+uthan
+sajanor shajanor sazanor
+nachi
+haram
+prais praish
+brukos brukosh
+komche komoche
+kahil
+bhasman bhashman bhasoman vasman
+sebar shebar
+marfi marofi marphi
+biping
+trakta trakota
+sangbadikder shangbadikder sangbadikoder
+nirbhejal nirvejal nirbhezal
+godfadar godofadar godphadar
+dintar dinotar
+ullanda
+bomata
+krishi krisi
+primiyar
+probad
+ping
+khalader
+osombhobke oshombhobke osombhoboke osomvobke
+pathalen
+mojud mozud
+mago
+likhi
+beni
+neo
+shik sik
+bhiti viti
+jalano zalano
+muller
+bhablo bhabolo vablo
+jaitachi jaitasi zaitachi
+porwa porowa
+prosnogulo
+juktorastre zuktorastre
+rosalo roshalo
+falon phalon
+hektor
+badi
+seguloke sheguloke
+sentinel shentinel
+chamray chamoray
+loro
+osber oshber osober
+ministar minishtar
+porishromer porisromer
+protibhasomponno protibhashomponno protivasomponno
+miyar
+motku motoku
+monusshosristo monusshoshristo monussosristo
+sud shud
+gal
+songoghtito shongoghtito songoghotito
+soddo shoddo
+puru
+bujhanor
+nijerta nijerota nizerta
+konthossor konthosshor
+ch
+pichnei pisnei pichonei
+greil
+jimmider zimmider
+tarminetor
+apekkhikta apekkhikota
+shifot sifot shiphot
+bodli bodoli
+jouth zouth
+onischito
+babba
+utgulo utogulo
+biyeo
+kingsomman kingshomman
+jamine zamine
+obhito obohito
+mishti
+gachpala gaspala gachopala
+besshar bessar
+parchena parsena parochena
+takiona
+lalon
+robarter
+dedoshot dedosot
+lukis lukish
+dondbo
+jhapsa jhapsha jhaposa
+jekeu zekeu
+lingk
+chillachilli
+shekhanor sekhanor
+eksopres ekshopresh
+fikso fiksho phikso
+saiborgo shaiborgo
+kuyet
+slaid shlaid
+dhokol
+moneo
+atmobisshasi atmobisshashi atmobissasi
+odbhud odvud
+eihane
+podchihno podochihno
+brita
+dhute
+sedike shedike
+shitkal sitkal shitokal
+jacchilen jassilen zacchilen
+modi
+tufan tuphan
+bapargulo baparogulo
+nischup
+blakmeil blakomeil
+hridospondon hridoshpondon
+gonotontro
+khure
+norte norote
+dorshokra dorsokra dorshokora
+atha
+paltabe
+takacche takasse
+tinio
+faj faz phaj
+hel
+shikhle sikhle shikhole
+buking
+khatate
+bhaskoro bhashkoro vaskoro
+ebaroi
+lukono
+niratner niratoner
+plant
+harbo
+balika
+korum
+ghurghur ghuroghur
+onath
+joddhara zoddhara
+aschis assis ashchish asochis
+nur
+sabaho shabaho
+ancholik
+salehin shalehin
+momke momoke
+kornare
+moydane moyodane
+dakun
+bakser baksher
+bestoni
+durdosha durdosa
+baiker
+diini
+poper
+aiemoef aiemoeph
+senabahinite shenabahinite
+kotto
+ontohin
+charen saren
+baibele
+bedford bedoford bedphord
+tomir
+pakhider
+heida
+lokir
+ghilu
+shruti sruti
+hanodrikso hanodriksho
+suijarollande shuijarollande suizarollande
+iur
+poricchonno porissonno
+kathir
+songlap shonglap
+nimontron
+bhebei vebei
+maramarir
+paiper
+thalabason thalabashon
+fisharer fisarer phisharer
+manobtar manobotar
+senso shensho
+batikrom
+klinar
+ut
+shoktite soktite
+protisthane
+jeida zeida
+korboi
+kumari
+birtir birotir
+tochonoch tosonos
+songkkhagulo shongkkhagulo
+sorbopri shorbopri sorbopori
+pakso paksho
+bajabe bazabe
+siddhantota shiddhantota
+waibi
+luka
+sujogoi shujogoi suzogoi
+abbajan abbazan
+ganoo
+plag
+lagan
+snan shnan
+najaf nazaf najaph
+konostebol konoshtebol
+hogwartose hogwartoshe hogowartose
+bolate
+kameramman
+orthei
+ulo
+stroberi shtroberi
+tarnarer
+shochin sochin
+nokher
+shaolin saolin
+protidiner
+kauntar
+thutu
+rudi
+bard
+mosshiur mossiur
+cholbo cholobo
+soru shoru
+okei
+dina
+rogider
+abdi abodi
+balenso balensho
+bhombol vombol
+obosthatei oboshthatei
+biro
+jerujaleme zeruzaleme
+chiriyakhanar
+bodhi
+katiyeche katiyese
+jontronadayok zontronadayok
+golpogulo
+songskoron shongshkoron
+hang
+sebheras shebherash severas
+bhalentainer valentainer
+borno
+harmion haromion
+ononno
+eksoo ekshoo
+eropreo eroporeo
+raf raph
+bandej bandez
+hitlarer hitolarer
+dudiner
+oshesh oses
+manushti manusti manushoti
+hasita hashita
+komiti
+ekhonto ekhonoto
+dakto dakoto
+gulite
+alkhalla alokhalla
+feyja feyoja feyza pheyja
+manlam manolam
+bajte bajote bazte
+jone zone
+matrikse matrikshe
+chapun
+teri
+apnarta aponarota
+themo
+bollena bololena
+zotota
+foinnir phoinnir
+mosla moshla mosola
+leti
+chiolke chioloke
+spelmen shpelmen
+kunju kunoju kunzu
+charbena sarbena charobena
+thakatai
+ispater ishpater
+bhista bhishta vista
+jhajhra jhajhora
+pordar
+japani zapani
+loura
+odhikangshoi odhikangsoi
+shorte sorte
+saheba shaheba
+bolba boloba
+fokas fokash phokas
+dekhli dekholi
+biborton
+bakituku
+jatike zatike
+aijka aijoka aizka
+rotno
+janbena janobena zanbena
+prokarer
+manobjatike manobojatike manobzatike
+shikkharthi sikkharthi
+dintike dinotike
+helo
+radhte radhote
+glabhos glabhosh glavos
+bodhir
+finle finole phinle
+aborjonar aborzonar
+shoishob soisob
+dairektor
+hoito
+anumanik
+kichuroi kisuroi
+shoishber soisber shoishober
+chorke choroke
+nemeche nemese
+oktobor
+iyakaja iyakaza
+walet
+jibontai jibonotai zibontai
+nachche nachse nachoche
+nirbhorjoggo nirbhorojoggo nirvorjoggo nirbhorzoggo
+like
+obrodh oborodh
+panga
+radagast radagasht
+golaguli
+katacche katasse
+kala
+baktigotbhabe baktigotobhabe baktigotvabe
+parlomman
+bordar
+rumei
+bajarer bazarer
+oloson oloshon
+mukkhomontri
+dibbi
+unni
+chirkaler chirokaler
+parsel parshel
+chomokoprod
+parkoke
+chondo sondo
+chaynar chayonar
+daining
+sahser shahsher sahoser
+khuki
+igler igoler
+onekkichu onekkisu onekokichu
+miki
+taime
+nigrora
+medisin medishin
+rajkumarke rajokumaroke razkumarke
+obhijatri ovijatri obhizatri
+pitarsen pitarshen pitarosen
+dristikon
+chipos chiposh
+durotte
+khas khash
+putulta putulota
+koushle kousle koushole
+puran
+sipahi shipahi
+agamikaler
+waren
+tirer
+obogga
+bacho
+armosbi armoshbi armosobi
+tok
+bahana
+chaiten
+samantha shamantha
+sahajjokari shahajjokari sahazzokari
+saund shaund
+frije frize phrije
+kella
+bujhbena bujhobena
+matata
+jarga jaroga zarga
+obhineta ovineta
+kid
+bogi
+bujhchis bujhsis bujhchish bujhochis
+pasar
+stasi shtashi
+khelam
+nicchilam nissilam
+sikiuritir shikiuritir
+bhodroloker vodroloker
+iyondu
+bhuli vuli
+sidhanto shidhanto
+monik
+hop
+bhorer vorer
+finikso finiksho phinikso
+pishe
+jeti zeti
+bin
+toreto
+komandarer
+geit
+rogike
+niona
+sikretos shikretosh
+iuyan
+durog
+pathiyechile pathiyesile
+charate sarate
+februyari phebruyari
+harer
+berai
+shekor sekor
+niyomgulo niyomogulo
+porechile poresile
+kapre kapore
+goyendagiri
+dhukbo dhukobo
+boysei boyshei boyosei
+kholos kholosh
+katlo katolo
+matray
+arop
+manniya manoniya
+iyong
+achor
+shoytanke soytanke shoyotanoke
+naribhuri narivuri
+langra
+shiray siray
+hamaguri
+nepoliyon
+choyal
+pathiyechilen pathiyesilen
+kuyasha kuyasa
+wal
+hawai
+soyongkriybhabe shoyongkriybhabe soyongkriyobhabe soyongkriyvabe
+proshongosniyo proshongoshniyo prosongosniyo proshongosoniyo
+gopniytar goponiyotar
+prokriyay
+aya
+jaliyati zaliyati
+epoyentoment
+ghuman
+janenoi zanenoi
+manushoo manusoo
+prane
+tailarer
+bibop
+bhandi vandi
+jaway zaway
+jaju zazu
+khet
+handoshek handosek
+bordashot bordasot borodashot
+hatur
+apod
+nirdeshabli nirdesabli nirdeshaboli
+dragan
+bhalobasis bhalobashish valobasis
+uporwalar uporowalar
+gondogol
+shunechile shunesile sunechile sunesile
+ayotte
+gotibidhi
+khojokhobor khozokhobor
+sidni shidni sidoni
+lingo
+sristo shristo
+mombati momobati
+jibanu zibanu
+iunibharsiti iunibharshiti iunivarsiti
+slo shlo
+kapurusher kapuruser
+uind
+rode
+golate
+uttejok uttezok
+oprotiroddho
+projekoshon projekoson prozekoshon
+tomer
+ka
+charlir
+mumbaiyer
+rakhchilam rakhsilam rakhochilam
+paltay
+chondro
+mongoler
+soborokom shoborokom
+rannar
+obosshombhabi obossombhabi obosshomvabi
+tipe
+songsar shongshar
+bokser boksher
+surir
+chudi
+pistok
+dhurto
+tullo
+agamite
+mohimannito
+storer shtorer
+hakar
+shikkhar sikkhar
+kolija koliza
+subidhajonok shubidhajonok subidhazonok
+laitoiyar
+bloke
+bojhacchi bojhassi
+dominent
+sompottir shompottir
+pik
+porospor poroshpor
+snatok shnatok
+abraham
+siram shiram
+probritti
+panio
+unio
+namle namole
+iyonodu
+taiming
+jose joshe zose
+jegeche jegese zegeche
+mohakashe mohakase
+bujhiyechi bujhiyesi
+dharnar dharonar
+pankek panokek
+bostone boshtone
+solojo sholojo solozo
+bander
+korpo
+singhasner shinghashner singhasoner
+bondobosto bondoboshto
+shobde sobde
+shikkhika sikkhika
+rekso reksho
+chirjibner chirojiboner chirzibner
+lekhen
+kridi
+kalbapuri kalobapuri
+mik
+sui shui
+simahin shimahin
+aboron
+shali sali
+marli maroli
+bicharopti bicharopoti
+duyek
+janiyechi janiyesi zaniyechi
+daha
+polapaner
+failgulo failogulo phailgulo
+orthonoitik
+titsi titshi
+biya
+olabhsen olabhshen olabhosen olavsen
+khetreo
+lathita
+nibhiye niviye
+sabhabikbhabei shabhabikbhabei sabhabikobhabei savabikvabei
+ef eph
+bhilener vilener
+sikriti shikriti
+golpoti
+toy
+ratarati
+mormahot
+kubladar kuboladar
+jhukir
+kheltam khelotam
+rosik roshik
+edikei
+dhormoguruder
+jagrot zagrot
+gulio
+buddhimti buddhimoti
+songgothner shonggothner songgothoner
+ebare
+udghaton udoghaton
+barbosa barbosha barobosa
+bildingye
+kebh kev
+kolponay
+bangladesher bangladeser
+namokoron
+shefer sefer shepher
+jatrider zatrider
+apner aponer
+maddhom
+atongk
+ebhardin ebharodin evardin
+dainosrer dainoshrer dainosorer
+kona
+hasun hashun
+rijarbho rijarvo rizarbho
+dokkhiner
+cheker
+entena
+protirodher
+barnso barnsho
+kotkhani kotokhani
+chikitsok chikitshok
+prottokkhodorshi prottokkhodorsi
+eitukui
+kheyale
+sondeher shondeher
+protibeshider protibesider
+shonai sonai
+dardon
+orgol
+dushomonder dusomonder dushomonoder
+bedrumer bedorumer
+bamdike bamodike
+pailter pailoter
+bohner bohoner
+beiman
+jek zek
+upjatider upojatider upzatider
+aidiyar
+banrer banorer
+monoi
+ghotate
+rogta rogota
+manushtike manustike manushotike
+golite
+oyes oyesh
+houn
+issu isshu
+haris harish
+gamora
+dhorbi dhorobi
+kottatil
+turnament
+tablet tabolet
+katchi katsi katochi
+tulchi tulsi tulochi
+dhukchi dhuksi dhukochi
+gu
+eragorno
+torbarir torobarir
+morteo moroteo
+iyap
+kep
+bisheshot bisesot
+dekhatei
+dhok
+chestar
+sojjito shojjito sozzito
+dheuyer
+sarjarir sharjarir sarzarir
+roch
+doshke doske doshoke
+raidar
+baghat
+boktiti
+parleo paroleo
+botsor botshor
+oyolof oyoloph
+monitor
+dutoke
+jeimi zeimi
+posto
+taitaniker
+probeshodbar probesodbar
+kre
+utla utola
+irhan irohan
+janale zanale
+toroo
+guriye
+omatikaya
+bhupatito vupatito
+konodinoi
+talikar
+ghumoo
+jafran jaforan zafran japhran
+renjo renzo
+ithar
+kachakachii kasakasii
+tarikher
+hoyechis hoyesis hoyechish
+orjito orzito
+skaineter shkaineter
+eriya
+kamra kamora
+protisthapon protishthapon
+palalo
+mukhoshta mukhosta mukhoshota
+boksar bokshar
+ach
+targeriyan tarogeriyan
+pocchondo possondo
+jolti joloti zolti
+familir phamilir
+dragonke dragonoke
+dabhid david
+brohmando
+pregonnant
+dhorbena dhorobena
+bolbona
+pitamho pitamoho
+tuito
+osmapto oshmapto osomapto
+oksoford okshoford oksophord
+oprasongik oprashongik
+osman oshman osoman
+hauten
+bharjin varjin bharzin
+bholter volter
+forchuna forochuna phorchuna
+obosrer oboshrer obosorer
+sarkase sharkashe
+erest eresht
+porihas porihash
+lili
+bothar
+gotkaloi gotokaloi
+chirte sirte chirote
+kobhennant kovennant
+foromman phoromman
+namti namoti
+ramana
+bartabahok
+bakbik bakobik
+chart
+atmorokkha
+eriker
+lotas lotash
+gura
+ibne ibone
+roktokkhoron
+sunirdisto shunirdisto
+wanda
+ulongo
+arbhing arobhing arving
+bijneser bijnesher bijoneser bizneser
+simarekha shimarekha
+bhidiote vidiote
+bujheche bujhese
+shikheche shikhese sikheche sikhese
+guta
+lorar
+meshinder mesinder meshinoder
+imej imez
+choshe chose
+shekho sekho
+bordare
+shobdoti sobdoti
+thike
+diyechili diyesili
+cholachol
+banarji banarzi
+guyen
+pushpo puspo
+nastik nashtik
+ticharer
+konfarmo konofarmo konpharmo
+takaben
+sthananko shthananko
+nirlojjo nirlozzo
+barshik barsik
+sroter shroter
+babsay babshay babosay
+pule
+prodhanomontrir
+tateo
+tahsan tahshan tahosan
+dusahsi dushahshi dusahosi
+rager
+debhis debhish devis
+hafej hafez haphej
+nogonno
+sajao shajao sazao
+pothoi
+chemil
+songogthito shongogthito songogothito
+chokochke chokochoke
+prohrider prohorider
+harai
+nabikder nabikoder
+atnosomorpon atnoshomorpon
+kholen
+gordoner
+sobtai shobtai sobotai
+firti firoti phirti
+nrishongs nrishongsh nrisongs
+buddhu
+mardhor marodhor
+kostodayok
+faitar phaitar
+keniya
+ple
+tajomaru tazomaru
+del
+kolakuli
+pawarful pawaroful pawarphul
+bhenas bhenash venas
+sartho shartho
+obhaga ovaga
+paiche paise
+penoshon penoson
+bogart
+metromman
+spikar shpikar
+samnasamni shamnashamni samonasamoni
+folit pholit
+sindarela shindarela
+sobosomoyei shoboshomoyei
+ghotnati ghotonati
+kharapoi
+kontar konotar
+osomoye oshomoye
+morog
+moskote moshkote
+khutinati
+drisshot drissot
+shohrei sohrei shohorei
+bakpik bakopik
+danga
+buyenso buyensho
+igol
+grifindor griphindor
+juktijukto zuktizukto
+etto
+kondinoo konodinoo
+panike
+mashrum masrum mashorum
+atkeche atkese atokeche
+kobitar
+sutropat shutropat
+punoprocholon
+bobosthapna boboshthapna bobosthapona
+robibarer
+priston prishton
+fulgulo fulogulo phulgulo
+durghotnasthole durghotnashthole durghotonasthole
+chila
+dadake
+morganake moroganake
+tuii
+koiche koise
+bhengechi bhengesi vengechi
+bataske batashke batasoke
+kostelor koshtelor
+hotashar hotasar
+lisa lisha
+huisel huishel
+mritra mritora
+iwar
+sabaner shabaner
+kochi
+porasto porashto
+janni janoni zanni
+amaderta amaderota
+sombhashon shombhashon sombhason somvashon
+tirondaj tirondaz
+bhodrobhabe vodrovabe
+hante hanote
+boktider
+gharer
+nojordarite nojorodarite nozordarite
+hoiteche hoitese
+mahir
+koyaloski koyaloshki
+komao
+chokhke chokhoke
+afrikan aphrikan
+frajiyar fraziyar phrajiyar
+bhugorbhostho bhugorbhoshtho vugorvostho
+super shuper
+korchota korsota korochota
+lakri lakori
+bisshojuddho bissojuddho bisshozuddho
+arjent arzent
+borfe borofe borphe
+nirapdei nirapodei
+soubhaggoban shoubhaggoban souvaggoban
+fostar foshtar phostar
+boyan
+mudra
+drakso draksho
+ordhekta ordhekota
+ojoyer ozoyer
+makunga
+prasader prashader
+mitate
+bha va
+jil zil
+porcho porso porocho
+dhorechile dhoresile
+preser presher
+bishonno bisonno
+busane bushane
+rakhto rakhoto
+rajkumarir rajokumarir razkumarir
+washingtone wasingtone
+pathorta pathorota
+poner
+joon zoon
+afrad aphrad
+dhoyar
+jaman zaman
+jatisonggh jatishonggh zatisonggh
+sekhaneo shekhaneo
+udjapner udojaponer udzapner
+chanele
+rupsi rupshi ruposi
+shayama sayama
+badamer
+antir
+mordorer
+kortrik
+tokei
+kaptenke kaptenoke
+debhider devider
+kormokand
+nobab
+gontobbe
+maris marish
+fashon fason phashon
+pokar
+porai
+grimholdota grimoholdota
+mitarer
+otulniyo otuloniyo
+seye
+jhograr jhogorar
+arai
+miujiyam miuziyam
+wak
+siyera shiyera
+orar
+kuriye
+girjay girzay
+tikiye
+chelemeye selemeye
+dekhiyechi dekhiyesi
+jaygatar jayogatar zaygatar
+uporotlay uporotolay
+haiwe
+kheyaloi
+iyo
+soyongokriyo shoyongokriyo
+daracche darasse
+chorano
+ghotay
+uddoyon
+relwe relowe
+kathbiral kathobiral
+rich
+madarchot madarochot
+odhibasi odhibashi
+fuyel phuyel
+porittakto
+draiskol draishkol draisokol
+farhan farohan pharhan
+atmader
+tatka tatoka
+krimi
+somipoborti shomipoborti
+miuttanter
+chailam
+masei mashei
+dossu dosshu
+draibharke draibharoke draivarke
+laitta laitota
+ejentora ezentora
+hoyar
+esona eshona
+kompanike
+romanof romanoph
+dawa
+barud
+proset proshet
+kortache kortase korotache
+mohin
+lupin
+kone
+sussagotom shusshagotom
+jemonti jemonoti zemonti
+bhallage vallage
+futbe futobe phutbe
+roderik
+bibadi
+soccho sosso shoccho
+gunbo gunobo
+sigonnaler shigonnaler
+jacchona jassona zacchona
+enjelos enjelosh enzelos
+lukote
+pailam
+tamnas tamnash tamonas
+cholechen cholesen
+uttopto
+rika
+bosanor boshanor
+enarji enarzi
+didhagrosto didhagroshto
+kinle kinole
+sadhna shadhna sadhona
+biskit bishkit
+isshore issore
+toraser torasher
+eksotra ekshotra
+protikar
+jorjorito zorzorito
+darai
+nirmombhabe nirmomobhabe nirmomvabe
+shuiye suiye
+bohal
+pelt
+kure
+modeler
+polir
+bhoyke bhoyoke voyke
+bechte bechote
+sorbokaler shorbokaler
+merir
+kambur kamobur
+giyechis giyesis giyechish
+jibonorokkhakari zibonorokkhakari
+latthi
+ehon
+ghuran
+felisiti felishiti phelisiti
+dekhato
+lokar
+porotok
+borshe borse
+botamta botamota
+ghumiyechi ghumiyesi
+nigror
+poshupakhi posupakhi
+totdine totodine
+peg
+jogotta jogotota zogotta
+jinistake jinishtake jinisotake zinistake
+sekhaner shekhaner
+sojjon shojjon sozzon
+uddog
+turnamenter
+shukrer sukrer shukorer
+glasta glashta glasota
+chalale
+kafete kaphete
+baliyan
+songketer shongketer
+detonetor
+otol
+kheyechilam kheyesilam
+sompurnobhabe shompurnobhabe sompurnovabe
+bamer
+mela
+borshon borson
+chacchina chassina
+lanselot lanshelot
+bakha
+mishonta misonta mishonota
+dulabhai dulavai
+bhalomto bhalomoto valomto
+dhorme
+bangalore
+konsotenso konshotensho
+mohabissher mohabisser
+rastai rashtai
+bosen boshen
+ramchagol ramsagol ramochagol
+onnoderke onnoderoke
+duijnei duijonei duiznei
+kagojta kagojota kagozta
+nichi nisi
+icchata issata
+karalain
+obosoroprapto oboshoroprapto
+bibaher
+kesi keshi
+leftenent lefotenent lephtenent
+bhaggoke vaggoke
+obirot
+nirbhul nirvul
+bonera
+itali
+dekhashonar dekhasonar
+saifar shaifar saiphar
+shunar sunar
+boila
+danglar
+rekhechilen rekhesilen
+rediyeshon rediyeson
+gondar
+meksikor mekshikor
+thanko
+bodlao bodolao
+prokasher prokaser
+ganitik
+shoytander soytander shoyotanoder
+pute
+dolare
+kur
+bitoron
+tesa tesha
+nudolos nudolosh
+charloser charlosher
+kheo
+skruj shkruj skruz
+komiuniti
+empudi
+tulecho tuleso
+elof eloph
+poridorshok poridorsok
+thakobna thakobona
+ebhiniu eviniu
+firlo firolo phirlo
+bachiyechilo bachiyesilo
+faibar phaibar
+spene shpene
+kuk
+brihottom
+afganistan afganishtan afoganistan aphganistan
+mental
+bhabbo bhabobo vabbo
+bhota vota
+piyetro
+projuktir prozuktir
+upottoka
+japaner zapaner
+chiner
+ghurate
+otoeb
+kolta kolota
+hridpindo hridopindo
+rakhai
+monussho monusso
+todonte
+bubhder bubhoder buvder
+madoblad
+panni panoni
+songei shongei
+minti minoti
+kimer
+apanar
+jadughre jadughore zadughre
+hasil hashil
+poritraner
+osthi oshthi
+skabaros shkabarosh
+nomborta nomborota
+ultota
+sompoder shompoder
+dibhidi dividi
+otommatik
+poddhotir
+bording
+hochot
+koborosthan koboroshthan
+harter
+ongshoti ongsoti
+fransisko franshishko fransisoko phransisko
+setay shetay
+sujoger shujoger suzoger
+dekhina
+sharli sarli
+gochano gosano
+hasa hasha
+shonni sonni shononi
+bhiu viu
+bhalobasake bhalobashake valobasake
+linoda
+maren
+ginipig
+dushon duson
+rajnitir rajonitir raznitir
+mohadoya
+mohasagrer mohashagrer mohasagorer
+planet
+bojro bozro
+bochorkhanek bosorkhanek bochorokhanek
+andolon
+nais naish
+obhimot ovimot
+choltei cholotei
+febharit fevarit phebharit
+bisshoke bissoke
+onubhutir onuvutir
+her
+chinto chinoto
+ashongka asongka
+jakke jakoke zakke
+jhorche jhorse jhoroche
+ranike
+padri
+ongsher ongser
+allahke allahoke
+farme pharme
+komishnarer komisnarer komishonarer
+ekojonoo ekozonoo
+karde
+sommani shommani
+boigulo
+atnar
+khomtashali khomtasali khomotashali
+hrodoy
+marotha
+protarnar protaronar
+methio
+songira shongira
+gonit
+marso marocho
+sebok shebok
+palan
+bhigo vigo
+onnojon onnozon
+pahari
+buddher
+hangeriyan
+birotter
+felikso feliksho phelikso
+kamon
+thakbei thakobei
+nos nosh
+enjelse enjelshe enjelose enzelse
+gojob gozob
+ospostobhabe oshpostobhabe ospostovabe
+sanoglas shanoglash
+bhairase bhairashe vairase
+soptay shoptay
+parishromik parisromik
+sohjogitay shohjogitay sohojogitay sohzogitay
+poseidner posheidner poseidoner
+songokromito shongokromito
+channi chanoni
+kremlin kremolin
+sorastro shorastro
+onushochna onusochna onushochona
+abbuke
+tahleto taholeto
+obinosshor obinossor
+morbena morobena
+jeli zeli
+agerbar agerobar
+elsa elsha elosa
+obosthaner oboshthaner
+samlano shamlano samolano
+tirondajra tirondajora tirondazra
+eis eish
+shilpar silpar
+etiem
+spen shpen
+thakchen thaksen thakochen
+faijlami faijolami faizlami phaijlami
+beriyeche beriyese
+prome
+somprikto shomprikto
+prokoushol prokousol
+orijinal orizinal
+ekgada ekogada
+mojata mozata
+likhechilo likhesilo
+kok
+janalo zanalo
+khidha
+tulle tulole
+deklan
+pachojon pachozon
+ilekotrik
+gribhar grivar
+hold
+med
+bolder boloder
+koble kobole
+tiumar
+jongi zongi
+frem phrem
+beracchi berassi
+korabo
+jiti ziti
+bachabo
+bostut boshtut
+utpotti
+ebhanora evanora
+pranghati pranoghati
+romili
+membar
+thu
+surasto shurashto
+chayachbi sayasbi chayachobi
+aramse aramshe aramose
+balta balota
+guhamanob
+chaynate chayonate
+kolonite
+gunther gunother
+boltecho bolteso bolotecho
+faundeshon faundeson phaundeshon
+cheri
+boithok
+sthaner shthaner
+abrit
+kortechis kortesis kortechish korotechis
+lionaidas lionaidash
+nidralu
+eno
+miuttantora
+daktam dakotam
+plajma plajoma plazma
+komoplit
+iutaho
+rastrer
+totthoi
+chapel
+panter
+benin
+riding
+prob
+intarpoler intaropoler
+pouchay pousay
+miu
+ontorgot
+rekorder
+merechis meresis merechish
+pothimoddhe
+jatrira zatrira
+karagarer
+harike
+pouchechi pousesi
+poramorshodata poramorsodata
+riyelos riyelosh
+bitrisna
+bibi
+bikale
+nambo namobo
+goldobargo
+made
+bengol
+biuti
+loktai lokotai
+pampo
+grahok
+digori
+bishoyei bisoyei
+partos partosh
+chaptar
+bodleche bodlese bodoleche
+kebine
+khelechi khelesi
+inospektor inoshpektor
+premiker
+bhinur vinur
+sabmerin shabmerin sabomerin
+jibar zibar
+kenedi
+mormantik
+koraben
+stek shtek
+shilpider silpider
+haibher haiver
+militarir
+sediner shediner
+nameo
+osompurno oshompurno
+onnannoder
+bapartake baparotake
+barshiki barsiki
+kristina krishtina
+neshakhor nesakhor
+jholok
+artikel
+kent
+skinar shkinar
+elsi elshi elosi
+uthben uthoben
+dayeri
+pathiyecho pathiyeso
+senadol shenadol
+fort phort
+suisaid shuishaid
+neini
+bokachondro
+manchitre manochitre
+baso basho
+ekan
+laber
+bujhni bujhoni
+sohkare shohkare sohokare
+joliler zoliler
+sochrachor shochrachor sochorachor
+niuton
+garitar
+porichoyopotro
+jobai zobai
+lokojonra lokojonora lokozonra
+bondhubandhob
+lapatta
+jombe jomobe zombe
+protibedne protibedone
+thambo thamobo
+lagacchi lagassi
+kenakata
+rakhlo rakholo
+ghumabe
+bukta bukota
+pip
+lekh
+pouchechen pousesen
+both
+gonno
+jonsongkkhar jonshongkkhar jonosongkkhar zonsongkkhar
+sajoya shajoya sazoya
+cholei
+babaji babazi
+sindukta shindukta sindukota
+polapain
+osro oshro
+santa shanta
+elinor
+mido
+shild sild
+duyet
+sartifiket shartifiket sartiphiket
+gada
+inkaming inokaming
+shure
+gam
+notunbhabe notunobhabe notunvabe
+kukurder kukuroder
+ushur usur
+kanun
+gulli
+klasik klashik
+stombho shtombho stomvo
+kaloi
+badhi
+kritokormer
+redir
+promotto
+khatao
+dorita
+onoborot
+breslet breshlet bresolet
+lukonor
+dut
+dekechilam dekesilam
+halar
+harao
+guloi
+roshmir rosmir
+jobanobondi zobanobondi
+chodmobeshe sodmobeshe chodmobese sodmobese
+santos shantosh
+asni ashni
+loiya
+bhiyetnam bhiyetonam viyetnam
+diyego
+daklo dakolo
+bagra bagora
+alok
+washing wasing
+prokriyar
+didhay
+shayar
+bhojon vojon bhozon
+lukiyeche lukiyese
+anari
+aroggo
+bayur
+shikhiyechi shikhiyesi sikhiyechi sikhiyesi
+sorok shorok
+janiyo zaniyo
+ghayel
+shonay sonay
+piyarso piyarsho
+choyon
+hushiyar husiyar
+mononit
+geyorgo
+bisshobiddaloye bissobiddaloye
+naybicharer nayobicharer
+narachara
+poroyana
+oprajey oporajey oprazey
+jowan zowan
+rosto
+snayu shnayu
+shikor sikor
+pagri pagori
+chirosthayi chiroshthayi
+kumra kumora
+durbolder durboloder
+senani shenani
+egocche egosse
+aine
+jonoson jonoshon zonoson
+paltanor
+endi
+boter
+guti
+apos aposh
+hosain hoshain
+haibhe haive
+bachale
+haibh haiv
+jenareler zenareler
+sisko shishko
+janer zaner
+harkiulis harkiulish harokiulis
+bidda
+taun
+kashir kasir
+rongyer
+roghu
+bhuna vuna
+greson greshon
+bape
+allare
+olibhar olivar
+shoneni soneni
+bhiniyard viniyard
+kadher
+rajan razan
+dibser dibsher diboser
+bonchito
+mohalokkhmi
+jes jesh zes
+fisharke fisarke fisharoke phisharke
+linko
+sopneo shopneo
+jorjer zorzer
+kormorot
+beg
+suini shuini
+jitbo jitobo zitbo
+poyente
+granion
+poder
+gregor
+sedinoi shedinoi
+songketta shongketta songketota
+neshar nesar
+nikumbo
+olbharin olobharin olvarin
+laim
+kohon
+badhar
+boltu
+dhuloy
+notbuk notobuk
+jonme zonme
+oporotlay oporotolay
+gopal
+pitaroson pitaroshon
+dhose dhoshe
+therapi
+ramodhnu ramodhonu
+madelin
+kristal krishtal
+trast trasht
+mikhail
+bonduke
+sopnoi shopnoi
+rajesh rajes razesh
+ejensi ejenshi ezensi
+sesomoy sheshomoy
+paglate pagolate
+upsonghare upshonghare uposonghare
+ajkaban ajokaban azkaban
+doshker dosker doshoker
+tusharpat tusarpat tusharopat
+niret
+inii
+pakistane pakishtane
+bikash bikas
+rio
+balir
+mad
+gris grish
+udasin udashin
+pudin
+orfe orofe orphe
+parthosarthi parthosharthi parthosarothi
+alhamdulillah
+tina
+porikkhok
+bishrinkhol bisrinkhol
+chihnota
+ujbuk ujobuk uzbuk
+chaibena
+grohonjoggo grohonojoggo grohonzoggo
+klip
+gunte gunote
+konthe
+danbiyo danobiyo
+osusthota oshushthota
+parotna parotona
+poribeshogot poribesogot
+opohoronkari opohoronokari
+sonket shonket
+skabarso shkabarsho
+bahinite
+ethenso ethensho
+paltano
+uddin
+marliner
+atmorokkhar
+bahhik
+hassomoy hasshomoy
+uloto
+jafeth zafeth japheth
+keralay
+jotnoshil jotnosil zotnoshil
+stonobbangkos shtonobbangkosh
+onader
+ghati
+shahida sahida
+karent
+ostroshostro oshtroshoshtro ostrosostro
+bhaluker valuker
+thamay
+bhisar bhishar visar
+sarendar sharendar
+dhoren
+haleluyaho
+warmotel
+buror
+lorchi lorsi lorochi
+ronald
+sobkichuroi sobkisuroi shobkichuroi sobokichuroi
+binash binas
+takanor
+nirpekkho niropekkho
+porechis poresis porechish
+lanistarder lanishtarder lanistaroder
+sofa shofa sopha
+ghurnon
+marbhin marobhin marvin
+hausar haushar
+jolopropat zolopropat
+sompadok shompadok
+takiyei
+naitos naitosh
+dakben dakoben
+chobio sobio
+stupifai shtupifai stupiphai
+korniliyas korniliyash
+bokcho bokocho
+chupi
+ongshoke ongsoke
+shigroi sigroi
+andaje andaze
+trek
+fon phon
+danobder danoboder
+partei parotei
+kator
+narkel narokel
+shuna suna
+bhenkana venkana
+paicho paiso
+somporkota shomporkota
+praibheter praiveter
+hauguya
+mapta mapota
+kromobordhoman
+yer
+lip
+deyata
+anusthanik
+sottoyom shottoyom
+beli
+bhironika vironika
+jongli zongli
+bacchatike
+obhiggotar oviggotar

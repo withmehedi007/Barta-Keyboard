@@ -140,13 +140,13 @@ class DictionaryData {
             data.clearedAt = time(json.optLong("cleared"))
             for (r in rows("words", 4)) {
                 val l = lang(r.optString(0)) ?: continue
-                val w = word(r.optString(1)) ?: continue
+                val w = word(r.optString(1))?.takeIf(WordText::worthKeeping) ?: continue
                 data.addUp(Word(l, w, r.optInt(2).coerceIn(1, MAX_COUNT), time(r.optLong(3))))
             }
             for (r in rows("pairs", 5)) {
                 val l = lang(r.optString(0)) ?: continue
                 val a = word(r.optString(1)) ?: continue
-                val b = word(r.optString(2)) ?: continue
+                val b = word(r.optString(2))?.takeIf(WordText::worthKeeping) ?: continue
                 data.addUp(WordPair(l, a, b, r.optInt(3).coerceIn(1, MAX_COUNT), time(r.optLong(4))))
             }
             for (r in rows("blocks", 4)) {

@@ -236,10 +236,14 @@ class UserDictionary private constructor(context: Context) {
     private fun readAll(d: SQLiteDatabase): DictionaryData {
         val data = DictionaryData()
         d.rawQuery("SELECT lang, word, count, last FROM words", null).use { c ->
-            while (c.moveToNext()) data.addUp(DictionaryData.Word(c.getString(0), BanglaText.normalize(c.getString(1)), c.getInt(2), c.getLong(3)))
+            while (c.moveToNext()) {
+                if (!WordText.worthKeeping(c.getString(1))) continue // learned before v0.7.15
+                data.addUp(DictionaryData.Word(c.getString(0), BanglaText.normalize(c.getString(1)), c.getInt(2), c.getLong(3)))
+            }
         }
         d.rawQuery("SELECT lang, w1, w2, count, last FROM pairs", null).use { c ->
             while (c.moveToNext()) {
+                if (!WordText.worthKeeping(c.getString(2))) continue
                 data.addUp(DictionaryData.WordPair(c.getString(0), BanglaText.normalize(c.getString(1)), BanglaText.normalize(c.getString(2)), c.getInt(3), c.getLong(4)))
             }
         }
@@ -314,7 +318,7 @@ class UserDictionary private constructor(context: Context) {
     private fun stored(norm: String, lang: String) = if (lang == "en") norm.lowercase() else norm
 
     private fun prepare(word: String, previous: String?): Item? {
-        if (!WordText.learnable(word)) return null
+        if (!WordText.worthKeeping(word)) return null
         val norm = BanglaText.normalize(word)
         val lang = WordText.lang(norm)
         val p = previous?.takeIf { WordText.learnable(it) }?.let(BanglaText::normalize)?.takeIf { WordText.lang(it) == lang }
@@ -358,10 +362,12 @@ class UserDictionary private constructor(context: Context) {
         val p = HashMap<String, HashMap<String, HashMap<String, Entry>>>()
         val b = HashMap<String, HashSet<String>>()
         // Rows written before v0.7 may not be normalized: same-key rows are added together here.
+        // Single letters, learned before v0.7.15, are left out (the next sync also drops their rows).
         d.rawQuery("SELECT lang, word, count, last FROM words", null).use { c ->
             while (c.moveToNext()) {
                 val lang = c.getString(0)
                 val word = BanglaText.normalize(c.getString(1))
+                if (!WordText.worthKeeping(word)) continue
                 val e = w.getOrPut(lang) { TreeMap() }.getOrPut(BanglaText.key(word)) { Entry(word, 0, 0L) }
                 e.count += c.getInt(2)
                 e.last = maxOf(e.last, c.getLong(3))
@@ -371,6 +377,7 @@ class UserDictionary private constructor(context: Context) {
             while (c.moveToNext()) {
                 val lang = c.getString(0)
                 val w2 = BanglaText.normalize(c.getString(2))
+                if (!WordText.worthKeeping(w2)) continue
                 val e = p.getOrPut(lang) { HashMap() }.getOrPut(BanglaText.key(c.getString(1))) { HashMap() }
                     .getOrPut(BanglaText.key(w2)) { Entry(w2, 0, 0L) }
                 e.count += c.getInt(3)

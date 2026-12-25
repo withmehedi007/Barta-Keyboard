@@ -51,7 +51,7 @@ import com.barta.keyboard.keyboard.KeyboardTheme
  *   Banglish and is not is asked for once more ([BanglishCheck]).
  * - VI: preview first, with the AI's literal Vietnamese → English under it.
  * - Listen: always records audio for the AI (a client's voice message from the speaker, in any
- *   language); shows the transcript and its Bangla meaning.
+ *   language); shows the transcript and its Bangla meaning, each with a Copy button.
  *
  * Fail-safe: a finished recording or transcript is kept until its text is in. If the AI call
  * fails it can be sent again or its words can go in as they were heard ([insertHeard]), and if
@@ -583,7 +583,7 @@ class VoicePanelView(
     private fun showListenResult(result: AiResult) {
         val col = column(Gravity.TOP)
         col.addView(
-            ui.preview(result.message, context.getString(R.string.voice_meaning_title), result.meaningBn.ifBlank { result.message }, theme.label),
+            ui.preview(result.message, context.getString(R.string.voice_meaning_title), result.meaningBn.ifBlank { result.message }, theme.label, copy = true),
             LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f),
         )
         val buttons = ui.row()
