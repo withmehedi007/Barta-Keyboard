@@ -47,12 +47,19 @@ interface PanelActions {
     fun openSettings()
     /** The text the ✨ button works on: the selection, or the text before the cursor. */
     fun aiSource(): AiSource?
+    /** The text a spoken change is for: the selection, or everything in the text box. */
+    fun editSource(): AiSource?
+    /** The text copied last, for a spoken reply to it; null when there is none or it is secret. */
+    fun lastCopied(): String?
     /** Replaces [source] with [text]; false when the field changed meanwhile. */
     fun replaceAiSource(source: AiSource, text: String): Boolean
 }
 
-/** Text taken from the field for the ✨ button. */
-class AiSource(val text: String, val isSelection: Boolean, val token: Int)
+/** Text taken from the field for the AI. Its last [after] characters are behind the cursor. */
+class AiSource(val text: String, val isSelection: Boolean, val token: Int, val after: Int = 0) {
+    /** A [reply] for a text with single line breaks only (a list, an address) keeps them single. */
+    fun sameBreaks(reply: String) = if ('\n' in text && "\n\n" !in text) reply.replace("\n\n", "\n") else reply
+}
 
 /**
  * Lays out the keys (child 0) at their natural height and every other child (the open panel)

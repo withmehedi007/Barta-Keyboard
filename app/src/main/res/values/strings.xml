@@ -16,6 +16,20 @@
     <string name="toolbar_mic">Voice typing</string>
 
     <string name="voice_listen">Listen</string>
+    <string name="voice_as_spoken">As spoken</string>
+    <string name="voice_reply">Reply</string>
+    <string name="voice_edit">Edit</string>
+    <string name="voice_hint_as_spoken">Speak now. Your words stay as you say them, with punctuation.</string>
+    <string name="voice_no_marks">No answer from the AI: your words went in without punctuation</string>
+    <string name="voice_hint_reply">Say what to answer, in any language. The reply is written in the language of the message.</string>
+    <string name="voice_hint_edit">Say what to change, for example \"leave out the last line\".</string>
+    <string name="voice_reply_to">Reply to: %s</string>
+    <string name="voice_edit_text">Your text: %s</string>
+    <string name="voice_reply_need">Copy the message you want to answer, then tap Reply. For a voice message tap Listen first.</string>
+    <string name="voice_edit_need">There is no text to change yet. Write or paste it first, then tap Edit.</string>
+    <string name="voice_edit_same">Nothing was changed. Say again what to change.</string>
+    <string name="voice_edit_again">Edit again</string>
+    <string name="voice_write">Speak a message</string>
     <string name="voice_hint_speak">Speak now. Tap stop when you finish.</string>
     <string name="voice_hint_listen">Play the voice message now. Tap stop when it ends.</string>
     <string name="voice_stop">Stop</string>
@@ -50,6 +64,7 @@
     <string name="ai_try_again">Try again</string>
     <string name="ai_insert">Insert</string>
     <string name="ai_check_title">What the client reads (Vietnamese → English, by the AI)</string>
+    <string name="ai_check_title_other">What the other person reads (%s → English, by the AI)</string>
     <string name="ai_field_changed">The text box changed meanwhile, so nothing was inserted.</string>
     <string name="ai_empty_reply">The AI gave an empty reply. Try again.</string>
     <string name="ai_not_in_password">Voice and AI are off in password fields</string>

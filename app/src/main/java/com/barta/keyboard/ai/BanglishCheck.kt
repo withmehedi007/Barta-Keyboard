@@ -27,17 +27,21 @@ object BanglishCheck {
 
     /**
      * True when the user wanted Banglish and got something else. [heard] is the transcript, or
-     * null when only the AI heard the voice: then its own word for the language counts.
+     * null when only the AI heard the voice: then its own word for the language counts. [mode] is
+     * null for a reply or a changed text, which follow the other text's language.
      */
-    fun missed(mode: VoiceMode, reply: AiResult, heard: String?): Boolean {
+    fun missed(mode: VoiceMode?, reply: AiResult, heard: String?): Boolean {
         val said = reply.language.lowercase()
         val wanted = "banglish" in said ||
             (mode == VoiceMode.BANGLISH && if (heard == null) "bangla" in said || "bengali" in said else !namesOtherLanguage(heard))
         return wanted && reply.message.isNotBlank() && !looksBanglish(reply.message)
     }
 
+    /** True when one of a message and the reply to it is in Bangla script and the other is not. */
+    fun otherScript(received: String, reply: String) = BANGLA.containsMatchIn(received) != BANGLA.containsMatchIn(reply)
+
     /** The user may have asked for another language in this message ("ইংলিশে লেখো"). */
-    private fun namesOtherLanguage(heard: String) =
+    fun namesOtherLanguage(heard: String) =
         OTHER.containsMatchIn(Normalizer.normalize(heard, Normalizer.Form.NFC))
 
     private val OTHER = Regex(

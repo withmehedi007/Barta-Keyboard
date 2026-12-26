@@ -114,8 +114,7 @@ class AiPanelView(
             if (action == RefineAction.TO_BANGLISH && result.message.isNotBlank() && !BanglishCheck.looksBanglish(result.message)) {
                 result = provider.fromText(AiPrompts.system(settings), AiPrompts.refine(result.message, action), Reply.PARAGRAPHS)
             }
-            // A text with single line breaks only (a list, an address) keeps them single.
-            if ('\n' in source.text && "\n\n" !in source.text) result = result.copy(message = result.message.replace("\n\n", "\n"))
+            result = result.copy(message = source.sameBreaks(result.message))
             val check = if (action == RefineAction.TO_VI && result.message.isNotBlank()) {
                 VietnameseCheck.toEnglish(provider, result.message)
             } else {

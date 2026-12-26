@@ -751,7 +751,11 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
             if (v !== view && v.parent != null) area.removeView(v)
         }
         val portrait = resources.configuration.orientation != Configuration.ORIENTATION_LANDSCAPE
-        area.minPanelHeight = if (portrait && (p == Panel.VOICE || p == Panel.AI)) dp(AI_PANEL_MIN_DP) else 0
+        area.minPanelHeight = when {
+            portrait && p == Panel.VOICE -> dp(VOICE_PANEL_MIN_DP)
+            portrait && p == Panel.AI -> dp(AI_PANEL_MIN_DP)
+            else -> 0
+        }
         val wasHidden = kv.visibility != View.VISIBLE
         if (view != null && view.parent == null) {
             area.addView(view)
@@ -968,6 +972,21 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
         return AiSource(before, false, fieldToken)
     }
 
+    override fun editSource(): AiSource? {
+        val ic = currentInputConnection ?: return null
+        val selected = ic.getSelectedText(0)?.toString()
+        if (!selected.isNullOrBlank()) return AiSource(selected, true, fieldToken)
+        val before = ic.getTextBeforeCursor(AI_MAX_CHARS, 0)?.toString().orEmpty()
+        val after = ic.getTextAfterCursor(AI_MAX_CHARS, 0)?.toString().orEmpty()
+        return AiSource(before + after, false, fieldToken, after.length).takeIf { it.text.isNotBlank() }
+    }
+
+    override fun lastCopied(): String? {
+        val clip = runCatching { clipboardManager?.primaryClip }.getOrNull() ?: return null
+        if (clip.itemCount == 0 || clipboard.isSensitive(clip.description)) return null
+        return clip.getItemAt(0).text?.toString()?.trim()?.take(AI_MAX_CHARS)?.takeIf { it.isNotEmpty() }
+    }
+
     override fun replaceAiSource(source: AiSource, text: String): Boolean {
         val ic = currentInputConnection ?: return false
         endPhonetic()
@@ -978,10 +997,13 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
             undoHistory.beforeEdit(ic, UndoHistory.Kind.BIG)
             ic.commitText(text, 1)
         } else {
-            if (ic.getTextBeforeCursor(source.text.length, 0)?.toString() != source.text) return false
+            val before = source.text.dropLast(source.after)
+            val after = source.text.takeLast(source.after)
+            if (ic.getTextBeforeCursor(before.length, 0)?.toString().orEmpty() != before) return false
+            if (source.after > 0 && ic.getTextAfterCursor(source.after, 0)?.toString() != after) return false
             undoHistory.beforeEdit(ic, UndoHistory.Kind.BIG)
             ic.beginBatchEdit()
-            ic.deleteSurroundingText(source.text.length, 0)
+            ic.deleteSurroundingText(before.length, source.after)
             ic.commitText(text, 1)
             ic.endBatchEdit()
         }
@@ -1175,6 +1197,8 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
         private const val PORTRAIT_ROW_DP = 68f
         /** What the voice and AI panels need to show their last button. */
         private const val AI_PANEL_MIN_DP = 250
+        /** Two rows of buttons on top. */
+        private const val VOICE_PANEL_MIN_DP = 286
         private const val LANDSCAPE_ROW_DP = 46f
         private const val DOUBLE_TAP_MS = 350L
         private val PANEL_KEY = Key(KeyCode.CHAR, "")

@@ -10,7 +10,7 @@ Barta has no server, no ads and no analytics. The developer receives nothing fro
 - To delete the file: drive.google.com → Settings → Manage apps → Barta → Delete hidden app data.
 - To take the permission back: myaccount.google.com/connections.
 
-**Gemini, only if you add your own API key:** when you use voice typing with AI or the ✨ buttons, your recording or text goes to Google's Gemini API with your key. Google's terms for that API apply. Without AI, voice typing uses your phone's own speech recognition.
+**Gemini, only if you add your own API key:** when you use voice typing with AI or the ✨ buttons, your recording or text goes to Google's Gemini API with your key. With Reply on the voice screen the message you copied last goes with it, and with Edit the text in the text box. Google's terms for that API apply. Without AI, voice typing uses your phone's own speech recognition.
 
 **Updates:** Barta asks GitHub once a day, and each time you open its settings, whether there is a new version. Nothing about you is sent.
 

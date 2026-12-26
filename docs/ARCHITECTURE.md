@@ -83,8 +83,22 @@ The user found too few punctuation marks and line breaks. `AiPrompts.system` had
 
 Speech is text before the AI polishes it (`PhoneSpeech` or `LiveTranscript`). When only the second step fails, the error shows those words with "Insert my words": they go in as heard, without punctuation or another language, and Undo takes them back. The next open after a closed keyboard offers the same. Without words (no internet, or the whole recording went to the AI) the button is not there.
 
+## Voice: As spoken, Reply and Edit (v0.7.17)
+
+The voice screen has a second row of buttons (one row sideways). `VoicePanelView.Task` says what the voice is for, `VoiceAsk` what the AI is asked to do with the words.
+
+- **As spoken**: the transcript goes in with punctuation and no other change. The AI puts in the marks (`AiPrompts.punctuateSystem`, without the user's instructions), and `Punctuation.keepWords` puts them on the user's own words, so a word the AI changed, left out or added does not get in. Without an answer in 6 s, or offline, the words go in without marks and a short note says so. Remembered (`AiSettings.asSpoken`); the language buttons switch it off. Changing between it and a language keeps the running recording. When live transcription gives nothing, the recording is sent with `AiPrompts.verbatim`. Recognition always listens for Bangla (`PhoneSpeech.languageFor`), so English words may come in Bangla letters.
+- **Reply**: the text copied last (`PanelActions.lastCopied`, not one marked secret), or the message just heard with Listen, is shown as "Reply to: …" and goes to the AI beside the spoken words. The answer is in the message's language; one in the wrong script is asked for once more (`BanglishCheck.otherScript`). In a language other than Bangla, Banglish and English it is shown first with a literal English translation, as in VI mode (`VietnameseCheck.otherLanguage`).
+- **Edit**: the whole text of the box, up to 4,000 characters on each side of the cursor, or the selection (`PanelActions.editSource`). The AI gives back the whole changed text, which replaces the old one only if that is still there; one Undo brings it back.
+
+The message and the text are put between tags in the prompt, and the AI is told not to follow instructions in the received message. For Reply and Edit nothing is kept when the keyboard closes: at the next open the words would no longer belong to that text.
+
+## Line breaks (v0.7.17)
+
+The rules of v0.7.11 split too much: with real Gemini nearly every message of two or three sentences came back as two paragraphs, a story of eight sentences once as eight. The example in the prompt had a paragraph for nearly every sentence. Now up to four sentences are one paragraph and a longer message is split only where the subject changes or a long story goes on; the example shows that. `LineBreaks.tidy` joins what the AI still splits, unless the user asked for lines. Same made-up messages before and after, on the TECNO: short ones 2 → 1 paragraph, middle ones 2 to 4 → 1, long ones 3 to 8 → 2 or 3.
+
 ## Space for Android's own buttons
 
-The voice and AI panels need 250 dp; over a lower keyboard they make it grow (`KeyAreaLayout.minPanelHeight`).
+The AI panel needs 250 dp and the voice panel, with its two rows of buttons, 286 dp; over a lower keyboard they make it grow (`KeyAreaLayout.minPanelHeight`).
 
 Android 15+ draws the keyboard window behind the navigation bar, and Android itself draws the hide and switch-keyboard buttons inside that window. `InputRootView` keeps the keys above them: the larger of the reported system bars (`systemBars()`, not only `navigationBars()`) and the measured overlap with Android's `NavigationBarFrame`. Reported from a vivo phone, where the buttons lay on the bottom row; imitated on the test phone (window behind the bar, reported height 0): covered before, clear after. A screen recording from that vivo (v0.7.8) shows the bottom row clear.

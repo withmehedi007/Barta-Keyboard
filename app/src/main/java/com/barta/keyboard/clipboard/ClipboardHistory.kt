@@ -96,7 +96,7 @@ class ClipboardHistory private constructor(context: Context) {
         return removed
     }
 
-    private fun isSensitive(description: ClipDescription?): Boolean {
+    fun isSensitive(description: ClipDescription?): Boolean {
         val extras = description?.extras ?: return false
         val key = if (Build.VERSION.SDK_INT >= 33) ClipDescription.EXTRA_IS_SENSITIVE else "android.content.extra.IS_SENSITIVE"
         return extras.getBoolean(key, false)

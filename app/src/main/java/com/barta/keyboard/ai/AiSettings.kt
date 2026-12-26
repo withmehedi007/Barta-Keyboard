@@ -56,6 +56,11 @@ class AiSettings private constructor(context: Context) {
         get() = VoiceMode.entries.firstOrNull { it.name == sp.getString(K_VOICE_MODE, null) } ?: VoiceMode.BN
         set(v) = sp.edit().putString(K_VOICE_MODE, v.name).apply()
 
+    /** Voice typing puts the words in as they were spoken, only with punctuation. Remembered like [voiceMode]. */
+    var asSpoken: Boolean
+        get() = sp.getBoolean(K_AS_SPOKEN, false)
+        set(v) = sp.edit().putBoolean(K_AS_SPOKEN, v).apply()
+
     var voiceEngine: VoiceEngine
         get() = VoiceEngine.entries.firstOrNull { it.name == sp.getString(K_VOICE_ENGINE, null) } ?: VoiceEngine.PHONE
         set(v) = sp.edit().putString(K_VOICE_ENGINE, v.name).apply()
@@ -69,6 +74,7 @@ class AiSettings private constructor(context: Context) {
         const val K_STYLE = "style_guide"
         const val K_EXAMPLES = "examples"
         private const val K_VOICE_MODE = "voice_mode"
+        private const val K_AS_SPOKEN = "voice_as_spoken"
 
         /**
          * Gemini 3.5 Flash-Lite (changed 2026-12-19). With it set on the S25, voice and AI
