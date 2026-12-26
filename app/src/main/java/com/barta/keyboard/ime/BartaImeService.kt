@@ -415,14 +415,13 @@ class BartaImeService : InputMethodService(), KeyboardView.Listener, PanelAction
         scheduleRefresh()
     }
 
-    /** ⌫ held with the finger moved up: whole words go. One Undo brings back everything the hold deleted. */
-    override fun onDeleteWord(key: Key) {
-        // The emoji search has only a word or two: letters are quick enough there.
-        if (emojiSearch != null) return onKeyTap(key, "")
+    /** ⌫ held; at high speeds several letters go at once. One Undo brings back everything the hold deleted. */
+    override fun onDeleteLetters(key: Key, count: Int) {
+        if (count == 1 || emojiSearch != null || phonetic.isActive) return repeat(count) { onKeyTap(key, "") }
         lastFix = null
         keepButtons = false
         undoHistory.beforeEdit(currentInputConnection, UndoHistory.Kind.DELETE)
-        deleteBackward(TextEditing::wordToDelete)
+        deleteBackward { TextEditing.charsToDelete(it, count) }
         scheduleRefresh()
     }
 

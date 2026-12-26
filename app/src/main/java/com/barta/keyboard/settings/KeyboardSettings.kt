@@ -31,6 +31,12 @@ data class KeyboardSettings(
     val letterSize: Int = 100,
     val alwaysShowEnter: Boolean = true,
     val longPressMs: Int = 230,
+    /** Held ⌫, letters per second: finger on the key, one step up, two steps up. */
+    val deleteSpeed: Int = 20,
+    val deleteSpeedUp: Int = 35,
+    val deleteSpeedTop: Int = 70,
+    /** How far up the next speed is, in percent of a row of keys. */
+    val deleteStepLength: Int = 100,
     /** ⌫ held this long deletes whole words instead of letters. */
     /** The letter shown above the finger on each tap. The long-press popup comes either way. */
     val keyPopup: Boolean = true,
@@ -63,6 +69,10 @@ data class KeyboardSettings(
         const val LETTER_SIZE = "letter_size"
         const val ALWAYS_SHOW_ENTER = "always_show_enter"
         const val LONG_PRESS_MS = "long_press_ms"
+        const val DELETE_SPEED = "delete_speed"
+        const val DELETE_SPEED_UP = "delete_speed_up"
+        const val DELETE_SPEED_TOP = "delete_speed_top"
+        const val DELETE_STEP_LENGTH = "delete_step_length"
         const val KEY_POPUP = "key_popup"
         const val POPUP_DISMISS_MS = "popup_dismiss_ms"
         const val POPUP_ANIM_MS = "popup_anim_ms"
@@ -81,6 +91,8 @@ data class KeyboardSettings(
         const val LOG_TAPS = "log_taps"
 
         val DEFAULT = KeyboardSettings()
+        val DELETE_SPEEDS = 5..150
+        val DELETE_STEP_LENGTHS = 50..200
 
         fun prefs(context: Context): SharedPreferences =
             context.applicationContext.getSharedPreferences(FILE, Context.MODE_PRIVATE)
@@ -101,6 +113,10 @@ data class KeyboardSettings(
                 letterSize = p.getInt(LETTER_SIZE, d.letterSize),
                 alwaysShowEnter = p.getBoolean(ALWAYS_SHOW_ENTER, d.alwaysShowEnter),
                 longPressMs = p.getInt(LONG_PRESS_MS, d.longPressMs),
+                deleteSpeed = p.getInt(DELETE_SPEED, d.deleteSpeed).coerceIn(DELETE_SPEEDS),
+                deleteSpeedUp = p.getInt(DELETE_SPEED_UP, d.deleteSpeedUp).coerceIn(DELETE_SPEEDS),
+                deleteSpeedTop = p.getInt(DELETE_SPEED_TOP, d.deleteSpeedTop).coerceIn(DELETE_SPEEDS),
+                deleteStepLength = p.getInt(DELETE_STEP_LENGTH, d.deleteStepLength).coerceIn(DELETE_STEP_LENGTHS),
                 keyPopup = p.getBoolean(KEY_POPUP, d.keyPopup),
                 popupDismissMs = p.getInt(POPUP_DISMISS_MS, d.popupDismissMs),
                 popupAnimMs = p.getInt(POPUP_ANIM_MS, d.popupAnimMs),

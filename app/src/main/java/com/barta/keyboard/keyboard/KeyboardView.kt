@@ -48,8 +48,8 @@ class KeyboardView(context: Context) : View(context) {
         fun onShiftLongPress()
         /** A key with [Key.longAction] was held (English x / c / v). */
         fun onKeyLongAction(key: Key)
-        /** ⌫ held for a while: delete the word before the cursor. */
-        fun onDeleteWord(key: Key)
+        /** ⌫ held: delete [count] letters before the cursor. */
+        fun onDeleteLetters(key: Key, count: Int)
         /** A swipe to the left that started on ⌫: delete the whole field. */
         fun onDeleteSwipe()
         fun onSpaceSwipe(direction: Int)
@@ -213,15 +213,10 @@ class KeyboardView(context: Context) : View(context) {
         }
     }
 
-    /** The row at [y]; above the keys the first one, below them the last. */
-    private fun rowAt(y: Float): Int {
-        val row = rowBands.indexOfFirst { y >= it[0] && y < it[1] }
-        return if (row >= 0) row else if (y < rowBands.first()[0]) 0 else rowBands.lastIndex
-    }
-
     private fun findKey(x: Float, y: Float): PlacedKey? {
         if (rowBands.isEmpty()) return null
-        val row = rowAt(y)
+        var row = rowBands.indexOfFirst { y >= it[0] && y < it[1] }
+        if (row < 0) row = if (y < rowBands.first()[0]) 0 else rowBands.lastIndex
         var best: PlacedKey? = null
         var bestDist = Float.MAX_VALUE
         for (pk in placed) {
@@ -430,8 +425,9 @@ class KeyboardView(context: Context) : View(context) {
         var lastY = downY
         var spaceSwiped = false
         var deleteSwiped = false
-        /** ⌫ held and the finger moved up: how many rows above it, at most 2 ([deleteStepAt]). */
+        /** ⌫ held: the speed step the finger's height gives ([DeletePace.step]). */
         var deleteStep = 0
+        val deletePace = DeletePace()
         var cursorAnchorX = 0f
         var choices: List<String> = emptyList()
         var cells: List<RectF> = emptyList()
@@ -530,7 +526,7 @@ class KeyboardView(context: Context) : View(context) {
             KeyCode.SHIFT -> postDelayed(p.longPress, settings.longPressMs.toLong())
             KeyCode.DELETE -> {
                 listener?.onKeyTap(key, "")
-                postDelayed(p.repeat, REPEAT_START_MS)
+                startDeleting(p)
             }
             KeyCode.SPACE -> postDelayed(p.longPress, settings.spaceCursorDelayMs.toLong())
             KeyCode.TO_SYMBOLS, KeyCode.TO_SYMBOLS_2, KeyCode.TO_ALPHA -> {
@@ -590,7 +586,7 @@ class KeyboardView(context: Context) : View(context) {
                     if (p.spaceSwiped) overlay?.moveSlide(dx)
                 } else if (key.code == KeyCode.DELETE) {
                     val dx = x - p.downX
-                    val step = deleteStepAt(p, y)
+                    val step = DeletePace.step(p.downY - y, rowHeightPx * settings.deleteStepLength / 100f, p.deleteStep, dp(HYSTERESIS_DP))
                     val wasSwiped = p.deleteSwiped
                     if (!wasSwiped && -dx > deleteSwipeThreshold && besideDelete(p, x, y, 0f)) {
                         p.deleteSwiped = true
@@ -602,11 +598,10 @@ class KeyboardView(context: Context) : View(context) {
                         invalidate()
                     }
                     if (!p.deleteSwiped && (step != p.deleteStep || (wasSwiped && step > 0))) {
-                        // The vibration tells the finger that the speed changes here. Not before the
-                        // usual wait: a quick tap that slips up still deletes one letter.
+                        // The vibration tells the finger that the speed changes here.
                         listener?.onKeyPressFeedback(key)
-                        removeCallbacks(p.repeat)
-                        postDelayed(p.repeat, max(DELETE_STEP_MS, p.downAt + REPEAT_START_MS - SystemClock.uptimeMillis()))
+                        p.deleteStep = step
+                        startDeleting(p)
                     }
                     p.deleteStep = step
                 } else if (key.code == KeyCode.CHAR) {
@@ -789,26 +784,29 @@ class KeyboardView(context: Context) : View(context) {
 
     private fun hasLongPress(key: Key) = key.longAction != 0 || key.longPressChoices(shifted).isNotEmpty()
 
-    /** Held ⌫: letters; faster with the finger one row up; words from two rows up (v0.7.15). */
-    private fun onRepeat(p: Pointer) {
-        if (p.mode != Mode.NORMAL || p.pk.key.code != KeyCode.DELETE) return
-        val key = p.pk.key
-        if (p.deleteStep < 2) listener?.onKeyTap(key, "") else listener?.onDeleteWord(key)
-        postDelayed(p.repeat, REPEAT_MS[p.deleteStep])
+    /** Letters per second at the finger's height (Settings → Keys → Hold ⌫). */
+    private fun deleteSpeed(p: Pointer) = when (p.deleteStep) {
+        0 -> settings.deleteSpeed
+        1 -> settings.deleteSpeedUp
+        else -> settings.deleteSpeedTop
     }
 
-    /** The rows between a held ⌫ and the finger at [y]; a new row counts only [HYSTERESIS_DP] past its edge. */
-    private fun deleteStepAt(p: Pointer, y: Float): Int {
-        val top = rowBands.first()[0]
-        // Above the keys it goes on as if there were more rows (numpad: ⌫ is near the top).
-        fun rowOrAbove(v: Float) = if (v < top) -1 - ((top - v) / rowHeightPx).toInt() else rowAt(v)
-        fun at(v: Float) = (p.pk.row - rowOrAbove(v)).coerceIn(0, 2)
-        val step = at(y)
-        return when {
-            step > p.deleteStep -> max(p.deleteStep, at(y + dp(HYSTERESIS_DP)))
-            step < p.deleteStep -> min(p.deleteStep, at(y - dp(HYSTERESIS_DP)))
-            else -> step
-        }
+    /**
+     * ⌫ held: letters go from now on, at the speed of the finger's height. Never before the usual
+     * wait, so a quick tap that slips up still deletes one letter.
+     */
+    private fun startDeleting(p: Pointer) {
+        val now = SystemClock.uptimeMillis()
+        val at = max(p.downAt + REPEAT_START_MS, now + 1000 / deleteSpeed(p))
+        p.deletePace.start(at)
+        removeCallbacks(p.repeat)
+        postDelayed(p.repeat, at - now)
+    }
+
+    private fun onRepeat(p: Pointer) {
+        if (p.mode != Mode.NORMAL || p.pk.key.code != KeyCode.DELETE) return
+        listener?.onDeleteLetters(p.pk.key, p.deletePace.due(SystemClock.uptimeMillis(), deleteSpeed(p)))
+        postDelayed(p.repeat, p.deletePace.wait(SystemClock.uptimeMillis()))
     }
 
     /**
@@ -924,10 +922,6 @@ class KeyboardView(context: Context) : View(context) {
 
     companion object {
         private const val REPEAT_START_MS = 400L
-        /** Between two deletions of a held ⌫: letters, letters faster (one row up), words (two rows up). */
-        private val REPEAT_MS = longArrayOf(50L, 30L, 125L)
-        /** The wait at a new speed: a finger on its way further up deletes nothing in between. */
-        private const val DELETE_STEP_MS = 120L
         /** How steep the line is that parts "delete everything" (left) from the faster deleting (up). */
         private const val DELETE_LINE = 1.15f
         private const val HYSTERESIS_DP = 8f

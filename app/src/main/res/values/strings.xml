@@ -141,6 +141,16 @@
 
     <string name="value_percent">%1$d%%</string>
     <string name="value_ms">%1$d ms</string>
+    <string name="value_letters">%1$d letters/s</string>
+    <string name="sub_hold_delete">Hold ⌫</string>
+    <string name="pref_delete_speed">Speed on the key</string>
+    <string name="pref_delete_speed_summary">Letters deleted per second while you hold ⌫</string>
+    <string name="pref_delete_speed_up">Speed one step up</string>
+    <string name="pref_delete_speed_up_summary">Hold ⌫ and move your finger up to the next row of keys</string>
+    <string name="pref_delete_speed_top">Speed two steps up</string>
+    <string name="pref_delete_speed_top_summary">Finger still higher, two rows up or more</string>
+    <string name="pref_delete_step">Length of a step</string>
+    <string name="pref_delete_step_summary">How far up the finger goes for the next speed. 100% is one row of keys, less means a shorter way</string>
     <string name="value_plain">%1$d</string>
     <string name="version_footer">Version %1$s</string>
 

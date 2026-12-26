@@ -312,6 +312,16 @@ object SettingsPages {
         val r = host.rows
         section(host, into, R.string.sub_press,
             r.valueRow(R.string.pref_long_press, null, KeyboardSettings.LONG_PRESS_MS, d.longPressMs, 100, 700, 10, R.string.value_ms))
+        fun speedRow(title: Int, summary: Int, key: String, default: Int) = KeyboardSettings.DELETE_SPEEDS.let {
+            r.valueRow(title, summary, key, default, it.first, it.last, 5, R.string.value_letters)
+        }
+        section(host, into, R.string.sub_hold_delete,
+            speedRow(R.string.pref_delete_speed, R.string.pref_delete_speed_summary, KeyboardSettings.DELETE_SPEED, d.deleteSpeed),
+            speedRow(R.string.pref_delete_speed_up, R.string.pref_delete_speed_up_summary, KeyboardSettings.DELETE_SPEED_UP, d.deleteSpeedUp),
+            speedRow(R.string.pref_delete_speed_top, R.string.pref_delete_speed_top_summary, KeyboardSettings.DELETE_SPEED_TOP, d.deleteSpeedTop),
+            KeyboardSettings.DELETE_STEP_LENGTHS.let {
+                r.valueRow(R.string.pref_delete_step, R.string.pref_delete_step_summary, KeyboardSettings.DELETE_STEP_LENGTH, d.deleteStepLength, it.first, it.last, 10, R.string.value_percent)
+            })
         val stayRow = r.valueRow(R.string.pref_popup_dismiss, R.string.pref_popup_dismiss_summary, KeyboardSettings.POPUP_DISMISS_MS, d.popupDismissMs, 0, 500, 10, R.string.value_ms)
         val showStay: () -> Unit = {
             stayRow.visibility = if (KeyboardSettings.load(into.context).keyPopup) View.VISIBLE else View.GONE
